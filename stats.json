@@ -1,11 +1,11 @@
 {
-  "updated_at": "23:13:27",
+  "updated_at": "23:23:36",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 15,
     "time_saved_str": "2h 57m",
     "actions_today": 59,
-    "last_check": "23:13"
+    "last_check": "23:23"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "52 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "63 mesaje"
+      "metric_value": "64 mesaje"
     },
     {
       "id": "clean",
@@ -67,7 +67,7 @@
       "tasks_total": 19,
       "manual_minutes": 57,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "22:53",
+      "last_time": "23:07",
       "status": "working",
       "guest": "Yse Bocquet (Check-in azi)",
       "urgenta_azi": false,
@@ -117,6 +117,15 @@
           "guest_msg": "",
           "text": "Because of this issue I will reimburse you 50% of tour stay. The Airbnb standard is 30% 😔",
           "source": "5StarDesk"
+        },
+        {
+          "date": "2026-11-28 23:13",
+          "time": "23:13",
+          "is_today": true,
+          "guest": "Yse Bocquet",
+          "guest_msg": "C’est bon nous avons accepté\n Mesaj tradus: It's okay, we've accepted....",
+          "text": "Hello Yse! Thank you for letting me know. I'm glad everything is settled. If you need any assistance with anything else before your stay, please feel free to reach out!",
+          "source": "Agent AI"
         },
         {
           "date": "2026-11-28 22:53",
@@ -198,18 +207,9 @@
           "guest_msg": "Okk merci\n Mesaj tradus: Ok thank you...",
           "text": "You're very welcome, Yse! 😊 Please let us know if you need anything else at all during your stay. Have a wonderful time!",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-11-28 20:11",
-          "time": "20:11",
-          "is_today": true,
-          "guest": "Yse Bocquet",
-          "guest_msg": "Est ce qu’il est possible d’augmenter le chauffage ou pas du tout ? Merci beaucoup !\n Mesaj tradus: ...",
-          "text": "Hello Yse! 😊 I am so sorry for the inconvenience with the heating. I have just notified the property manager right now, who is immediately checking the issue and will get back to you as quickly as possible to assist you with this!",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 19
+      "mesaje_trimise_azi": 20
     },
     {
       "name": "Kogalniceanu 9 1BR",
@@ -1944,6 +1944,20 @@
   ],
   "feed": [
     {
+      "time": "23:13",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-11-28 23:13:34,087 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Yse Bocquet (Magheru 29B -2BR)]: \"Hello Yse! Thank you f",
+      "type": "success"
+    },
+    {
+      "time": "23:13",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-11-28 23:13:32,573 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "23:03",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1984,24 +1998,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-11-28 22:53:18,451 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 2",
       "type": "info"
-    },
-    {
-      "time": "22:43",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-11-28 22:43:13,862 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "22:33",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-11-28 22:33:09,291 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Elena Roxana (Magheru 29A -2BR)]: \"You're very welcome, ",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-11-28 22:23:00,163 [INFO] AFC is enabled with max remote calls: 10.\n2026-11-28 22:23:00,953 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-11-28 22:23:01,472 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Elena Roxana (Magheru 29A -2BR)]: \"Hi Elena! You don't need to message us — our cleaning team will see that the key is back in the lockbox and will let you know as soon as the apartment is fully ready and clean for you. Have a safe flight to Bucharest! ✈️✨\"\n2026-11-28 22:33:05,800 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-28 22:33:05,986 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 2\n2026-11-28 22:33:06,025 [INFO] 🧠 Mesaj NOU #25851 (2 lipite) de la Yse Bocquet (Magheru 29B -2BR): \"Nous voyons 33 euros et non pas 20 euros tant qu’il n y’aura pas écrit 112,23 nous n’accepterons rie...\"\n2026-11-28 22:33:06,026 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-11-28 22:33:06,026 [INFO] AFC is enabled with max remote calls: 10.\n2026-11-28 22:33:07,321 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-11-28 22:33:07,837 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Yse Bocquet (Magheru 29B -2BR)]: \"Hello Yse, I completely understand your concern regarding the exact refund amount and how the refund will be processed. I have immediately forwarded your questions to our manager, Alexandru, so he can verify the exact breakdown and confirm the refund method for you. He will get back to you shortly to ensure everything is settled according to your agreement!\"\n2026-11-28 22:33:08,078 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-11-28 22:33:08,079 [INFO] 🧠 Mesaj NOU #25849 (1 lipite) de la Elena Roxana (Magheru 29A -2BR): \"Ok , mulțumesc!!!! Seara buna!!\nMesaj tradus: Okay, thank you!!!! Have a good evening!!...\"\n2026-11-28 22:33:08,080 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-11-28 22:33:08,080 [INFO] AFC is enabled with max remote calls: 10.\n2026-11-28 22:33:08,828 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-11-28 22:33:09,291 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Elena Roxana (Magheru 29A -2BR)]: \"You're very welcome, Elena! Have a wonderful evening as well, and we look forward to welcoming you soon! ✨\"\n2026-11-28 22:43:13,656 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-28 22:43:13,862 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 0\n2026-11-28 22:53:18,277 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-28 22:53:18,451 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 2\n2026-11-28 22:53:18,496 [INFO] 🧠 Mesaj NOU #25856 (1 lipite) de la Ignacio Moreno Garcia (Old Town Carada 5): \"Hi alexandru, we'll leave the apartment tomorrow at 11 more or less...\"\n2026-11-28 22:53:18,497 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-11-28 22:53:18,498 [INFO] AFC is enabled with max remote calls: 10.\n2026-11-28 22:53:19,566 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-11-28 22:53:20,119 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Ignacio Moreno Garcia (Old Town Carada 5)]: \"Hi Ignacio! Thank you for letting us know. Have a safe and pleasant journey back! Please don't forget to place the keys back inside the lockbox and scramble the code when you leave. We hope you enjoyed your stay with us at Old Town Carada 5! 🌟\"\n2026-11-28 22:53:20,734 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-11-28 22:53:20,735 [INFO] 🧠 Mesaj NOU #25855 (2 lipite) de la Yse Bocquet (Magheru 29B -2BR): \"Oui je comprends. Je vous demande de me confirmer si le remboursement sera bien effectué sur mon com...\"\n2026-11-28 22:53:20,736 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-11-28 22:53:20,736 [INFO] AFC is enabled with max remote calls: 10.\n2026-11-28 22:53:21,645 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-11-28 22:53:22,099 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Yse Bocquet (Magheru 29B -2BR)]: \"Hello Yse, I completely understand your concern regarding the refund method and timeframe. I have immediately forwarded your question to our manager, Alexandru, so he can check the exact details with Airbnb and confirm how and when the refund will reach your account. He will get back to you shortly!\"\n2026-11-28 22:53:22,298 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-11-28 23:03:26,807 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-28 23:03:26,998 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-11-28 23:13:27",
+  "raw_logs": "2026-11-28 22:33:07,321 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-11-28 22:33:07,837 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Yse Bocquet (Magheru 29B -2BR)]: \"Hello Yse, I completely understand your concern regarding the exact refund amount and how the refund will be processed. I have immediately forwarded your questions to our manager, Alexandru, so he can verify the exact breakdown and confirm the refund method for you. He will get back to you shortly to ensure everything is settled according to your agreement!\"\n2026-11-28 22:33:08,078 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-11-28 22:33:08,079 [INFO] 🧠 Mesaj NOU #25849 (1 lipite) de la Elena Roxana (Magheru 29A -2BR): \"Ok , mulțumesc!!!! Seara buna!!\nMesaj tradus: Okay, thank you!!!! Have a good evening!!...\"\n2026-11-28 22:33:08,080 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-11-28 22:33:08,080 [INFO] AFC is enabled with max remote calls: 10.\n2026-11-28 22:33:08,828 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-11-28 22:33:09,291 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Elena Roxana (Magheru 29A -2BR)]: \"You're very welcome, Elena! Have a wonderful evening as well, and we look forward to welcoming you soon! ✨\"\n2026-11-28 22:43:13,656 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-28 22:43:13,862 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 0\n2026-11-28 22:53:18,277 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-28 22:53:18,451 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 2\n2026-11-28 22:53:18,496 [INFO] 🧠 Mesaj NOU #25856 (1 lipite) de la Ignacio Moreno Garcia (Old Town Carada 5): \"Hi alexandru, we'll leave the apartment tomorrow at 11 more or less...\"\n2026-11-28 22:53:18,497 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-11-28 22:53:18,498 [INFO] AFC is enabled with max remote calls: 10.\n2026-11-28 22:53:19,566 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-11-28 22:53:20,119 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Ignacio Moreno Garcia (Old Town Carada 5)]: \"Hi Ignacio! Thank you for letting us know. Have a safe and pleasant journey back! Please don't forget to place the keys back inside the lockbox and scramble the code when you leave. We hope you enjoyed your stay with us at Old Town Carada 5! 🌟\"\n2026-11-28 22:53:20,734 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-11-28 22:53:20,735 [INFO] 🧠 Mesaj NOU #25855 (2 lipite) de la Yse Bocquet (Magheru 29B -2BR): \"Oui je comprends. Je vous demande de me confirmer si le remboursement sera bien effectué sur mon com...\"\n2026-11-28 22:53:20,736 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-11-28 22:53:20,736 [INFO] AFC is enabled with max remote calls: 10.\n2026-11-28 22:53:21,645 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-11-28 22:53:22,099 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Yse Bocquet (Magheru 29B -2BR)]: \"Hello Yse, I completely understand your concern regarding the refund method and timeframe. I have immediately forwarded your question to our manager, Alexandru, so he can check the exact details with Airbnb and confirm how and when the refund will reach your account. He will get back to you shortly!\"\n2026-11-28 22:53:22,298 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-11-28 23:03:26,807 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-28 23:03:26,998 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 0\n2026-11-28 23:13:32,400 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-28 23:13:32,573 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 1\n2026-11-28 23:13:32,611 [INFO] 🧠 Mesaj NOU #25860 (1 lipite) de la Yse Bocquet (Magheru 29B -2BR): \"C’est bon nous avons accepté\nMesaj tradus: It's okay, we've accepted....\"\n2026-11-28 23:13:32,611 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-11-28 23:13:32,612 [INFO] AFC is enabled with max remote calls: 10.\n2026-11-28 23:13:33,527 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-11-28 23:13:34,087 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Yse Bocquet (Magheru 29B -2BR)]: \"Hello Yse! Thank you for letting me know. I'm glad everything is settled. If you need any assistance with anything else before your stay, please feel free to reach out!\"",
+  "last_cloud_sync": "2026-11-28 23:23:36",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
