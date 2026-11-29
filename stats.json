@@ -1,11 +1,11 @@
 {
-  "updated_at": "09:28:37",
+  "updated_at": "09:39:00",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 15,
-    "time_saved_str": "12 min",
-    "actions_today": 4,
-    "last_check": "09:28"
+    "time_saved_str": "15 min",
+    "actions_today": 5,
+    "last_check": "09:39"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "3 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "3 mesaje"
+      "metric_value": "5 mesaje"
     },
     {
       "id": "clean",
@@ -34,7 +34,7 @@
       "role": "Actualizează Google Sheets și anunță echipa la check-out / bagaje",
       "status": "Activ (Sync 15m)",
       "state": "working",
-      "worked_today": "1 update-uri azi",
+      "worked_today": "2 update-uri azi",
       "metric_label": "Google Sheets",
       "metric_value": "Live Dark UI"
     },
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "11 alerte azi",
+      "worked_today": "13 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -73,6 +73,15 @@
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-11-29 09:28",
+          "time": "09:28",
+          "is_today": true,
+          "guest": "David Bildigau",
+          "guest_msg": "buna ziua! este posibil checkout la ora 12?...",
+          "text": "Hello David! Standard check-out is by 11:00 AM because our cleaning team is scheduled to prepare the apartment. I cannot confirm a late check-out right now, but I am checking immediately with the property manager and the cleaning team, and we will get back to you shortly to let you know if it is possible. Upon leaving, please remember to place the keys back inside the lockbox.",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-11-29 08:38",
           "time": "08:38",
@@ -198,18 +207,9 @@
           "guest_msg": "",
           "text": "Good evening, Andrea! Thank you for letting us know. Please don't forget to place the keys back inside the lockbox and scramble the code when you leave. Have a safe journey home, and we hope to host you again soon! 🌟",
           "source": "5StarDesk"
-        },
-        {
-          "date": "2026-11-28 12:07",
-          "time": "12:07",
-          "is_today": false,
-          "guest": "Isabela Vatavu",
-          "guest_msg": "Buna. Voi pleca maine in jur de ora 10.\nMultumesc....",
-          "text": "Hello Isabela! Thank you for letting us know. Have a safe and wonderful trip back! Please remember to leave the keys inside the lockbox and scramble the code when you depart. We hope to host you again soon at UrbanNest Bucharest! 🌟",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 1
+      "mesaje_trimise_azi": 2
     },
     {
       "name": "Magheru 29B 2BR",
@@ -360,6 +360,84 @@
         }
       ],
       "mesaje_trimise_azi": 2
+    },
+    {
+      "name": "Old Town Ghica 1",
+      "tasks_today": 1,
+      "tasks_total": 1,
+      "manual_minutes": 3,
+      "last_action": "Check-out înregistrat la ora 10:30 + Sync Tabel",
+      "last_time": "09:28",
+      "status": "working",
+      "guest": "Laura Tosetto",
+      "urgenta_azi": false,
+      "urgente_mesaje": [],
+      "mesaje_trimise": [
+        {
+          "date": "2026-11-29 09:28",
+          "time": "09:28",
+          "is_today": true,
+          "guest": "Laura Tosetto",
+          "guest_msg": "Good morning, we are planning to check out around 10 30. We would prefer to pay the fee by card, is ...",
+          "text": "Good morning Laura! Thank you for letting us know. Safe travels! Upon your departure, please kindly place the keys back inside the lockbox and scramble the code. Regarding the city tax, since your reservation is via Booking.com, you can pay via Bank transfer (EUR IBAN), Revolut, Wise, or PayPal. Let us know which method you prefer and we will provide the details right away. Have a wonderful day!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "23 Nov 2026 09:1",
+          "time": "09:16",
+          "is_today": false,
+          "guest": "Stefania Zanzottera",
+          "guest_msg": "",
+          "text": "Thank you so much, Stefania! Have a wonderful day ahead and a safe journey home! 😊 When you leave, please don't forget to place the keys back inside the lockbox and scramble the code. We hope to host you again!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "2026-11-27 09:24",
+          "time": "09:24",
+          "is_today": false,
+          "guest": "Cecilia Bica",
+          "guest_msg": "Plec acum de la apartament. A fost o sedere placuta. Multumesc\n Mesaj tradus: I'm leaving the apartm...",
+          "text": "Thank you so much for staying with us, Cecilia! We are delighted to hear you had a pleasant stay. Please don't forget to place the keys back into the lockbox and scramble the code before you leave. Have a wonderful safe trip ahead, and we hope to welcome you back to UrbanNest Bucharest soon! 🌟",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-11-26 19:02",
+          "time": "19:02",
+          "is_today": false,
+          "guest": "Cecilia Bica",
+          "guest_msg": "Buna seara. Da, va rog sa trimiteti link de plata pentru taxa de oras. De asemenea, nu am gasit cani...",
+          "text": "Good evening, Cecilia! I will send you the payment link for the city tax directly through the Airbnb Resolution Center shortly. Regarding the coffee mugs, thank you for letting me know! I have immediately informed the manager about this, and he will get back to you in the shortest time possible to help you locate them. Have a wonderful evening!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-11-26 14:07",
+          "time": "14:07",
+          "is_today": false,
+          "guest": "Cecilia Bica",
+          "guest_msg": "Multumesc\n Mesaj tradus: Thank you...",
+          "text": "You're very welcome, Cecilia! If you need anything else at all before your check-in tomorrow, just let us know. Have a wonderful day! 🌟",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-11-26 11:45",
+          "time": "11:45",
+          "is_today": false,
+          "guest": "Cecilia Bica",
+          "guest_msg": "Ajung in jur de ora 13, la ce ora e gata apartamentul?\n Mesaj tradus: I'll be there around 1:00 p.m....",
+          "text": "Hi Cecilia! Standard check-in starts at 3:00 PM (15:00), and check-out for previous guests is at 11:00 AM. We will do our best to have the apartment ready before 3:00 PM and will let you know as soon as the cleaning team finishes! If you arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment while cleaning is in progress, as long as you leave the key back in the lockbox for the cleaning team. 🧳",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-11-26 04:48",
+          "time": "04:48",
+          "is_today": false,
+          "guest": "HUI JU LINLIN HUI JU",
+          "guest_msg": "請問有訂房成功？...",
+          "text": "Hello Hui! Yes, your reservation is successfully confirmed! We are very much looking forward to hosting you at Old Town Ghica 1 on December 24, 2026. Please let us know if you have any questions before your arrival! 😊",
+          "source": "Agent AI"
+        }
+      ],
+      "mesaje_trimise_azi": 1
     },
     {
       "name": "Biserica Amzei 27",
@@ -1253,75 +1331,6 @@
       "mesaje_trimise_azi": 0
     },
     {
-      "name": "Old Town Ghica 1",
-      "tasks_today": 0,
-      "tasks_total": 0,
-      "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
-      "guest": "Fără urgențe",
-      "urgenta_azi": false,
-      "urgente_mesaje": [],
-      "mesaje_trimise": [
-        {
-          "date": "23 Nov 2026 09:1",
-          "time": "09:16",
-          "is_today": false,
-          "guest": "Stefania Zanzottera",
-          "guest_msg": "",
-          "text": "Thank you so much, Stefania! Have a wonderful day ahead and a safe journey home! 😊 When you leave, please don't forget to place the keys back inside the lockbox and scramble the code. We hope to host you again!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "2026-11-27 09:24",
-          "time": "09:24",
-          "is_today": false,
-          "guest": "Cecilia Bica",
-          "guest_msg": "Plec acum de la apartament. A fost o sedere placuta. Multumesc\n Mesaj tradus: I'm leaving the apartm...",
-          "text": "Thank you so much for staying with us, Cecilia! We are delighted to hear you had a pleasant stay. Please don't forget to place the keys back into the lockbox and scramble the code before you leave. Have a wonderful safe trip ahead, and we hope to welcome you back to UrbanNest Bucharest soon! 🌟",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-11-26 19:02",
-          "time": "19:02",
-          "is_today": false,
-          "guest": "Cecilia Bica",
-          "guest_msg": "Buna seara. Da, va rog sa trimiteti link de plata pentru taxa de oras. De asemenea, nu am gasit cani...",
-          "text": "Good evening, Cecilia! I will send you the payment link for the city tax directly through the Airbnb Resolution Center shortly. Regarding the coffee mugs, thank you for letting me know! I have immediately informed the manager about this, and he will get back to you in the shortest time possible to help you locate them. Have a wonderful evening!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-11-26 14:07",
-          "time": "14:07",
-          "is_today": false,
-          "guest": "Cecilia Bica",
-          "guest_msg": "Multumesc\n Mesaj tradus: Thank you...",
-          "text": "You're very welcome, Cecilia! If you need anything else at all before your check-in tomorrow, just let us know. Have a wonderful day! 🌟",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-11-26 11:45",
-          "time": "11:45",
-          "is_today": false,
-          "guest": "Cecilia Bica",
-          "guest_msg": "Ajung in jur de ora 13, la ce ora e gata apartamentul?\n Mesaj tradus: I'll be there around 1:00 p.m....",
-          "text": "Hi Cecilia! Standard check-in starts at 3:00 PM (15:00), and check-out for previous guests is at 11:00 AM. We will do our best to have the apartment ready before 3:00 PM and will let you know as soon as the cleaning team finishes! If you arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment while cleaning is in progress, as long as you leave the key back in the lockbox for the cleaning team. 🧳",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-11-26 04:48",
-          "time": "04:48",
-          "is_today": false,
-          "guest": "HUI JU LINLIN HUI JU",
-          "guest_msg": "請問有訂房成功？...",
-          "text": "Hello Hui! Yes, your reservation is successfully confirmed! We are very much looking forward to hosting you at Old Town Ghica 1 on December 24, 2026. Please let us know if you have any questions before your arrival! 😊",
-          "source": "Agent AI"
-        }
-      ],
-      "mesaje_trimise_azi": 0
-    },
-    {
       "name": "Old Town Tonitza 11 B",
       "tasks_today": 0,
       "tasks_total": 0,
@@ -1908,6 +1917,48 @@
   ],
   "feed": [
     {
+      "time": "09:28",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-11-29 09:28:59,570 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "09:28",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-11-29 09:28:59,107 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> David Bildigau (Campineanu22 B)]: \"Hello David! Standard",
+      "type": "success"
+    },
+    {
+      "time": "09:28",
+      "icon": "📲",
+      "title": "Notificare WhatsApp & Sincronizare",
+      "desc": "2026-11-29 09:28:47,655 [INFO] 🧠 Mesaj NOU #25886 (1 lipite) de la David Bildigau (Campineanu22 B): \"buna ziua! est",
+      "type": "warning"
+    },
+    {
+      "time": "09:28",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-11-29 09:28:47,655 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "09:28",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-11-29 09:28:47,386 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Laura Tosetto (Old Town Ghica 1)]: \"Good morning Laura! ",
+      "type": "success"
+    },
+    {
+      "time": "09:28",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-11-29 09:28:41,534 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 2",
+      "type": "info"
+    },
+    {
       "time": "09:18",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1920,52 +1971,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-11-29 09:08:30,650 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "08:58",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-11-29 08:58:25,661 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "08:48",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-11-29 08:48:20,816 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "08:38",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-11-29 08:38:16,134 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "08:38",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-11-29 08:38:15,592 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Isabela Vatavu (Campineanu22 B)]: \"Good morning, Isabela",
-      "type": "success"
-    },
-    {
-      "time": "08:38",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-11-29 08:38:13,583 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "08:28",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-11-29 08:28:08,948 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-11-29 07:07:30,954 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 07:07:31,177 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 07:17:35,459 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 07:17:35,679 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 07:27:41,026 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 07:27:41,219 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 07:37:45,628 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 07:37:45,834 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 07:47:50,245 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 07:47:50,487 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 07:57:55,295 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 07:57:55,473 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 08:07:59,736 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 08:07:59,918 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 08:18:04,270 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 08:18:04,507 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 08:28:08,780 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 08:28:08,948 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 08:38:13,406 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 08:38:13,583 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 1\n2026-11-29 08:38:13,620 [INFO] 🧠 Mesaj NOU #25876 (1 lipite) de la Isabela Vatavu (Campineanu22 B): \"Buna dimineata. Am lasat cheia la locul si in conditiile definite.\nO zi buna...\"\n2026-11-29 08:38:13,621 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-11-29 08:38:13,621 [INFO] AFC is enabled with max remote calls: 10.\n2026-11-29 08:38:14,754 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-11-29 08:38:15,592 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Isabela Vatavu (Campineanu22 B)]: \"Good morning, Isabela! Thank you so much for letting us know and for following the instructions to leave the keys in the lockbox. We hope you enjoyed your stay with us at UrbanNest Bucharest and wish you a safe and pleasant journey back! We would love to host you again in the future! 🌟\"\n2026-11-29 08:38:16,134 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-11-29 08:48:20,613 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 08:48:20,816 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 08:58:25,439 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 08:58:25,661 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 09:08:30,406 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 09:08:30,650 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 09:18:35,116 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 09:18:35,322 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-11-29 09:28:37",
+  "raw_logs": "2026-11-29 08:18:04,270 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 08:18:04,507 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 08:28:08,780 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 08:28:08,948 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 08:38:13,406 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 08:38:13,583 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 1\n2026-11-29 08:38:13,620 [INFO] 🧠 Mesaj NOU #25876 (1 lipite) de la Isabela Vatavu (Campineanu22 B): \"Buna dimineata. Am lasat cheia la locul si in conditiile definite.\nO zi buna...\"\n2026-11-29 08:38:13,621 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-11-29 08:38:13,621 [INFO] AFC is enabled with max remote calls: 10.\n2026-11-29 08:38:14,754 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-11-29 08:38:15,592 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Isabela Vatavu (Campineanu22 B)]: \"Good morning, Isabela! Thank you so much for letting us know and for following the instructions to leave the keys in the lockbox. We hope you enjoyed your stay with us at UrbanNest Bucharest and wish you a safe and pleasant journey back! We would love to host you again in the future! 🌟\"\n2026-11-29 08:38:16,134 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-11-29 08:48:20,613 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 08:48:20,816 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 08:58:25,439 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 08:58:25,661 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 09:08:30,406 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 09:08:30,650 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 09:18:35,116 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 09:18:35,322 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-11-29 09:28:41,354 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 09:28:41,534 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 2\n2026-11-29 09:28:41,564 [INFO] 🧠 Mesaj NOU #25885 (1 lipite) de la Laura Tosetto (Old Town Ghica 1): \"Good morning, we are planning to check out around 10 30. We would prefer to pay the fee by card, is ...\"\n2026-11-29 09:28:41,566 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-11-29 09:28:41,566 [INFO] AFC is enabled with max remote calls: 10.\n2026-11-29 09:28:46,205 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-11-29 09:28:47,386 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Laura Tosetto (Old Town Ghica 1)]: \"Good morning Laura! Thank you for letting us know. Safe travels! Upon your departure, please kindly place the keys back inside the lockbox and scramble the code. Regarding the city tax, since your reservation is via Booking.com, you can pay via Bank transfer (EUR IBAN), Revolut, Wise, or PayPal. Let us know which method you prefer and we will provide the details right away. Have a wonderful day!\"\n2026-11-29 09:28:47,655 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-11-29 09:28:47,655 [INFO] 🧠 Mesaj NOU #25886 (1 lipite) de la David Bildigau (Campineanu22 B): \"buna ziua! este posibil checkout la ora 12?...\"\n2026-11-29 09:28:47,656 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-11-29 09:28:47,657 [INFO] AFC is enabled with max remote calls: 10.\n2026-11-29 09:28:58,180 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-11-29 09:28:59,107 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> David Bildigau (Campineanu22 B)]: \"Hello David! Standard check-out is by 11:00 AM because our cleaning team is scheduled to prepare the apartment. I cannot confirm a late check-out right now, but I am checking immediately with the property manager and the cleaning team, and we will get back to you shortly to let you know if it is possible. Upon leaving, please remember to place the keys back inside the lockbox.\"\n2026-11-29 09:28:59,570 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!",
+  "last_cloud_sync": "2026-11-29 09:39:00",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
