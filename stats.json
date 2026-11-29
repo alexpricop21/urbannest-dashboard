@@ -1,11 +1,11 @@
 {
-  "updated_at": "18:03:44",
+  "updated_at": "18:13:51",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 15,
     "time_saved_str": "57 min",
     "actions_today": 19,
-    "last_check": "18:03"
+    "last_check": "18:13"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "16 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "18 mesaje"
+      "metric_value": "22 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "7 alerte azi",
+      "worked_today": "8 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -479,6 +479,15 @@
           "source": "Agent AI"
         },
         {
+          "date": "25 Nov 2026 13:2",
+          "time": "13:26",
+          "is_today": false,
+          "guest": "Balaceanu Sebi",
+          "guest_msg": "",
+          "text": "You're very welcome, Balaceanu! Let us know if you need anything else before your arrival. Have a wonderful day! 🌟",
+          "source": "5StarDesk"
+        },
+        {
           "date": "25 Nov 2026 13:1",
           "time": "13:16",
           "is_today": false,
@@ -584,15 +593,6 @@
           "guest": "Boaz Shoshan",
           "guest_msg": "",
           "text": "You're very welcome, Boaz! 😊 Please let us know if you need anything else during your stay at Old Town Tonitza 11 B. Have a wonderful time!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "22 Nov 2026 15:3",
-          "time": "15:34",
-          "is_today": false,
-          "guest": "Boaz Shoshan",
-          "guest_msg": "",
-          "text": "Hi Boaz! I am very sorry for the inconvenience with the Wi-Fi. I have just notified the property manager right now, who is immediately checking the issue and will get back to you as quickly as possible to help you get connected!",
           "source": "5StarDesk"
         }
       ],
@@ -1194,13 +1194,22 @@
       "tasks_today": 0,
       "tasks_total": 0,
       "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
+      "last_action": "A analizat mesajul oaspetelui",
+      "last_time": "17:57",
+      "status": "working",
       "guest": "Elena Roxana (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-11-29 18:03",
+          "time": "18:03",
+          "is_today": true,
+          "guest": "Elena Roxana",
+          "guest_msg": "Hei, inca nu am ajuns acasa\n Mesaj tradus: Hey, I'm not home yet. | Dar cand am lasat bagajul erau ...",
+          "text": "Hi Elena! Thank you so much for letting us know about this. I have immediately notified the property manager right now to check with the building administration and ensure everything is completely safe and in order. We will get back to you shortly. Have a safe trip back to the apartment!",
+          "source": "Agent AI"
+        },
         {
           "date": "25 Nov 2026 22:2",
           "time": "22:23",
@@ -1326,18 +1335,9 @@
           "guest_msg": "",
           "text": "Hi Razvan! As our manager is reviewing your request regarding alternative options and your feedback, he will contact you by phone shortly to discuss everything with you. Thank you for your patience and understanding! 🙏",
           "source": "5StarDesk"
-        },
-        {
-          "date": "22 Nov 2026 17:2",
-          "time": "17:29",
-          "is_today": false,
-          "guest": "Razvan Prata",
-          "guest_msg": "",
-          "text": "Hi Razvan! Thank you for following up. I have notified our manager once again about your request regarding alternative options and your feedback. He is reviewing the situation and will contact you by phone shortly. Thank you very much for your patience!",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 0
+      "mesaje_trimise_azi": 1
     },
     {
       "name": "Magheru 29C 2BR",
@@ -1926,6 +1926,27 @@
   ],
   "feed": [
     {
+      "time": "18:03",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-11-29 18:03:50,351 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "18:03",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-11-29 18:03:50,136 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Elena Roxana (Magheru 29A -2BR)]: \"Hi Elena! Thank you s",
+      "type": "success"
+    },
+    {
+      "time": "18:03",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-11-29 18:03:48,204 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "17:53",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1959,31 +1980,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-11-29 17:13:22,005 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "17:03",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-11-29 17:03:15,450 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "16:53",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-11-29 16:53:09,497 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "16:43",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-11-29 16:43:04,958 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-11-29 15:32:28,641 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 15:42:34,636 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 15:42:34,822 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 15:52:39,130 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 15:52:39,340 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 16:02:43,962 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 16:02:44,162 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 16:12:48,491 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 16:12:48,645 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 1\n2026-11-29 16:12:48,686 [INFO] 🧠 Mesaj NOU #25945 (1 lipite) de la Francesco Cornacchia (Old Town Victoriei 25): \"Ciao, lasceremo la camera domani mattina alle 6. Per quanto riguarda la tassa di soggiorno, l’ho già...\"\n2026-11-29 16:12:48,687 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-11-29 16:12:48,688 [INFO] AFC is enabled with max remote calls: 10.\n2026-11-29 16:12:49,854 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-11-29 16:12:50,489 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Francesco Cornacchia (Old Town Victoriei 25)]: \"Hello Francesco! Thank you for letting us know. We have noted down your check-out for 06:00 tomorrow morning. Also, thank you for confirming the city tax payment. When you leave, please remember to place the keys back inside the lockbox and scramble the code. Have a wonderful rest of your stay and a safe journey home! 🌟\"\n2026-11-29 16:12:50,797 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-11-29 16:22:55,233 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 16:22:55,420 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 16:33:00,031 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 16:33:00,301 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 16:43:04,783 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 16:43:04,958 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 16:53:09,299 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 16:53:09,497 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 17:03:15,236 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 17:03:15,450 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 17:13:21,802 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 17:13:22,005 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 17:23:26,925 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 17:23:27,120 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 17:33:33,222 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 17:33:33,427 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 17:43:37,879 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 17:43:38,168 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 17:53:42,632 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 17:53:42,851 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-11-29 18:03:44",
+  "raw_logs": "2026-11-29 16:12:48,686 [INFO] 🧠 Mesaj NOU #25945 (1 lipite) de la Francesco Cornacchia (Old Town Victoriei 25): \"Ciao, lasceremo la camera domani mattina alle 6. Per quanto riguarda la tassa di soggiorno, l’ho già...\"\n2026-11-29 16:12:48,687 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-11-29 16:12:48,688 [INFO] AFC is enabled with max remote calls: 10.\n2026-11-29 16:12:49,854 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-11-29 16:12:50,489 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Francesco Cornacchia (Old Town Victoriei 25)]: \"Hello Francesco! Thank you for letting us know. We have noted down your check-out for 06:00 tomorrow morning. Also, thank you for confirming the city tax payment. When you leave, please remember to place the keys back inside the lockbox and scramble the code. Have a wonderful rest of your stay and a safe journey home! 🌟\"\n2026-11-29 16:12:50,797 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-11-29 16:22:55,233 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 16:22:55,420 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 16:33:00,031 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 16:33:00,301 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 16:43:04,783 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 16:43:04,958 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 16:53:09,299 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 16:53:09,497 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 17:03:15,236 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 17:03:15,450 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 17:13:21,802 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 17:13:22,005 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 17:23:26,925 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 17:23:27,120 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 17:33:33,222 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 17:33:33,427 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 17:43:37,879 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 17:43:38,168 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 17:53:42,632 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 17:53:42,851 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 0\n2026-11-29 18:03:48,017 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-11-29 18:03:48,204 [INFO] 📊 Conversatii verificate: 83 | Rezervari cu mesaje NOI: 1\n2026-11-29 18:03:48,249 [INFO] 🧠 Mesaj NOU #25963 (4 lipite) de la Elena Roxana (Magheru 29A -2BR): \"Hei, inca nu am ajuns acasa\nMesaj tradus: Hey, I'm not home yet. | Dar cand am lasat bagajul erau ...\"\n2026-11-29 18:03:48,250 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-11-29 18:03:48,250 [INFO] AFC is enabled with max remote calls: 10.\n2026-11-29 18:03:49,335 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-11-29 18:03:50,136 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Elena Roxana (Magheru 29A -2BR)]: \"Hi Elena! Thank you so much for letting us know about this. I have immediately notified the property manager right now to check with the building administration and ensure everything is completely safe and in order. We will get back to you shortly. Have a safe trip back to the apartment!\"\n2026-11-29 18:03:50,351 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+  "last_cloud_sync": "2026-11-29 18:13:51",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
