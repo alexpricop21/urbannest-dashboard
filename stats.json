@@ -1,11 +1,11 @@
 {
-  "updated_at": "22:31:36",
+  "updated_at": "22:41:45",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 49,
-    "time_saved_str": "2h 9m",
-    "actions_today": 43,
-    "last_check": "22:31"
+    "time_saved_str": "2h 15m",
+    "actions_today": 45,
+    "last_check": "22:41"
   },
   "core_agents": [
     {
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "35 răspunsuri azi",
+      "worked_today": "36 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "53 mesaje"
+      "metric_value": "54 mesaje"
     },
     {
       "id": "clean",
@@ -34,7 +34,7 @@
       "role": "Actualizează Google Sheets și anunță echipa la check-out / bagaje",
       "status": "Activ (Sync 15m)",
       "state": "working",
-      "worked_today": "1 update-uri azi",
+      "worked_today": "2 update-uri azi",
       "metric_label": "Google Sheets",
       "metric_value": "Live Dark UI"
     },
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "10 alerte azi",
+      "worked_today": "11 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -367,12 +367,21 @@
       "tasks_total": 5,
       "manual_minutes": 15,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "21:10",
+      "last_time": "22:29",
       "status": "working",
       "guest": "Riley Stevenson (Check-out azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-01 22:31",
+          "time": "22:31",
+          "is_today": true,
+          "guest": "Tonya Railean",
+          "guest_msg": "Okay, thank you about information...",
+          "text": "You're very welcome, Tonya! 😊 If you need anything else or if there's any update regarding the hot water, please let us know. Have a wonderful evening!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-01 21:10",
           "time": "21:10",
@@ -498,26 +507,17 @@
           "guest_msg": "",
           "text": "Hi Gabriel! 🏙️ The building is located at Bd. Magheru nr. 29. Regarding the block/staircase details, all exact access instructions and key details will be sent to you automatically 1 day before your arrival. Let us know if you need anything else! ✨",
           "source": "5StarDesk"
-        },
-        {
-          "date": "26 Nov 2026 16:3",
-          "time": "16:39",
-          "is_today": false,
-          "guest": "Yse Bocquet",
-          "guest_msg": "",
-          "text": "You're very welcome, Yse! 😊 If you need anything else before your arrival, just let me know. Have a wonderful day!",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 5
+      "mesaje_trimise_azi": 6
     },
     {
       "name": "Biserica Amzei 27",
-      "tasks_today": 2,
-      "tasks_total": 2,
-      "manual_minutes": 6,
+      "tasks_today": 3,
+      "tasks_total": 3,
+      "manual_minutes": 9,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "22:12",
+      "last_time": "22:21",
       "status": "working",
       "guest": "Ally McLean (Check-in azi)",
       "urgenta_azi": false,
@@ -1499,6 +1499,75 @@
       "mesaje_trimise_azi": 1
     },
     {
+      "name": "Rigas29 2BR",
+      "tasks_today": 1,
+      "tasks_total": 1,
+      "manual_minutes": 3,
+      "last_action": "Check-out înregistrat la ora 11:00 + Sync Tabel",
+      "last_time": "22:31",
+      "status": "working",
+      "guest": "Joseph Grech (Check-in azi)",
+      "urgenta_azi": false,
+      "urgente_mesaje": [],
+      "mesaje_trimise": [
+        {
+          "date": "2026-12-01 22:31",
+          "time": "22:31",
+          "is_today": true,
+          "guest": "Emanuela Bejan",
+          "guest_msg": "Hi! We'll be checking out at 11:00 AM. Thank you!...",
+          "text": "Hi Emanuela! Thank you for letting us know. We hope you enjoyed your stay with us at UrbanNest Bucharest! When leaving, please kindly remember to place the keys back inside the keybox and scramble the code. Have a safe trip back home, and we hope to welcome you again!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "24 Nov 2026 23:0",
+          "time": "23:01",
+          "is_today": false,
+          "guest": "Matteo Duke",
+          "guest_msg": "",
+          "text": "Thank you for confirming your payment, Matteo! 😊 We will check our PayPal account to verify the transaction shortly. We appreciate your promptness! 🌟",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "2026-11-30 22:38",
+          "time": "22:38",
+          "is_today": false,
+          "guest": "Daniel Savu",
+          "guest_msg": "Salut. Îmi poți da locația de la cazare ?...",
+          "text": "Hello Daniel! 👋 All exact check-in instructions, including the address and access details, are sent automatically via a dedicated message 1 day before your arrival date. If you need anything else in the meantime, just let me know! 😊",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-11-30 11:02",
+          "time": "11:02",
+          "is_today": false,
+          "guest": "Luca Corrado Maggio",
+          "guest_msg": "Hello thanks for the reminder,we are leaving the apartment now. Thanks for all have a good day...",
+          "text": "Thank you for staying with us, Luca! Have a wonderful trip back home and a great rest of the day. Safe travels! 🌟",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-11-27 23:10",
+          "time": "23:10",
+          "is_today": false,
+          "guest": "Ali Riza Gayirhan",
+          "guest_msg": "I'd like to request check-in at 12:00 - 13:00. Is this ok?...",
+          "text": "Hello Ali! 👋 Standard check-in starts at 3:00 PM (15:00). We will do our best to have the apartment ready before 3:00 PM and will let you know as soon as the cleaning team finishes! Also, if you arrive after 11:00 AM, you are welcome to drop off your luggage in the apartment as long as you leave the key back in the lockbox for the cleaners. Let us know if you have any other questions!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-11-27 17:37",
+          "time": "17:37",
+          "is_today": false,
+          "guest": "Sergio Rodriguez Rubio",
+          "guest_msg": "Hola! Necesitaremos el sofá cama para el niño, por favor prepare las sábanas...",
+          "text": "Hello Sergio! 👋 Noted, we will make sure the sofa bed is prepared for your child. For reference, to extend the sofa bed, you just need to lift and pull the seat towards you. If you need anything else, please let us know! 😊",
+          "source": "Agent AI"
+        }
+      ],
+      "mesaje_trimise_azi": 1
+    },
+    {
       "name": "Kogalniceanu 9 1BR",
       "tasks_today": 0,
       "tasks_total": 0,
@@ -1743,66 +1812,6 @@
         }
       ],
       "mesaje_trimise_azi": 0
-    },
-    {
-      "name": "Rigas29 2BR",
-      "tasks_today": 0,
-      "tasks_total": 0,
-      "manual_minutes": 0,
-      "last_action": "A analizat mesajul oaspetelui",
-      "last_time": "22:19",
-      "status": "working",
-      "guest": "Joseph Grech (Check-in azi)",
-      "urgenta_azi": false,
-      "urgente_mesaje": [],
-      "mesaje_trimise": [
-        {
-          "date": "24 Nov 2026 23:0",
-          "time": "23:01",
-          "is_today": false,
-          "guest": "Matteo Duke",
-          "guest_msg": "",
-          "text": "Thank you for confirming your payment, Matteo! 😊 We will check our PayPal account to verify the transaction shortly. We appreciate your promptness! 🌟",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "2026-11-30 22:38",
-          "time": "22:38",
-          "is_today": false,
-          "guest": "Daniel Savu",
-          "guest_msg": "Salut. Îmi poți da locația de la cazare ?...",
-          "text": "Hello Daniel! 👋 All exact check-in instructions, including the address and access details, are sent automatically via a dedicated message 1 day before your arrival date. If you need anything else in the meantime, just let me know! 😊",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-11-30 11:02",
-          "time": "11:02",
-          "is_today": false,
-          "guest": "Luca Corrado Maggio",
-          "guest_msg": "Hello thanks for the reminder,we are leaving the apartment now. Thanks for all have a good day...",
-          "text": "Thank you for staying with us, Luca! Have a wonderful trip back home and a great rest of the day. Safe travels! 🌟",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-11-27 23:10",
-          "time": "23:10",
-          "is_today": false,
-          "guest": "Ali Riza Gayirhan",
-          "guest_msg": "I'd like to request check-in at 12:00 - 13:00. Is this ok?...",
-          "text": "Hello Ali! 👋 Standard check-in starts at 3:00 PM (15:00). We will do our best to have the apartment ready before 3:00 PM and will let you know as soon as the cleaning team finishes! Also, if you arrive after 11:00 AM, you are welcome to drop off your luggage in the apartment as long as you leave the key back in the lockbox for the cleaners. Let us know if you have any other questions!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-11-27 17:37",
-          "time": "17:37",
-          "is_today": false,
-          "guest": "Sergio Rodriguez Rubio",
-          "guest_msg": "Hola! Necesitaremos el sofá cama para el niño, por favor prepare las sábanas...",
-          "text": "Hello Sergio! 👋 Noted, we will make sure the sofa bed is prepared for your child. For reference, to extend the sofa bed, you just need to lift and pull the seat towards you. If you need anything else, please let us know! 😊",
-          "source": "Agent AI"
-        }
-      ],
-      "mesaje_trimise_azi": 0
     }
   ],
   "reviews_skipped": [
@@ -1863,6 +1872,34 @@
   ],
   "feed": [
     {
+      "time": "22:31",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-01 22:31:44,669 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "22:31",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-01 22:31:43,877 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Emanuela Bejan (Rigas29 -2BR)]: \"Hi Emanuela! Thank you ",
+      "type": "success"
+    },
+    {
+      "time": "22:31",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-01 22:31:41,752 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Tonya Railean (Magheru 29B -2BR)]: \"You're very welcome,",
+      "type": "success"
+    },
+    {
+      "time": "22:31",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-01 22:31:40,329 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 2",
+      "type": "info"
+    },
+    {
       "time": "22:21",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1889,38 +1926,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-01 22:21:16,239 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 5",
       "type": "success"
-    },
-    {
-      "time": "22:21",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-01 22:21:15,586 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alexia-Maria Bolea (Biserica Amzei 27)]: \"Have a safe dr",
-      "type": "success"
-    },
-    {
-      "time": "22:21",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-01 22:21:14,122 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 2",
-      "type": "info"
-    },
-    {
-      "time": "22:11",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-01 22:11:09,268 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alexia-Maria Bolea (Biserica Amzei 27)]: \"Good evening, ",
-      "type": "success"
-    },
-    {
-      "time": "22:11",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-01 22:11:07,650 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-01 22:01:03,099 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-01 22:11:07,441 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 22:11:07,650 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-01 22:11:07,681 [INFO] 🧠 Mesaj NOU #26215 (2 lipite) de la Alexia-Maria Bolea (Biserica Amzei 27): \"Buna seara! Noi vom ajunge pe la 02:00-02:30 in bucuresti\nMesaj tradus: Good evening! We will be a...\"\n2026-12-01 22:11:07,681 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 22:11:07,682 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 22:11:08,672 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 22:11:09,268 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alexia-Maria Bolea (Biserica Amzei 27)]: \"Good evening, Alexia-maria! 🌙 There is no problem at all with your late arrival. Since you have self check-in, you can enter the apartment anytime after 3:00 PM. All the exact check-in instructions and access details will be sent automatically to you 1 day before your arrival. Have a safe trip to Bucharest, and we look forward to hosting you! 😊\"\n2026-12-01 22:21:13,935 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 22:21:14,122 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 2\n2026-12-01 22:21:14,154 [INFO] 🧠 Mesaj NOU #26217 (1 lipite) de la Alexia-Maria Bolea (Biserica Amzei 27): \"in noaptea aceasta ajungem, suntem pe drum.\nMesaj tradus: We'll arrive tonight. We're on our way....\"\n2026-12-01 22:21:14,154 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 22:21:14,155 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 22:21:15,113 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 22:21:15,586 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alexia-Maria Bolea (Biserica Amzei 27)]: \"Have a safe drive to Bucharest, Alexia-maria! 🚗✨ We look forward to hosting you. Remember that you have self check-in, so you can enter the apartment anytime after 3:00 PM. See you soon!\"\n2026-12-01 22:21:15,588 [INFO] 🧠 Mesaj NOU #26218 (1 lipite) de la Emanuela Bejan (Rigas29 -2BR): \"Hi! We'll be checking out at 11:00 AM. Thank you!...\"\n2026-12-01 22:21:15,589 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 22:21:15,589 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 22:21:16,238 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-01 22:21:16,239 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-01 22:21:16,239 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-01 22:21:16,239 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 22:21:16,335 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-01 22:21:16,336 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-01 22:21:16,336 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-01 22:21:16,336 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 22:21:16,438 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-01 22:21:16,439 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-01 22:21:16,439 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-01 22:21:16,439 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 22:21:35,652 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-01 22:21:35,653 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-01 22:21:35,653 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #26218: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
-  "last_cloud_sync": "2026-12-01 22:31:36",
+  "raw_logs": "2026-12-01 22:21:14,154 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 22:21:14,155 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 22:21:15,113 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 22:21:15,586 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alexia-Maria Bolea (Biserica Amzei 27)]: \"Have a safe drive to Bucharest, Alexia-maria! 🚗✨ We look forward to hosting you. Remember that you have self check-in, so you can enter the apartment anytime after 3:00 PM. See you soon!\"\n2026-12-01 22:21:15,588 [INFO] 🧠 Mesaj NOU #26218 (1 lipite) de la Emanuela Bejan (Rigas29 -2BR): \"Hi! We'll be checking out at 11:00 AM. Thank you!...\"\n2026-12-01 22:21:15,589 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 22:21:15,589 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 22:21:16,238 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-01 22:21:16,239 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-01 22:21:16,239 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-01 22:21:16,239 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 22:21:16,335 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-01 22:21:16,336 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-01 22:21:16,336 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-01 22:21:16,336 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 22:21:16,438 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-01 22:21:16,439 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-01 22:21:16,439 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-01 22:21:16,439 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 22:21:35,652 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-01 22:21:35,653 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-01 22:21:35,653 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #26218: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}\n2026-12-01 22:31:40,144 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 22:31:40,329 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 2\n2026-12-01 22:31:40,366 [INFO] 🧠 Mesaj NOU #26220 (1 lipite) de la Tonya Railean (Magheru 29B -2BR): \"Okay, thank you about information...\"\n2026-12-01 22:31:40,367 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 22:31:40,368 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 22:31:41,273 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 22:31:41,752 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Tonya Railean (Magheru 29B -2BR)]: \"You're very welcome, Tonya! 😊 If you need anything else or if there's any update regarding the hot water, please let us know. Have a wonderful evening!\"\n2026-12-01 22:31:41,754 [INFO] 🧠 Mesaj NOU #26218 (1 lipite) de la Emanuela Bejan (Rigas29 -2BR): \"Hi! We'll be checking out at 11:00 AM. Thank you!...\"\n2026-12-01 22:31:41,755 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 22:31:41,755 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 22:31:42,704 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 22:31:43,877 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Emanuela Bejan (Rigas29 -2BR)]: \"Hi Emanuela! Thank you for letting us know. We hope you enjoyed your stay with us at UrbanNest Bucharest! When leaving, please kindly remember to place the keys back inside the keybox and scramble the code. Have a safe trip back home, and we hope to welcome you again!\"\n2026-12-01 22:31:44,669 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+  "last_cloud_sync": "2026-12-01 22:41:45",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
