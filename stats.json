@@ -1,11 +1,11 @@
 {
-  "updated_at": "18:49:11",
+  "updated_at": "18:59:16",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 48,
-    "time_saved_str": "1h 18m",
-    "actions_today": 26,
-    "last_check": "18:49"
+    "time_saved_str": "1h 21m",
+    "actions_today": 27,
+    "last_check": "18:59"
   },
   "core_agents": [
     {
@@ -24,7 +24,7 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "25 răspunsuri azi",
+      "worked_today": "26 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
       "metric_value": "41 mesaje"
     },
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "16 alerte azi",
+      "worked_today": "15 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -63,11 +63,11 @@
   "apartments": [
     {
       "name": "Magheru 29A 2BR",
-      "tasks_today": 8,
-      "tasks_total": 8,
-      "manual_minutes": 24,
+      "tasks_today": 9,
+      "tasks_total": 9,
+      "manual_minutes": 27,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "18:29",
+      "last_time": "18:39",
       "status": "working",
       "guest": "Laura Maria Ionescu (Check-in azi)",
       "urgenta_azi": false,
@@ -1854,6 +1854,13 @@
   ],
   "feed": [
     {
+      "time": "18:49",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-01 18:49:15,406 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
+    {
       "time": "18:39",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1901,17 +1908,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-01 18:18:57,197 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
       "type": "success"
-    },
-    {
-      "time": "18:18",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-01 18:18:56,974 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Emmanuell Norbert Tulbure (Magheru 29A -2BR)]: \"Hello Em",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-01 17:58:43,101 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 17:58:43,256 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-01 18:08:47,729 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 18:08:47,930 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-01 18:08:47,966 [INFO] 🧠 Mesaj NOU #26179 (1 lipite) de la Tonya Railean (Magheru 29B -2BR): \"Hey! We don't have hot water. How can we turn it on?...\"\n2026-12-01 18:08:47,967 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 18:08:47,967 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 18:08:49,756 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 18:08:50,299 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Tonya Railean (Magheru 29B -2BR)]: \"Hi Tonya! I am so sorry for this inconvenience! I have just notified our property manager right now about the hot water issue, and he is checking it immediately or contacting the building administration to resolve it as quickly as possible. We will get back to you shortly!\"\n2026-12-01 18:08:50,593 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-01 18:18:55,060 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 18:18:55,239 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-01 18:18:55,270 [INFO] 🧠 Mesaj NOU #26181 (1 lipite) de la Emmanuell Norbert Tulbure (Magheru 29A -2BR): \"Buna seara. Stiti cumva de la ce ora se da caldura?\nCaloriferele sunt reci, ac-ul din camera dupa 1...\"\n2026-12-01 18:18:55,271 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 18:18:55,271 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 18:18:56,440 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 18:18:56,974 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Emmanuell Norbert Tulbure (Magheru 29A -2BR)]: \"Hello Emmanuell! I am very sorry for the inconvenience with the heating and the air conditioning. I have just notified our property manager right now about this issue, and he is immediately looking into it and will get back to you as quickly as possible to resolve it. Thank you for your patience!\"\n2026-12-01 18:18:57,197 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-01 18:29:01,890 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 18:29:02,132 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-01 18:29:02,162 [INFO] 🧠 Mesaj NOU #26185 (3 lipite) de la Emmanuell Norbert Tulbure (Magheru 29A -2BR): \"Multumesc. Daca vine putina caldura la calorifere e perfect, dar ma gandesc ca tine de cet nu de dvs...\"\n2026-12-01 18:29:02,162 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 18:29:02,163 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 18:29:03,283 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 18:29:03,872 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Emmanuell Norbert Tulbure (Magheru 29A -2BR)]: \"Hello Emmanuell! I am very sorry that the heating and hot water are still not working properly. I have immediately updated our property manager with these new details, and he is following up on this with urgency. Thank you for your continued patience and understanding!\"\n2026-12-01 18:29:04,110 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-01 18:39:08,649 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 18:39:08,870 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-01 18:39:08,899 [INFO] 🧠 Mesaj NOU #26187 (1 lipite) de la Emmanuell Norbert Tulbure (Magheru 29A -2BR): \"Multumesc!...\"\n2026-12-01 18:39:08,900 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 18:39:08,900 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 18:39:10,127 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 18:39:10,612 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Emmanuell Norbert Tulbure (Magheru 29A -2BR)]: \"You are very welcome, Emmanuell! Our property manager is actively looking into the heating and hot water issue right now and will get back to you as quickly as possible. Thank you for your continued patience!\"\n2026-12-01 18:39:10,855 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
-  "last_cloud_sync": "2026-12-01 18:49:11",
+  "raw_logs": "2026-12-01 18:08:47,729 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 18:08:47,930 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-01 18:08:47,966 [INFO] 🧠 Mesaj NOU #26179 (1 lipite) de la Tonya Railean (Magheru 29B -2BR): \"Hey! We don't have hot water. How can we turn it on?...\"\n2026-12-01 18:08:47,967 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 18:08:47,967 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 18:08:49,756 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 18:08:50,299 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Tonya Railean (Magheru 29B -2BR)]: \"Hi Tonya! I am so sorry for this inconvenience! I have just notified our property manager right now about the hot water issue, and he is checking it immediately or contacting the building administration to resolve it as quickly as possible. We will get back to you shortly!\"\n2026-12-01 18:08:50,593 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-01 18:18:55,060 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 18:18:55,239 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-01 18:18:55,270 [INFO] 🧠 Mesaj NOU #26181 (1 lipite) de la Emmanuell Norbert Tulbure (Magheru 29A -2BR): \"Buna seara. Stiti cumva de la ce ora se da caldura?\nCaloriferele sunt reci, ac-ul din camera dupa 1...\"\n2026-12-01 18:18:55,271 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 18:18:55,271 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 18:18:56,440 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 18:18:56,974 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Emmanuell Norbert Tulbure (Magheru 29A -2BR)]: \"Hello Emmanuell! I am very sorry for the inconvenience with the heating and the air conditioning. I have just notified our property manager right now about this issue, and he is immediately looking into it and will get back to you as quickly as possible to resolve it. Thank you for your patience!\"\n2026-12-01 18:18:57,197 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-01 18:29:01,890 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 18:29:02,132 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-01 18:29:02,162 [INFO] 🧠 Mesaj NOU #26185 (3 lipite) de la Emmanuell Norbert Tulbure (Magheru 29A -2BR): \"Multumesc. Daca vine putina caldura la calorifere e perfect, dar ma gandesc ca tine de cet nu de dvs...\"\n2026-12-01 18:29:02,162 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 18:29:02,163 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 18:29:03,283 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 18:29:03,872 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Emmanuell Norbert Tulbure (Magheru 29A -2BR)]: \"Hello Emmanuell! I am very sorry that the heating and hot water are still not working properly. I have immediately updated our property manager with these new details, and he is following up on this with urgency. Thank you for your continued patience and understanding!\"\n2026-12-01 18:29:04,110 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-01 18:39:08,649 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 18:39:08,870 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-01 18:39:08,899 [INFO] 🧠 Mesaj NOU #26187 (1 lipite) de la Emmanuell Norbert Tulbure (Magheru 29A -2BR): \"Multumesc!...\"\n2026-12-01 18:39:08,900 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 18:39:08,900 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 18:39:10,127 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 18:39:10,612 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Emmanuell Norbert Tulbure (Magheru 29A -2BR)]: \"You are very welcome, Emmanuell! Our property manager is actively looking into the heating and hot water issue right now and will get back to you as quickly as possible. Thank you for your continued patience!\"\n2026-12-01 18:39:10,855 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-01 18:49:15,220 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 18:49:15,406 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
+  "last_cloud_sync": "2026-12-01 18:59:16",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
