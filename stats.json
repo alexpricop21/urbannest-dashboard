@@ -1,11 +1,11 @@
 {
-  "updated_at": "18:18:51",
+  "updated_at": "18:28:58",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 48,
-    "time_saved_str": "1h 9m",
-    "actions_today": 23,
-    "last_check": "18:18"
+    "time_saved_str": "1h 12m",
+    "actions_today": 24,
+    "last_check": "18:28"
   },
   "core_agents": [
     {
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "22 răspunsuri azi",
+      "worked_today": "23 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "36 mesaje"
+      "metric_value": "37 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "14 alerte azi",
+      "worked_today": "15 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -67,12 +67,21 @@
       "tasks_total": 6,
       "manual_minutes": 18,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "13:16",
+      "last_time": "18:13",
       "status": "working",
       "guest": "Laura Maria Ionescu (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-01 18:18",
+          "time": "18:18",
+          "is_today": true,
+          "guest": "Emmanuell Norbert Tulbure",
+          "guest_msg": "Buna seara. Stiti cumva de la ce ora se da caldura?\nCaloriferele sunt reci, ac-ul din camera dupa 1...",
+          "text": "Hello Emmanuell! I am very sorry for the inconvenience with the heating and the air conditioning. I have just notified our property manager right now about this issue, and he is immediately looking into it and will get back to you as quickly as possible to resolve it. Thank you for your patience!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-01 13:16",
           "time": "13:16",
@@ -198,18 +207,9 @@
           "guest_msg": "",
           "text": "Hi Oaspete! Could you please clarify what you are referring to? We would be happy to help you once we have a bit more detail!",
           "source": "5StarDesk"
-        },
-        {
-          "date": "24 Nov 2026 08:4",
-          "time": "08:47",
-          "is_today": false,
-          "guest": "Razvan Prata",
-          "guest_msg": "",
-          "text": "Thank you so much for staying with us, Razvan! We hope you had a wonderful time in Bucharest. Safe travels ahead, and we look forward to hosting you again in the future! 😊",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 6
+      "mesaje_trimise_azi": 7
     },
     {
       "name": "Campineanu22 A",
@@ -363,11 +363,11 @@
     },
     {
       "name": "Magheru 29B 2BR",
-      "tasks_today": 2,
-      "tasks_total": 2,
-      "manual_minutes": 6,
+      "tasks_today": 3,
+      "tasks_total": 3,
+      "manual_minutes": 9,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "18:00",
+      "last_time": "18:08",
       "status": "working",
       "guest": "Riley Stevenson (Check-out azi)",
       "urgenta_azi": false,
@@ -1854,6 +1854,27 @@
   ],
   "feed": [
     {
+      "time": "18:18",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-01 18:18:57,197 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "18:18",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-01 18:18:56,974 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Emmanuell Norbert Tulbure (Magheru 29A -2BR)]: \"Hello Em",
+      "type": "success"
+    },
+    {
+      "time": "18:18",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-01 18:18:55,239 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "18:08",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1887,31 +1908,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-01 17:48:37,962 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "17:38",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-01 17:38:33,088 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "17:38",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-01 17:38:32,792 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Rosantonella Graziano (Old Town Victoriei 25)]: \"Hello R",
-      "type": "success"
-    },
-    {
-      "time": "17:38",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-01 17:38:31,034 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-01 16:48:03,640 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-01 16:48:03,675 [INFO] 🧠 Mesaj NOU #26173 (1 lipite) de la Rosantonella Graziano (Old Town Victoriei 25): \"Buonasera , volevo gentilmente chiedere se possibile farci trovare una bottiglia di acqua e delle ca...\"\n2026-12-01 16:48:03,676 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 16:48:03,676 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 16:48:04,689 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 16:48:05,554 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Rosantonella Graziano (Old Town Victoriei 25)]: \"Hello Rosantonella! Thank you for letting us know. I have immediately informed the manager about your request regarding the water, extra coffee capsules, and towels, and he will get back to you in the shortest time possible! 😊\"\n2026-12-01 16:48:05,827 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-01 16:58:10,283 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 16:58:10,483 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-01 17:08:15,297 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 17:08:15,515 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-01 17:18:20,613 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 17:18:20,820 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-01 17:28:25,462 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 17:28:25,629 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-01 17:38:30,856 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 17:38:31,034 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-01 17:38:31,068 [INFO] 🧠 Mesaj NOU #26176 (2 lipite) de la Rosantonella Graziano (Old Town Victoriei 25): \"Volevo sapere il costo per favore | Due bottiglie  di acqua e altri due asciugamani...\"\n2026-12-01 17:38:31,069 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 17:38:31,069 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 17:38:32,159 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 17:38:32,792 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Rosantonella Graziano (Old Town Victoriei 25)]: \"Hello Rosantonella! Thank you for letting us know. I have immediately informed the manager about your request regarding the water and extra towels, and he will get back to you with all the details in the shortest time possible! 😊\"\n2026-12-01 17:38:33,088 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-01 17:48:37,795 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 17:48:37,962 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-01 17:58:43,101 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 17:58:43,256 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-01 18:08:47,729 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 18:08:47,930 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-01 18:08:47,966 [INFO] 🧠 Mesaj NOU #26179 (1 lipite) de la Tonya Railean (Magheru 29B -2BR): \"Hey! We don't have hot water. How can we turn it on?...\"\n2026-12-01 18:08:47,967 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 18:08:47,967 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 18:08:49,756 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 18:08:50,299 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Tonya Railean (Magheru 29B -2BR)]: \"Hi Tonya! I am so sorry for this inconvenience! I have just notified our property manager right now about the hot water issue, and he is checking it immediately or contacting the building administration to resolve it as quickly as possible. We will get back to you shortly!\"\n2026-12-01 18:08:50,593 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
-  "last_cloud_sync": "2026-12-01 18:18:51",
+  "raw_logs": "2026-12-01 17:08:15,297 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 17:08:15,515 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-01 17:18:20,613 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 17:18:20,820 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-01 17:28:25,462 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 17:28:25,629 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-01 17:38:30,856 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 17:38:31,034 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-01 17:38:31,068 [INFO] 🧠 Mesaj NOU #26176 (2 lipite) de la Rosantonella Graziano (Old Town Victoriei 25): \"Volevo sapere il costo per favore | Due bottiglie  di acqua e altri due asciugamani...\"\n2026-12-01 17:38:31,069 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 17:38:31,069 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 17:38:32,159 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 17:38:32,792 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Rosantonella Graziano (Old Town Victoriei 25)]: \"Hello Rosantonella! Thank you for letting us know. I have immediately informed the manager about your request regarding the water and extra towels, and he will get back to you with all the details in the shortest time possible! 😊\"\n2026-12-01 17:38:33,088 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-01 17:48:37,795 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 17:48:37,962 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-01 17:58:43,101 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 17:58:43,256 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-01 18:08:47,729 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 18:08:47,930 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-01 18:08:47,966 [INFO] 🧠 Mesaj NOU #26179 (1 lipite) de la Tonya Railean (Magheru 29B -2BR): \"Hey! We don't have hot water. How can we turn it on?...\"\n2026-12-01 18:08:47,967 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 18:08:47,967 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 18:08:49,756 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 18:08:50,299 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Tonya Railean (Magheru 29B -2BR)]: \"Hi Tonya! I am so sorry for this inconvenience! I have just notified our property manager right now about the hot water issue, and he is checking it immediately or contacting the building administration to resolve it as quickly as possible. We will get back to you shortly!\"\n2026-12-01 18:08:50,593 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-01 18:18:55,060 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-01 18:18:55,239 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-01 18:18:55,270 [INFO] 🧠 Mesaj NOU #26181 (1 lipite) de la Emmanuell Norbert Tulbure (Magheru 29A -2BR): \"Buna seara. Stiti cumva de la ce ora se da caldura?\nCaloriferele sunt reci, ac-ul din camera dupa 1...\"\n2026-12-01 18:18:55,271 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-01 18:18:55,271 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-01 18:18:56,440 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-01 18:18:56,974 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Emmanuell Norbert Tulbure (Magheru 29A -2BR)]: \"Hello Emmanuell! I am very sorry for the inconvenience with the heating and the air conditioning. I have just notified our property manager right now about this issue, and he is immediately looking into it and will get back to you as quickly as possible to resolve it. Thank you for your patience!\"\n2026-12-01 18:18:57,197 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+  "last_cloud_sync": "2026-12-01 18:28:58",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
