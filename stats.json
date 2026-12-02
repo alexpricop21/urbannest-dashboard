@@ -1,11 +1,11 @@
 {
-  "updated_at": "10:47:34",
+  "updated_at": "10:57:42",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 25,
     "time_saved_str": "9 min",
     "actions_today": 3,
-    "last_check": "10:47"
+    "last_check": "10:57"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "2 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "3 mesaje"
+      "metric_value": "5 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "5 alerte azi",
+      "worked_today": "6 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -67,12 +67,21 @@
       "tasks_total": 2,
       "manual_minutes": 6,
       "last_action": "Check-out înregistrat la ora 11:00 + Sync Tabel",
-      "last_time": "01:33",
+      "last_time": "10:47",
       "status": "working",
       "guest": "Sila Duman (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-02 10:47",
+          "time": "10:47",
+          "is_today": true,
+          "guest": "Andrea Garcia",
+          "guest_msg": "buenos dias! ya nos hemos marchado\n Mesaj tradus: Good morning! We have already checked out. | cuand...",
+          "text": "Thank you so much, Andrea! We're so glad you had a wonderful stay with us. Have a safe flight back home, and thank you in advance for your kind review—it truly means a lot to us! We hope to welcome you again soon to Bucharest! 🌟✈️",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-02 01:33",
           "time": "01:33",
@@ -198,18 +207,9 @@
           "guest_msg": "Ok\n Mesaj tradus: OK...",
           "text": "Thank you for your patience, Yasser! I am still checking with the property manager regarding the extension for those dates, and I will update you very shortly. 🌟",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-11-28 00:51",
-          "time": "00:51",
-          "is_today": false,
-          "guest": "Yasser Ghassiri",
-          "guest_msg": "I'm waiting...",
-          "text": "Hello Yasser! I am checking right now with the property manager regarding the availability for extra nights, and I will get back to you with an update very shortly. Thank you for your patience! 🌟",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 1
+      "mesaje_trimise_azi": 2
     },
     {
       "name": "Magheru 29C 2BR",
@@ -1809,6 +1809,27 @@
   ],
   "feed": [
     {
+      "time": "10:47",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-02 10:47:41,302 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "10:47",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-02 10:47:40,658 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Garcia (Kogalniceanu 9 -1BR)]: \"Thank you so much",
+      "type": "success"
+    },
+    {
+      "time": "10:47",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-02 10:47:38,987 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "10:37",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1842,31 +1863,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-02 09:57:14,868 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "09:47",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-02 09:47:10,200 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "09:37",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-02 09:37:05,317 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "09:27",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-02 09:27:00,583 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-02 08:26:30,302 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 08:26:30,497 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 08:36:35,065 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 08:36:35,254 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 08:46:39,680 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 08:46:39,887 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 1\n2026-12-02 08:46:39,939 [INFO] 🧠 Mesaj NOU #26238 (1 lipite) de la Manisor Jenica (Magheru 29C -2BR): \"Buna dimineata! Voiam sa va anunt ca tot nu este apa calda si nu mi se pare ok absolut deloc.\nMesaj...\"\n2026-12-02 08:46:39,940 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-02 08:46:39,940 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-02 08:46:41,086 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-02 08:46:41,621 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Manisor Jenica (Magheru 29C -2BR)]: \"Dear Manisor, I completely understand your frustration and I am so deeply sorry that this issue has not been resolved yet. I have immediately escalated this urgent matter directly to our property manager right now, and they are contacting the building administration to get this fixed as quickly as possible. We will update you very shortly. Thank you for your patience and for letting us know.\"\n2026-12-02 08:46:41,871 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-02 08:56:46,258 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 08:56:46,442 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 09:06:50,908 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 09:06:51,117 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 09:16:55,701 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 09:16:55,875 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 09:27:00,412 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 09:27:00,583 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 09:37:05,111 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 09:37:05,317 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 09:47:10,031 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 09:47:10,200 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 09:57:14,670 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 09:57:14,868 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 10:07:20,099 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 10:07:20,258 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 10:17:24,556 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 10:17:24,727 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 10:27:29,226 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 10:27:29,396 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 10:37:33,870 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 10:37:34,111 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-02 10:47:35",
+  "raw_logs": "2026-12-02 08:46:39,940 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-02 08:46:41,086 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-02 08:46:41,621 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Manisor Jenica (Magheru 29C -2BR)]: \"Dear Manisor, I completely understand your frustration and I am so deeply sorry that this issue has not been resolved yet. I have immediately escalated this urgent matter directly to our property manager right now, and they are contacting the building administration to get this fixed as quickly as possible. We will update you very shortly. Thank you for your patience and for letting us know.\"\n2026-12-02 08:46:41,871 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-02 08:56:46,258 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 08:56:46,442 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 09:06:50,908 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 09:06:51,117 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 09:16:55,701 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 09:16:55,875 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 09:27:00,412 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 09:27:00,583 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 09:37:05,111 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 09:37:05,317 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 09:47:10,031 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 09:47:10,200 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 09:57:14,670 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 09:57:14,868 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 10:07:20,099 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 10:07:20,258 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 10:17:24,556 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 10:17:24,727 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 10:27:29,226 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 10:27:29,396 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 10:37:33,870 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 10:37:34,111 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-02 10:47:38,796 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 10:47:38,987 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 1\n2026-12-02 10:47:39,026 [INFO] 🧠 Mesaj NOU #26246 (2 lipite) de la Andrea Garcia (Kogalniceanu 9 -1BR): \"buenos dias! ya nos hemos marchado\nMesaj tradus: Good morning! We have already checked out. | cuand...\"\n2026-12-02 10:47:39,027 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-02 10:47:39,027 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-02 10:47:40,035 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-02 10:47:40,658 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Garcia (Kogalniceanu 9 -1BR)]: \"Thank you so much, Andrea! We're so glad you had a wonderful stay with us. Have a safe flight back home, and thank you in advance for your kind review—it truly means a lot to us! We hope to welcome you again soon to Bucharest! 🌟✈️\"\n2026-12-02 10:47:41,302 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+  "last_cloud_sync": "2026-12-02 10:57:42",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
