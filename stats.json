@@ -1,11 +1,11 @@
 {
-  "updated_at": "22:44:11",
+  "updated_at": "22:54:18",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 27,
-    "time_saved_str": "1h 18m",
-    "actions_today": 26,
-    "last_check": "22:44"
+    "time_saved_str": "1h 21m",
+    "actions_today": 27,
+    "last_check": "22:54"
   },
   "core_agents": [
     {
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "19 răspunsuri azi",
+      "worked_today": "20 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "38 mesaje"
+      "metric_value": "39 mesaje"
     },
     {
       "id": "clean",
@@ -410,6 +410,15 @@
           "source": "Agent AI"
         },
         {
+          "date": "27 Nov 2026 22:2",
+          "time": "22:20",
+          "is_today": false,
+          "guest": "Andrei Vornicu",
+          "guest_msg": "",
+          "text": "You're very welcome, Andrei! 😊 We are monitoring the situation closely and will let you know as soon as we have any updates from the building administration. Have a good evening!",
+          "source": "5StarDesk"
+        },
+        {
           "date": "27 Nov 2026 21:2",
           "time": "21:29",
           "is_today": false,
@@ -497,15 +506,6 @@
           "guest": "Michele Salvatori",
           "guest_msg": "",
           "text": "Thank you for your patience, Michele! Our property manager is actively looking into the hot water issue and we will update you as soon as we have news. We appreciate your understanding!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "26 Nov 2026 10:5",
-          "time": "10:53",
-          "is_today": false,
-          "guest": "Michele Salvatori",
-          "guest_msg": "",
-          "text": "Hello Michele! Thank you for letting us know, and I am so sorry for this inconvenience. I have just notified the property manager right now about the hot water issue, and he is checking on it immediately (or contacting the building technical team) to get this resolved for you as quickly as possible. We will keep you updated shortly!",
           "source": "5StarDesk"
         }
       ],
@@ -663,16 +663,25 @@
     },
     {
       "name": "Campineanu22 B",
-      "tasks_today": 1,
-      "tasks_total": 1,
-      "manual_minutes": 3,
+      "tasks_today": 2,
+      "tasks_total": 2,
+      "manual_minutes": 6,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "22:31",
+      "last_time": "22:44",
       "status": "working",
       "guest": "Yam Tabo (Check-out azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-02 22:44",
+          "time": "22:44",
+          "is_today": true,
+          "guest": "Giovanni Altieri",
+          "guest_msg": "Hi and thank you, but I haven’t understood the last part because in booking don’t talk about that pa...",
+          "text": "Hello Giovanni! 👋 Regarding the city tax (tourist tax), according to local regulations it is 10 RON per person per night. Since your reservation is on Booking.com, you can pay this easily via bank transfer, Revolut, Wise, or PayPal. Would you prefer a bank transfer or another payment method, and I will gladly provide you with the exact details? Let us know!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-02 22:34",
           "time": "22:34",
@@ -755,7 +764,7 @@
           "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 2
+      "mesaje_trimise_azi": 3
     },
     {
       "name": "Magheru 29B 2BR",
@@ -1845,6 +1854,27 @@
   ],
   "feed": [
     {
+      "time": "22:44",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-02 22:44:17,715 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "22:44",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-02 22:44:17,712 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Altieri (Campineanu22 B)]: \"Hello Giovanni! 👋 R",
+      "type": "success"
+    },
+    {
+      "time": "22:44",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-02 22:44:15,857 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "22:34",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1878,31 +1908,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-02 22:13:59,121 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "22:03",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-02 22:03:53,221 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "21:53",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-02 21:53:48,546 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "21:43",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-02 21:43:43,843 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-02 20:43:12,919 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 20:43:13,102 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-02 20:53:17,608 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 20:53:17,777 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1\n2026-12-02 20:53:17,807 [INFO] 🧠 Mesaj NOU #26317 (1 lipite) de la Vascauteanu Nicoleta (Campineanu22 B): \"I'd like to request check-in at 18:00 - 19:00. Is this ok?...\"\n2026-12-02 20:53:17,807 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-02 20:53:17,808 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-02 20:53:18,777 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-02 20:53:19,758 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Vascauteanu Nicoleta (Campineanu22 B)]: \"Hello Vascauteanu! 👋 Yes, checking in between 18:00 and 19:00 is completely fine. Our self check-in allows you to arrive anytime after 15:00 at your convenience. All exact access instructions and details will be sent to you automatically 1 day before your arrival. Let us know if you need anything else!\"\n2026-12-02 21:03:24,235 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 21:03:24,430 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 21:13:29,015 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 21:13:29,199 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 21:23:33,716 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 21:23:33,892 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 21:33:38,344 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 21:33:38,542 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 21:43:43,668 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 21:43:43,843 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 21:53:48,332 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 21:53:48,546 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 22:03:53,021 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 22:03:53,221 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 22:13:58,948 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 22:13:59,121 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 22:24:03,848 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 22:24:04,042 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 22:34:08,430 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 22:34:08,630 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 1\n2026-12-02 22:34:08,666 [INFO] 🧠 Mesaj NOU #26321 (1 lipite) de la Giovanni Altieri (Campineanu22 B): \"I'd like to request check-in at 11:00 - 12:00. Is this ok?...\"\n2026-12-02 22:34:08,667 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-02 22:34:08,667 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-02 22:34:09,846 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-02 22:34:10,819 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Altieri (Campineanu22 B)]: \"Hello Giovanni! 👋 Standard check-in starts at 3:00 PM (15:00). However, since your check-in date is coming up, we will do our best to have the apartment ready before 3:00 PM and will notify you as soon as the cleaning team finishes! If you arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment while cleaning is in progress, provided you leave the key back in the lockbox for the cleaning team. Let us know if you need anything else! 🧳✨\"\n2026-12-02 22:34:11,108 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
-  "last_cloud_sync": "2026-12-02 22:44:12",
+  "raw_logs": "2026-12-02 20:53:19,758 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Vascauteanu Nicoleta (Campineanu22 B)]: \"Hello Vascauteanu! 👋 Yes, checking in between 18:00 and 19:00 is completely fine. Our self check-in allows you to arrive anytime after 15:00 at your convenience. All exact access instructions and details will be sent to you automatically 1 day before your arrival. Let us know if you need anything else!\"\n2026-12-02 21:03:24,235 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 21:03:24,430 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 21:13:29,015 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 21:13:29,199 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 21:23:33,716 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 21:23:33,892 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 21:33:38,344 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 21:33:38,542 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 21:43:43,668 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 21:43:43,843 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 21:53:48,332 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 21:53:48,546 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 22:03:53,021 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 22:03:53,221 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 22:13:58,948 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 22:13:59,121 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 22:24:03,848 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 22:24:04,042 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-02 22:34:08,430 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 22:34:08,630 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 1\n2026-12-02 22:34:08,666 [INFO] 🧠 Mesaj NOU #26321 (1 lipite) de la Giovanni Altieri (Campineanu22 B): \"I'd like to request check-in at 11:00 - 12:00. Is this ok?...\"\n2026-12-02 22:34:08,667 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-02 22:34:08,667 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-02 22:34:09,846 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-02 22:34:10,819 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Altieri (Campineanu22 B)]: \"Hello Giovanni! 👋 Standard check-in starts at 3:00 PM (15:00). However, since your check-in date is coming up, we will do our best to have the apartment ready before 3:00 PM and will notify you as soon as the cleaning team finishes! If you arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment while cleaning is in progress, provided you leave the key back in the lockbox for the cleaning team. Let us know if you need anything else! 🧳✨\"\n2026-12-02 22:34:11,108 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-02 22:44:15,651 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-02 22:44:15,857 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 1\n2026-12-02 22:44:15,889 [INFO] 🧠 Mesaj NOU #26323 (1 lipite) de la Giovanni Altieri (Campineanu22 B): \"Hi and thank you, but I haven’t understood the last part because in booking don’t talk about that pa...\"\n2026-12-02 22:44:15,890 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-02 22:44:15,890 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-02 22:44:16,938 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-02 22:44:17,712 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Altieri (Campineanu22 B)]: \"Hello Giovanni! 👋 Regarding the city tax (tourist tax), according to local regulations it is 10 RON per person per night. Since your reservation is on Booking.com, you can pay this easily via bank transfer, Revolut, Wise, or PayPal. Would you prefer a bank transfer or another payment method, and I will gladly provide you with the exact details? Let us know!\"\n2026-12-02 22:44:17,715 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+  "last_cloud_sync": "2026-12-02 22:54:18",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
