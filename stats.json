@@ -1,11 +1,11 @@
 {
-  "updated_at": "11:30:27",
+  "updated_at": "11:40:32",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 31,
-    "time_saved_str": "27 min",
-    "actions_today": 9,
-    "last_check": "11:30"
+    "time_saved_str": "30 min",
+    "actions_today": 10,
+    "last_check": "11:40"
   },
   "core_agents": [
     {
@@ -24,7 +24,7 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "6 răspunsuri azi",
+      "worked_today": "7 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
       "metric_value": "6 mesaje"
     },
@@ -468,9 +468,9 @@
     },
     {
       "name": "Old Town Tonitza 11 B",
-      "tasks_today": 1,
-      "tasks_total": 1,
-      "manual_minutes": 3,
+      "tasks_today": 2,
+      "tasks_total": 2,
+      "manual_minutes": 6,
       "last_action": "Check-out înregistrat la ora 11:00 + Sync Tabel",
       "last_time": "11:20",
       "status": "working",
@@ -1872,6 +1872,13 @@
   ],
   "feed": [
     {
+      "time": "11:30",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-03 11:30:31,738 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
+    {
       "time": "11:20",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1919,17 +1926,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-03 11:10:16,089 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 2",
       "type": "info"
-    },
-    {
-      "time": "11:00",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-03 11:00:11,444 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angela De Luca (Kogalniceanu 9 -1BR)]: \"You are very wel",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-03 10:50:03,344 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-03 10:50:03,344 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-03 10:50:04,535 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-03 10:50:05,041 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angela De Luca (Kogalniceanu 9 -1BR)]: \"Good morning, Angela! ☀️ For your reservation on Airbnb, we will send the payment link for the city tax directly through the Airbnb platform (Resolution Center) so you can pay easily right inside the app. Let me know if you have any other questions!\"\n2026-12-03 10:50:05,044 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-03 11:00:09,815 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 11:00:09,986 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 1\n2026-12-03 11:00:10,015 [INFO] 🧠 Mesaj NOU #26349 (1 lipite) de la Angela De Luca (Kogalniceanu 9 -1BR): \"grazie mille sei gentilissimo, volevo chiedere se nella stanza fosse disponibile un phon per i capel...\"\n2026-12-03 11:00:10,016 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-03 11:00:10,016 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-03 11:00:10,845 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-03 11:00:11,444 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angela De Luca (Kogalniceanu 9 -1BR)]: \"You are very welcome, Angela! 😊 Yes, a hairdryer is available in the apartment for you to use, so you don't need to worry about packing one. Let me know if you need anything else!\"\n2026-12-03 11:10:15,865 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 11:10:16,089 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 2\n2026-12-03 11:10:16,138 [INFO] 🧠 Mesaj NOU #26357 (1 lipite) de la Luca Marco Dunarintu (Tonitza 11 A with terrace): \"acum fac check out ul\nMesaj tradus: I'm checking out now...\"\n2026-12-03 11:10:16,139 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-03 11:10:16,139 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-03 11:10:17,190 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-03 11:10:17,742 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Luca Marco Dunarintu (Tonitza 11 A with terrace)]: \"Thank you so much for staying with us, Luca! We wish you a wonderful trip back and hope to host you again soon in Bucharest! 🌟\"\n2026-12-03 11:10:18,339 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-03 11:10:18,340 [INFO] 🧠 Mesaj NOU #26359 (1 lipite) de la Angela De Luca (Kogalniceanu 9 -1BR): \"grazie mille🥰\nMesaj tradus: thank you. Thank you.🥰...\"\n2026-12-03 11:10:18,340 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-03 11:10:18,341 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-03 11:10:18,991 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-03 11:10:19,457 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angela De Luca (Kogalniceanu 9 -1BR)]: \"You are very welcome, Angela! 🥰 If you need anything else before your arrival, please don't hesitate to ask. Have a wonderful day!\"\n2026-12-03 11:20:24,339 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 11:20:24,525 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 1\n2026-12-03 11:20:24,555 [INFO] 🧠 Mesaj NOU #26363 (1 lipite) de la Carina Haidu (Old Town Tonitza 11 B): \"Bună ziua! Am părăsit apartamentul la ora 11:00. Vă mulțumesc pentru găzduire! A fost o experiență p...\"\n2026-12-03 11:20:24,555 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-03 11:20:24,556 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-03 11:20:25,809 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-03 11:20:26,679 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Carina Haidu (Old Town Tonitza 11 B)]: \"Hello Carina! Thank you so much for staying with us! We are thrilled to hear you had a pleasant experience. We hope to welcome you back to UrbanNest Bucharest soon. Safe travels! 🌟\"\n2026-12-03 11:20:27,176 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
-  "last_cloud_sync": "2026-12-03 11:30:28",
+  "raw_logs": "2026-12-03 10:50:04,535 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-03 10:50:05,041 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angela De Luca (Kogalniceanu 9 -1BR)]: \"Good morning, Angela! ☀️ For your reservation on Airbnb, we will send the payment link for the city tax directly through the Airbnb platform (Resolution Center) so you can pay easily right inside the app. Let me know if you have any other questions!\"\n2026-12-03 10:50:05,044 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-03 11:00:09,815 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 11:00:09,986 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 1\n2026-12-03 11:00:10,015 [INFO] 🧠 Mesaj NOU #26349 (1 lipite) de la Angela De Luca (Kogalniceanu 9 -1BR): \"grazie mille sei gentilissimo, volevo chiedere se nella stanza fosse disponibile un phon per i capel...\"\n2026-12-03 11:00:10,016 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-03 11:00:10,016 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-03 11:00:10,845 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-03 11:00:11,444 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angela De Luca (Kogalniceanu 9 -1BR)]: \"You are very welcome, Angela! 😊 Yes, a hairdryer is available in the apartment for you to use, so you don't need to worry about packing one. Let me know if you need anything else!\"\n2026-12-03 11:10:15,865 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 11:10:16,089 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 2\n2026-12-03 11:10:16,138 [INFO] 🧠 Mesaj NOU #26357 (1 lipite) de la Luca Marco Dunarintu (Tonitza 11 A with terrace): \"acum fac check out ul\nMesaj tradus: I'm checking out now...\"\n2026-12-03 11:10:16,139 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-03 11:10:16,139 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-03 11:10:17,190 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-03 11:10:17,742 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Luca Marco Dunarintu (Tonitza 11 A with terrace)]: \"Thank you so much for staying with us, Luca! We wish you a wonderful trip back and hope to host you again soon in Bucharest! 🌟\"\n2026-12-03 11:10:18,339 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-03 11:10:18,340 [INFO] 🧠 Mesaj NOU #26359 (1 lipite) de la Angela De Luca (Kogalniceanu 9 -1BR): \"grazie mille🥰\nMesaj tradus: thank you. Thank you.🥰...\"\n2026-12-03 11:10:18,340 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-03 11:10:18,341 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-03 11:10:18,991 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-03 11:10:19,457 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angela De Luca (Kogalniceanu 9 -1BR)]: \"You are very welcome, Angela! 🥰 If you need anything else before your arrival, please don't hesitate to ask. Have a wonderful day!\"\n2026-12-03 11:20:24,339 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 11:20:24,525 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 1\n2026-12-03 11:20:24,555 [INFO] 🧠 Mesaj NOU #26363 (1 lipite) de la Carina Haidu (Old Town Tonitza 11 B): \"Bună ziua! Am părăsit apartamentul la ora 11:00. Vă mulțumesc pentru găzduire! A fost o experiență p...\"\n2026-12-03 11:20:24,555 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-03 11:20:24,556 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-03 11:20:25,809 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-03 11:20:26,679 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Carina Haidu (Old Town Tonitza 11 B)]: \"Hello Carina! Thank you so much for staying with us! We are thrilled to hear you had a pleasant experience. We hope to welcome you back to UrbanNest Bucharest soon. Safe travels! 🌟\"\n2026-12-03 11:20:27,176 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-03 11:30:31,552 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 11:30:31,738 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0",
+  "last_cloud_sync": "2026-12-03 11:40:32",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
