@@ -1,11 +1,11 @@
 {
-  "updated_at": "10:49:59",
+  "updated_at": "11:00:05",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 31,
     "time_saved_str": "12 min",
     "actions_today": 4,
-    "last_check": "10:49"
+    "last_check": "11:00"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "2 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "1 mesaje"
+      "metric_value": "2 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "6 alerte azi",
+      "worked_today": "7 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -717,13 +717,22 @@
       "tasks_today": 0,
       "tasks_total": 0,
       "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
-      "guest": "Fără urgențe",
+      "last_action": "A analizat mesajul oaspetelui",
+      "last_time": "10:42",
+      "status": "working",
+      "guest": "Angela De Luca",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-03 10:50",
+          "time": "10:50",
+          "is_today": true,
+          "guest": "Angela De Luca",
+          "guest_msg": "Buongiorno, i soldi della tassa di soggiorno come faccio a darteli\n Mesaj tradus: Good morning. How...",
+          "text": "Good morning, Angela! ☀️ For your reservation on Airbnb, we will send the payment link for the city tax directly through the Airbnb platform (Resolution Center) so you can pay easily right inside the app. Let me know if you have any other questions!",
+          "source": "Agent AI"
+        },
         {
           "date": "28 Nov 2026 04:4",
           "time": "04:43",
@@ -849,18 +858,9 @@
           "guest_msg": "Merhaba daha erken giriş yapma şansımız var mı\n Mesaj tradus: Hello, do we have a chance to check i...",
           "text": "Hello Aybike! 😊 Standard check-in starts at 3:00 PM (15:00), and we will do our best to have the apartment ready for you before then. We will notify you as soon as the cleaning team finishes! If you arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment while cleaning is in progress, provided you place the key back in the lockbox for our cleaners. Have a safe trip!",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-02 10:47",
-          "time": "10:47",
-          "is_today": false,
-          "guest": "Andrea Garcia",
-          "guest_msg": "buenos dias! ya nos hemos marchado\n Mesaj tradus: Good morning! We have already checked out. | cuand...",
-          "text": "Thank you so much, Andrea! We're so glad you had a wonderful stay with us. Have a safe flight back home, and thank you in advance for your kind review—it truly means a lot to us! We hope to welcome you again soon to Bucharest! 🌟✈️",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 0
+      "mesaje_trimise_azi": 1
     },
     {
       "name": "Magheru 29A 2BR",
@@ -1079,6 +1079,15 @@
           "source": "5StarDesk"
         },
         {
+          "date": "28 Nov 2026 07:5",
+          "time": "07:55",
+          "is_today": false,
+          "guest": "Yse Bocquet",
+          "guest_msg": "",
+          "text": "Hello Yse! 🧳 I am so sorry to hear that your friend is feeling unwell! We completely understand. You are very welcome to drop off your luggage in the apartment after 11:00 AM today, as long as you place the key back in the lockbox for our cleaning team. I have noted this down, and we will definitely message you the absolute moment the apartment is clean and ready so your friend can rest. Wishing her a speedy recovery! Let us know if you need anything else. 😊",
+          "source": "5StarDesk"
+        },
+        {
           "date": "27 Nov 2026 01:0",
           "time": "01:07",
           "is_today": false,
@@ -1148,15 +1157,6 @@
           "guest": "Tonya Railean",
           "guest_msg": "Thank you!...",
           "text": "You're very welcome, Tonya! We are currently processing the compensation for you through Airbnb. Please let us know if you need anything else during your stay!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-02 23:14",
-          "time": "23:14",
-          "is_today": false,
-          "guest": "Tonya Railean",
-          "guest_msg": "That would be perfect...",
-          "text": "Great! We are processing the compensation directly through the Airbnb platform for you. Thank you for your patience and understanding, Tonya!",
           "source": "Agent AI"
         }
       ],
@@ -1872,6 +1872,27 @@
   ],
   "feed": [
     {
+      "time": "10:50",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-03 10:50:05,044 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "10:50",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-03 10:50:05,041 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angela De Luca (Kogalniceanu 9 -1BR)]: \"Good morning, An",
+      "type": "success"
+    },
+    {
+      "time": "10:50",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-03 10:50:03,313 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "10:39",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1905,31 +1926,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-03 10:19:47,112 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 1",
       "type": "info"
-    },
-    {
-      "time": "10:09",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-03 10:09:41,652 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "09:59",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-03 09:59:36,874 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "09:49",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-03 09:49:32,275 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-03 08:18:49,886 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 08:28:54,506 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 08:28:54,780 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 08:38:59,179 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 08:38:59,498 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 08:49:03,964 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 08:49:04,277 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 08:59:08,667 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 08:59:08,860 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 09:09:13,517 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 09:09:13,672 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 09:19:18,193 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 09:19:18,431 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 09:29:22,851 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 09:29:23,028 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 09:39:27,472 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 09:39:27,643 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 09:49:32,106 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 09:49:32,275 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 09:59:36,689 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 09:59:36,874 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 10:09:41,455 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 10:09:41,652 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 10:19:46,938 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 10:19:47,112 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 1\n2026-12-03 10:19:47,156 [INFO] 🧠 Mesaj NOU #26345 (1 lipite) de la Juan Carlos ParamoAlejandro Paramo Lopez (Old Town Ghica 1): \"Hello, we will left the apartament at 11 am. We have one question, where can we leave the cash in th...\"\n2026-12-03 10:19:47,157 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-03 10:19:47,157 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-03 10:19:48,345 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-03 10:19:49,165 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Juan Carlos ParamoAlejandro Paramo Lopez (Old Town Ghica 1)]: \"Hello Juan! 👋 Thank you for letting us know, and we hope you had a wonderful stay! Regarding your question, we do not accept cash payments left inside the apartment. Could you please let us know what the cash is for, so we can guide you on the correct payment method (such as card/payment link)? Also, upon departure, please remember to place the keys back inside the lockbox and scramble the code. Safe travels! ✈️\"\n2026-12-03 10:19:49,472 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-03 10:29:53,909 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 10:29:54,089 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 10:39:58,501 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 10:39:58,717 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-03 10:49:59",
+  "raw_logs": "2026-12-03 09:09:13,517 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 09:09:13,672 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 09:19:18,193 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 09:19:18,431 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 09:29:22,851 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 09:29:23,028 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 09:39:27,472 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 09:39:27,643 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 09:49:32,106 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 09:49:32,275 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 09:59:36,689 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 09:59:36,874 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 10:09:41,455 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 10:09:41,652 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 10:19:46,938 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 10:19:47,112 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 1\n2026-12-03 10:19:47,156 [INFO] 🧠 Mesaj NOU #26345 (1 lipite) de la Juan Carlos ParamoAlejandro Paramo Lopez (Old Town Ghica 1): \"Hello, we will left the apartament at 11 am. We have one question, where can we leave the cash in th...\"\n2026-12-03 10:19:47,157 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-03 10:19:47,157 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-03 10:19:48,345 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-03 10:19:49,165 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Juan Carlos ParamoAlejandro Paramo Lopez (Old Town Ghica 1)]: \"Hello Juan! 👋 Thank you for letting us know, and we hope you had a wonderful stay! Regarding your question, we do not accept cash payments left inside the apartment. Could you please let us know what the cash is for, so we can guide you on the correct payment method (such as card/payment link)? Also, upon departure, please remember to place the keys back inside the lockbox and scramble the code. Safe travels! ✈️\"\n2026-12-03 10:19:49,472 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-03 10:29:53,909 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 10:29:54,089 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 10:39:58,501 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 10:39:58,717 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-03 10:50:03,112 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-03 10:50:03,313 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 1\n2026-12-03 10:50:03,343 [INFO] 🧠 Mesaj NOU #26347 (1 lipite) de la Angela De Luca (Kogalniceanu 9 -1BR): \"Buongiorno, i soldi della tassa di soggiorno come faccio a darteli\nMesaj tradus: Good morning. How...\"\n2026-12-03 10:50:03,344 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-03 10:50:03,344 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-03 10:50:04,535 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-03 10:50:05,041 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angela De Luca (Kogalniceanu 9 -1BR)]: \"Good morning, Angela! ☀️ For your reservation on Airbnb, we will send the payment link for the city tax directly through the Airbnb platform (Resolution Center) so you can pay easily right inside the app. Let me know if you have any other questions!\"\n2026-12-03 10:50:05,044 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+  "last_cloud_sync": "2026-12-03 11:00:05",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
