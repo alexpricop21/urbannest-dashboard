@@ -1,11 +1,11 @@
 {
-  "updated_at": "18:09:43",
+  "updated_at": "18:20:02",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 31,
-    "time_saved_str": "1h 33m",
-    "actions_today": 31,
-    "last_check": "18:09"
+    "time_saved_str": "1h 36m",
+    "actions_today": 32,
+    "last_check": "18:20"
   },
   "core_agents": [
     {
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "29 răspunsuri azi",
+      "worked_today": "30 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "39 mesaje"
+      "metric_value": "44 mesaje"
     },
     {
       "id": "clean",
@@ -213,16 +213,25 @@
     },
     {
       "name": "Old Town Tonitza 11 B",
-      "tasks_today": 6,
-      "tasks_total": 6,
-      "manual_minutes": 18,
+      "tasks_today": 7,
+      "tasks_total": 7,
+      "manual_minutes": 21,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "17:58",
+      "last_time": "18:02",
       "status": "working",
       "guest": "Genny Seri (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-04 18:10",
+          "time": "18:10",
+          "is_today": true,
+          "guest": "Genny Seri",
+          "guest_msg": "Ok siamo qua fuori\n Mesaj tradus: Ok, we're out here | Oggi l’avevamo presa correttamente\n Mesaj t...",
+          "text": "Hi Genny! I am so sorry for this frustrating situation! I have immediately notified our property manager, Alexandru Pricop, who is checking the lockbox issue right now. You can reach him directly at +40 746 977 387. He is on his way to help you get inside right away. Thank you so much for your patience!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-04 17:59",
           "time": "17:59",
@@ -348,18 +357,9 @@
           "guest_msg": "",
           "text": "You're very welcome, George! Have a wonderful day, and please feel free to reach out if you need anything else before your arrival. 😊",
           "source": "5StarDesk"
-        },
-        {
-          "date": "27 Nov 2026 10:2",
-          "time": "10:25",
-          "is_today": false,
-          "guest": "Balaceanu Sebi",
-          "guest_msg": "",
-          "text": "Thank you so much for your feedback, Balaceanu! We are glad you enjoyed your stay overall, but we sincerely apologize for the oversight with the floor. I have immediately notified our cleaning manager so we can ensure our team pays closer attention moving forward. Thank you for staying with us, and we hope to welcome you back to UrbanNest Bucharest in the future! 🌟",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 7
+      "mesaje_trimise_azi": 8
     },
     {
       "name": "Tonitza 11 A with terrace",
@@ -1061,6 +1061,15 @@
           "source": "Agent AI"
         },
         {
+          "date": "29 Nov 2026 19:1",
+          "time": "19:14",
+          "is_today": false,
+          "guest": "Laura Tosetto",
+          "guest_msg": "",
+          "text": "Good evening Laura! Thank you very much for letting us know and for sending the payment. We will check our account and confirm shortly. Have a wonderful rest of your evening!",
+          "source": "5StarDesk"
+        },
+        {
           "date": "29 Nov 2026 09:3",
           "time": "09:39",
           "is_today": false,
@@ -1121,15 +1130,6 @@
           "guest": "Juan Carlos ParamoAlejandro Paramo Lopez",
           "guest_msg": "I'd like to request check-in at 00:00 - 01:00. Is this ok?...",
           "text": "Hello Juan! 👋 There is no problem at all to check in late between 00:00 and 01:00, as our apartment features a self check-in system so you can arrive whenever it suits you best. Please note that exact access instructions and key details will be sent to you automatically 1 day before your arrival. Have a wonderful trip! ✈️",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-11-29 19:14",
-          "time": "19:14",
-          "is_today": false,
-          "guest": "Laura Tosetto",
-          "guest_msg": "",
-          "text": "Good evening Laura! Thank you very much for letting us know and for sending the payment. We will check our account and confirm shortly. Have a wonderful rest of your evening!",
           "source": "Agent AI"
         }
       ],
@@ -1908,6 +1908,27 @@
   ],
   "feed": [
     {
+      "time": "18:10",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-04 18:10:01,774 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "18:10",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-04 18:10:01,479 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Genny Seri (Old Town Tonitza 11 B)]: \"Hi Genny! I am so ",
+      "type": "success"
+    },
+    {
+      "time": "18:09",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-04 18:09:47,524 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "17:59",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1941,31 +1962,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-04 17:59:36,626 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 5",
       "type": "success"
-    },
-    {
-      "time": "17:59",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-04 17:59:34,855 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "17:49",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-04 17:49:30,286 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Lucy Youngs (Rigas29 -2BR)]: \"You're very welcome, Lucy!",
-      "type": "success"
-    },
-    {
-      "time": "17:49",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-04 17:49:26,862 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-04 17:49:21,651 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-04 17:49:21,860 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 2\n2026-12-04 17:49:21,900 [INFO] 🧠 Mesaj NOU #26537 (1 lipite) de la Genny Seri (Old Town Tonitza 11 B): \"Ah non è ancora pronto? Noi pensavamo di tornare ora\nMesaj tradus: Oh, isn't it ready yet? We were...\"\n2026-12-04 17:49:21,901 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-04 17:49:21,902 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 17:49:25,776 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 17:49:26,357 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Genny Seri (Old Town Tonitza 11 B)]: \"Hi Genny! 😊 Standard check-in starts at 3:00 PM (15:00). We are currently cleaning the apartment and making it sparkling clean for you! We will message you the exact moment it is ready. If you decide to head back before 3:00 PM, you are welcome to drop off your luggage inside, just please remember to place the key right back in the lockbox for our cleaning team. Enjoy your time out, and we'll update you very soon!\"\n2026-12-04 17:49:26,862 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-04 17:49:26,862 [INFO] 🧠 Mesaj NOU #26538 (1 lipite) de la Lucy Youngs (Rigas29 -2BR): \"That’s amazing thank you!...\"\n2026-12-04 17:49:26,863 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-04 17:49:26,863 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 17:49:29,805 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 17:49:30,286 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Lucy Youngs (Rigas29 -2BR)]: \"You're very welcome, Lucy! If you need anything else or have any further questions, please feel free to reach out. Have a wonderful day! 🌟\"\n2026-12-04 17:59:34,631 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-04 17:59:34,855 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-04 17:59:34,884 [INFO] 🧠 Mesaj NOU #26544 (3 lipite) de la Genny Seri (Old Town Tonitza 11 B): \"Scusa avete cambiato il codice?\nMesaj tradus: Sorry, did you change the code? | Non riusciamo a rip...\"\n2026-12-04 17:59:34,885 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-04 17:59:34,885 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 17:59:36,626 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-04 17:59:36,626 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-04 17:59:36,626 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-04 17:59:36,627 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 17:59:36,718 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-04 17:59:36,718 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-04 17:59:36,719 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-04 17:59:36,719 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 17:59:36,822 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-04 17:59:36,823 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-04 17:59:36,824 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-04 17:59:36,824 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 17:59:41,684 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 17:59:42,282 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Genny Seri (Old Town Tonitza 11 B)]: \"Hi Genny! I am so sorry for the inconvenience! I have just notified our property manager right now about the lockbox issue. He is looking into it immediately and will contact you in the next few moments to help you get the key. Thank you for your patience!\"\n2026-12-04 17:59:42,525 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
-  "last_cloud_sync": "2026-12-04 18:09:43",
+  "raw_logs": "2026-12-04 17:49:26,863 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-04 17:49:26,863 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 17:49:29,805 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 17:49:30,286 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Lucy Youngs (Rigas29 -2BR)]: \"You're very welcome, Lucy! If you need anything else or have any further questions, please feel free to reach out. Have a wonderful day! 🌟\"\n2026-12-04 17:59:34,631 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-04 17:59:34,855 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-04 17:59:34,884 [INFO] 🧠 Mesaj NOU #26544 (3 lipite) de la Genny Seri (Old Town Tonitza 11 B): \"Scusa avete cambiato il codice?\nMesaj tradus: Sorry, did you change the code? | Non riusciamo a rip...\"\n2026-12-04 17:59:34,885 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-04 17:59:34,885 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 17:59:36,626 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-04 17:59:36,626 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-04 17:59:36,626 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-04 17:59:36,627 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 17:59:36,718 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-04 17:59:36,718 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-04 17:59:36,719 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-04 17:59:36,719 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 17:59:36,822 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-04 17:59:36,823 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-04 17:59:36,824 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-04 17:59:36,824 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 17:59:41,684 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 17:59:42,282 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Genny Seri (Old Town Tonitza 11 B)]: \"Hi Genny! I am so sorry for the inconvenience! I have just notified our property manager right now about the lockbox issue. He is looking into it immediately and will contact you in the next few moments to help you get the key. Thank you for your patience!\"\n2026-12-04 17:59:42,525 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-04 18:09:47,254 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-04 18:09:47,524 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-04 18:09:47,552 [INFO] 🧠 Mesaj NOU #26550 (5 lipite) de la Genny Seri (Old Town Tonitza 11 B): \"Ok siamo qua fuori\nMesaj tradus: Ok, we're out here | Oggi l’avevamo presa correttamente\nMesaj t...\"\n2026-12-04 18:09:47,552 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-04 18:09:47,552 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 18:10:00,774 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 18:10:01,479 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Genny Seri (Old Town Tonitza 11 B)]: \"Hi Genny! I am so sorry for this frustrating situation! I have immediately notified our property manager, Alexandru Pricop, who is checking the lockbox issue right now. You can reach him directly at +40 746 977 387. He is on his way to help you get inside right away. Thank you so much for your patience!\"\n2026-12-04 18:10:01,774 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+  "last_cloud_sync": "2026-12-04 18:20:03",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
