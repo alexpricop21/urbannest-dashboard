@@ -1,11 +1,11 @@
 {
-  "updated_at": "16:58:47",
+  "updated_at": "17:08:54",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 31,
     "time_saved_str": "1h 21m",
     "actions_today": 27,
-    "last_check": "16:58"
+    "last_check": "17:08"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "25 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "32 mesaje"
+      "metric_value": "33 mesaje"
     },
     {
       "id": "clean",
@@ -1354,12 +1354,21 @@
       "tasks_total": 1,
       "manual_minutes": 3,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "11:04",
+      "last_time": "16:50",
       "status": "working",
       "guest": "Lucy Youngs",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-04 16:58",
+          "time": "16:58",
+          "is_today": true,
+          "guest": "Lucy Youngs",
+          "guest_msg": "Thank you! We arrive in Bucharest at 11:00 Is there anywhere we could put our luggage until check in...",
+          "text": "Hi Lucy! Since your check-in date is on December 5th, you will be able to drop off your luggage in the apartment after 11:00 AM on your check-in day, once the previous guests check out, provided you place the key back in the lockbox for our cleaning team. We will notify you as soon as the apartment is clean and ready for you! 🧳",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-04 11:04",
           "time": "11:04",
@@ -1415,7 +1424,7 @@
           "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 1
+      "mesaje_trimise_azi": 2
     },
     {
       "name": "Biserica Amzei 27",
@@ -1890,6 +1899,27 @@
   ],
   "feed": [
     {
+      "time": "16:58",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-04 16:58:53,740 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "16:58",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-04 16:58:53,213 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Lucy Youngs (Rigas29 -2BR)]: \"Hi Lucy! Since your check-",
+      "type": "success"
+    },
+    {
+      "time": "16:58",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-04 16:58:51,373 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "16:48",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1923,31 +1953,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-04 16:28:32,698 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404",
       "type": "success"
-    },
-    {
-      "time": "16:28",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-04 16:28:32,607 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 5",
-      "type": "success"
-    },
-    {
-      "time": "16:28",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-04 16:28:28,700 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "16:18",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-04 16:18:24,048 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angela De Luca (Kogalniceanu 9 -1BR)]: \"You are very wel",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-04 16:08:17,046 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 16:08:17,587 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angela De Luca (Kogalniceanu 9 -1BR)]: \"Hello Angela! 😊 Not a problem at all! Since it is past 3:00 PM, your apartment is fully ready and waiting for you. Have a wonderful arrival, and please let us know if you need anything else during your stay!\"\n2026-12-04 16:18:22,160 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-04 16:18:22,354 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-04 16:18:22,392 [INFO] 🧠 Mesaj NOU #26518 (1 lipite) de la Angela De Luca (Kogalniceanu 9 -1BR): \"grazie mille❤️\nMesaj tradus: thank you so much❤️...\"\n2026-12-04 16:18:22,393 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-04 16:18:22,393 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 16:18:23,412 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 16:18:24,048 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angela De Luca (Kogalniceanu 9 -1BR)]: \"You are very welcome, Angela! ❤️ Have a wonderful stay, and please let us know if you need anything else!\"\n2026-12-04 16:28:28,534 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-04 16:28:28,700 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-04 16:28:28,736 [INFO] 🧠 Mesaj NOU #26526 (5 lipite) de la Angela De Luca (Kogalniceanu 9 -1BR): \"scusami\nMesaj tradus: excuse me | la porta urban test non si apre\nMesaj tradus: The Urban Test d...\"\n2026-12-04 16:28:28,737 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-04 16:28:28,737 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 16:28:32,606 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-04 16:28:32,607 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-04 16:28:32,607 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-04 16:28:32,607 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 16:28:32,697 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-04 16:28:32,698 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-04 16:28:32,699 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-04 16:28:32,699 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 16:28:32,802 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-04 16:28:32,803 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-04 16:28:32,803 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-04 16:28:32,803 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 16:28:36,329 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 16:28:36,850 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angela De Luca (Kogalniceanu 9 -1BR)]: \"No problem at all, Angela! 😊 We are so glad to hear that everything is sorted out and that you like the apartment! Thank you for your kind words. Have a wonderful stay, and please let us know if you need anything else! ❤️\"\n2026-12-04 16:38:41,915 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-04 16:38:42,077 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 0\n2026-12-04 16:48:46,592 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-04 16:48:46,817 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-04 16:58:47",
+  "raw_logs": "2026-12-04 16:18:23,412 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 16:18:24,048 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angela De Luca (Kogalniceanu 9 -1BR)]: \"You are very welcome, Angela! ❤️ Have a wonderful stay, and please let us know if you need anything else!\"\n2026-12-04 16:28:28,534 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-04 16:28:28,700 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-04 16:28:28,736 [INFO] 🧠 Mesaj NOU #26526 (5 lipite) de la Angela De Luca (Kogalniceanu 9 -1BR): \"scusami\nMesaj tradus: excuse me | la porta urban test non si apre\nMesaj tradus: The Urban Test d...\"\n2026-12-04 16:28:28,737 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-04 16:28:28,737 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 16:28:32,606 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-04 16:28:32,607 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-04 16:28:32,607 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-04 16:28:32,607 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 16:28:32,697 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-04 16:28:32,698 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-04 16:28:32,699 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-04 16:28:32,699 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 16:28:32,802 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-04 16:28:32,803 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-04 16:28:32,803 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-04 16:28:32,803 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 16:28:36,329 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 16:28:36,850 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angela De Luca (Kogalniceanu 9 -1BR)]: \"No problem at all, Angela! 😊 We are so glad to hear that everything is sorted out and that you like the apartment! Thank you for your kind words. Have a wonderful stay, and please let us know if you need anything else! ❤️\"\n2026-12-04 16:38:41,915 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-04 16:38:42,077 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 0\n2026-12-04 16:48:46,592 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-04 16:48:46,817 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 0\n2026-12-04 16:58:51,154 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-04 16:58:51,373 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-04 16:58:51,405 [INFO] 🧠 Mesaj NOU #26529 (1 lipite) de la Lucy Youngs (Rigas29 -2BR): \"Thank you! We arrive in Bucharest at 11:00 Is there anywhere we could put our luggage until check in...\"\n2026-12-04 16:58:51,405 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-04 16:58:51,406 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 16:58:52,618 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 16:58:53,213 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Lucy Youngs (Rigas29 -2BR)]: \"Hi Lucy! Since your check-in date is on December 5th, you will be able to drop off your luggage in the apartment after 11:00 AM on your check-in day, once the previous guests check out, provided you place the key back in the lockbox for our cleaning team. We will notify you as soon as the apartment is clean and ready for you! 🧳\"\n2026-12-04 16:58:53,740 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+  "last_cloud_sync": "2026-12-04 17:08:54",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
