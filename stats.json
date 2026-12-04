@@ -1,11 +1,11 @@
 {
-  "updated_at": "18:30:17",
+  "updated_at": "18:40:30",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 31,
-    "time_saved_str": "1h 45m",
-    "actions_today": 35,
-    "last_check": "18:30"
+    "time_saved_str": "1h 51m",
+    "actions_today": 37,
+    "last_check": "18:40"
   },
   "core_agents": [
     {
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "31 răspunsuri azi",
+      "worked_today": "33 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "46 mesaje"
+      "metric_value": "47 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "9 alerte azi",
+      "worked_today": "10 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -363,9 +363,9 @@
     },
     {
       "name": "Old Town Carada 5",
-      "tasks_today": 4,
-      "tasks_total": 4,
-      "manual_minutes": 12,
+      "tasks_today": 5,
+      "tasks_total": 5,
+      "manual_minutes": 15,
       "last_action": "Check-out înregistrat la ora 11:00 + Sync Tabel",
       "last_time": "18:20",
       "status": "working",
@@ -513,9 +513,9 @@
     },
     {
       "name": "Rigas29 2BR",
-      "tasks_today": 4,
-      "tasks_total": 4,
-      "manual_minutes": 12,
+      "tasks_today": 5,
+      "tasks_total": 5,
+      "manual_minutes": 15,
       "last_action": "Check-out înregistrat la ora 11:00 + Sync Tabel",
       "last_time": "18:20",
       "status": "working",
@@ -523,6 +523,15 @@
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-04 18:30",
+          "time": "18:30",
+          "is_today": true,
+          "guest": "Ebony McDermott",
+          "guest_msg": "Thank you, please can you send over PayPal details...",
+          "text": "Hello Ebony! Here are our PayPal details for paying the city tax:\n\nhttps://www.paypal.me/pricopalexandrumihai\n\nPlease let us know once the payment has been completed. Thank you and have a great evening!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-04 18:20",
           "time": "18:20",
@@ -605,7 +614,7 @@
           "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 4
+      "mesaje_trimise_azi": 5
     },
     {
       "name": "Tonitza 11 A with terrace",
@@ -882,7 +891,7 @@
           "time": "22:36",
           "is_today": false,
           "guest": "MARIA KLEANTHI TSELIOY",
-          "guest_msg": "I'd like to request check-in at 22:00 - 23:00. Is this ok?...",
+          "guest_msg": "",
           "text": "Hello Maria! Yes, absolutely no problem at all. You can check in anytime after 15:00 using our self check-in system. Exact access instructions and details will be sent to you automatically 1 day before your arrival. Have a wonderful trip! 🌟",
           "source": "Agent AI"
         }
@@ -1917,6 +1926,48 @@
   ],
   "feed": [
     {
+      "time": "18:30",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-04 18:30:29,384 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "18:30",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-04 18:30:29,381 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Ebony McDermott (Rigas29 -2BR)]: \"Hello Ebony! Here are ",
+      "type": "success"
+    },
+    {
+      "time": "18:30",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-04 18:30:23,405 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'me",
+      "type": "success"
+    },
+    {
+      "time": "18:30",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-04 18:30:23,309 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404",
+      "type": "success"
+    },
+    {
+      "time": "18:30",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-04 18:30:23,218 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 5",
+      "type": "success"
+    },
+    {
+      "time": "18:30",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-04 18:30:21,516 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "18:20",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1929,52 +1980,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-04 18:20:16,453 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Ebony McDermott (Rigas29 -2BR)]: \"Hello Ebony! Thank you",
       "type": "success"
-    },
-    {
-      "time": "18:20",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-04 18:20:13,989 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "18:20",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-04 18:20:13,315 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Benedikt Schiemer (Old Town Carada 5)]: \"Thank you for l",
-      "type": "success"
-    },
-    {
-      "time": "18:20",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-04 18:20:08,451 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 2",
-      "type": "info"
-    },
-    {
-      "time": "18:10",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-04 18:10:01,774 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "18:10",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-04 18:10:01,479 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Genny Seri (Old Town Tonitza 11 B)]: \"Hi Genny! I am so ",
-      "type": "success"
-    },
-    {
-      "time": "18:09",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-04 18:09:47,524 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-04 17:59:36,718 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-04 17:59:36,718 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-04 17:59:36,719 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-04 17:59:36,719 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 17:59:36,822 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-04 17:59:36,823 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-04 17:59:36,824 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-04 17:59:36,824 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 17:59:41,684 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 17:59:42,282 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Genny Seri (Old Town Tonitza 11 B)]: \"Hi Genny! I am so sorry for the inconvenience! I have just notified our property manager right now about the lockbox issue. He is looking into it immediately and will contact you in the next few moments to help you get the key. Thank you for your patience!\"\n2026-12-04 17:59:42,525 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-04 18:09:47,254 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-04 18:09:47,524 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-04 18:09:47,552 [INFO] 🧠 Mesaj NOU #26550 (5 lipite) de la Genny Seri (Old Town Tonitza 11 B): \"Ok siamo qua fuori\nMesaj tradus: Ok, we're out here | Oggi l’avevamo presa correttamente\nMesaj t...\"\n2026-12-04 18:09:47,552 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-04 18:09:47,552 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 18:10:00,774 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 18:10:01,479 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Genny Seri (Old Town Tonitza 11 B)]: \"Hi Genny! I am so sorry for this frustrating situation! I have immediately notified our property manager, Alexandru Pricop, who is checking the lockbox issue right now. You can reach him directly at +40 746 977 387. He is on his way to help you get inside right away. Thank you so much for your patience!\"\n2026-12-04 18:10:01,774 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-04 18:20:07,959 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-04 18:20:08,451 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 2\n2026-12-04 18:20:08,487 [INFO] 🧠 Mesaj NOU #26553 (1 lipite) de la Benedikt Schiemer (Old Town Carada 5): \"I am planning to leave at 11:00...\"\n2026-12-04 18:20:08,487 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-04 18:20:08,487 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 18:20:12,459 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 18:20:13,315 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Benedikt Schiemer (Old Town Carada 5)]: \"Thank you for letting us know, Benedikt! Have a safe and pleasant trip back home. 🌟 As a reminder, when leaving, please place the keys back inside the lockbox and scramble the code. We hope to host you again soon!\"\n2026-12-04 18:20:13,989 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-04 18:20:13,990 [INFO] 🧠 Mesaj NOU #26554 (1 lipite) de la Ebony McDermott (Rigas29 -2BR): \"Hello, we are planning to check out at 11am if there anywhere we can store our luggage, for the tax ...\"\n2026-12-04 18:20:13,991 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-04 18:20:13,991 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 18:20:15,255 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 18:20:16,453 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Ebony McDermott (Rigas29 -2BR)]: \"Hello Ebony! Thank you for letting us know—checking out at 11:00 AM is perfect. When leaving, please make sure to place the keys back inside the lockbox and scramble the code. Regarding your luggage, since you are departing at check-out time, we recommend using Bounce Luggage Storage in Bucharest for safe and convenient bag storage. As for the city tax, since your reservation is through Booking.com, you can pay via Bank Transfer, Revolut, Wise, or PayPal. Let us know which payment method you prefer, and we will gladly send you the details! Have a wonderful day!\"\n2026-12-04 18:20:16,834 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
-  "last_cloud_sync": "2026-12-04 18:30:17",
+  "raw_logs": "2026-12-04 18:20:08,451 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 2\n2026-12-04 18:20:08,487 [INFO] 🧠 Mesaj NOU #26553 (1 lipite) de la Benedikt Schiemer (Old Town Carada 5): \"I am planning to leave at 11:00...\"\n2026-12-04 18:20:08,487 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-04 18:20:08,487 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 18:20:12,459 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 18:20:13,315 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Benedikt Schiemer (Old Town Carada 5)]: \"Thank you for letting us know, Benedikt! Have a safe and pleasant trip back home. 🌟 As a reminder, when leaving, please place the keys back inside the lockbox and scramble the code. We hope to host you again soon!\"\n2026-12-04 18:20:13,989 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-04 18:20:13,990 [INFO] 🧠 Mesaj NOU #26554 (1 lipite) de la Ebony McDermott (Rigas29 -2BR): \"Hello, we are planning to check out at 11am if there anywhere we can store our luggage, for the tax ...\"\n2026-12-04 18:20:13,991 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-04 18:20:13,991 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 18:20:15,255 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 18:20:16,453 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Ebony McDermott (Rigas29 -2BR)]: \"Hello Ebony! Thank you for letting us know—checking out at 11:00 AM is perfect. When leaving, please make sure to place the keys back inside the lockbox and scramble the code. Regarding your luggage, since you are departing at check-out time, we recommend using Bounce Luggage Storage in Bucharest for safe and convenient bag storage. As for the city tax, since your reservation is through Booking.com, you can pay via Bank Transfer, Revolut, Wise, or PayPal. Let us know which payment method you prefer, and we will gladly send you the details! Have a wonderful day!\"\n2026-12-04 18:20:16,834 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-04 18:30:21,221 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-04 18:30:21,516 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 1\n2026-12-04 18:30:21,545 [INFO] 🧠 Mesaj NOU #26557 (1 lipite) de la Ebony McDermott (Rigas29 -2BR): \"Thank you, please can you send over PayPal details...\"\n2026-12-04 18:30:21,546 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-04 18:30:21,546 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 18:30:23,217 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-04 18:30:23,218 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-04 18:30:23,218 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-04 18:30:23,218 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 18:30:23,308 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-04 18:30:23,309 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-04 18:30:23,309 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-04 18:30:23,309 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 18:30:23,403 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-04 18:30:23,405 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-04 18:30:23,405 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-04 18:30:23,406 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-04 18:30:28,749 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-04 18:30:29,381 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Ebony McDermott (Rigas29 -2BR)]: \"Hello Ebony! Here are our PayPal details for paying the city tax:\nhttps://www.paypal.me/pricopalexandrumihai\nPlease let us know once the payment has been completed. Thank you and have a great evening!\"\n2026-12-04 18:30:29,384 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+  "last_cloud_sync": "2026-12-04 18:40:30",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
