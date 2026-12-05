@@ -1,11 +1,11 @@
 {
-  "updated_at": "17:02:19",
+  "updated_at": "17:12:26",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 14,
     "time_saved_str": "1h 6m",
     "actions_today": 22,
-    "last_check": "17:02"
+    "last_check": "17:12"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "21 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "30 mesaje"
+      "metric_value": "31 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "10 alerte azi",
+      "worked_today": "11 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -217,12 +217,21 @@
       "tasks_total": 5,
       "manual_minutes": 15,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "15:01",
+      "last_time": "16:59",
       "status": "working",
       "guest": "Lucy Youngs (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-05 17:02",
+          "time": "17:02",
+          "is_today": true,
+          "guest": "Lucy Youngs",
+          "guest_msg": "Hello, just wondering if there are any more towels please? There are 3 of us and we can only see 2...",
+          "text": "Hi Lucy! Thank you for letting us know! I have immediately informed the manager about this, and he will get back to you in the shortest time possible.",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-05 15:01",
           "time": "15:01",
@@ -350,7 +359,7 @@
           "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 5
+      "mesaje_trimise_azi": 6
     },
     {
       "name": "Magheru 29B 2BR",
@@ -1935,6 +1944,27 @@
   ],
   "feed": [
     {
+      "time": "17:02",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-05 17:02:25,435 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "17:02",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-05 17:02:25,190 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Lucy Youngs (Rigas29 -2BR)]: \"Hi Lucy! Thank you for let",
+      "type": "success"
+    },
+    {
+      "time": "17:02",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-05 17:02:23,457 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "16:52",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1968,31 +1998,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-05 16:11:55,401 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "16:01",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-05 16:01:50,892 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "15:51",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-05 15:51:46,382 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "15:41",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-05 15:41:41,923 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-05 15:01:18,115 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-05 15:01:18,116 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-05 15:01:18,116 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 15:01:18,216 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-05 15:01:18,219 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-05 15:01:18,220 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-05 15:01:18,220 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 15:01:18,310 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-05 15:01:18,313 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-05 15:01:18,313 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-05 15:01:18,314 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 15:01:22,631 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-05 15:01:23,341 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angelo Calcagno (Rigas29 -2BR)]: \"You're very welcome, Angelo! 😊 We can't wait to host you either! If you have any other questions before your trip, feel free to reach out anytime. Safe travels and see you soon! ✈️\"\n2026-12-05 15:11:27,882 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 15:11:28,087 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 15:21:32,712 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 15:21:32,902 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 15:31:37,161 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 15:31:37,400 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 15:41:41,744 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 15:41:41,923 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 15:51:46,185 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 15:51:46,382 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 16:01:50,702 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 16:01:50,892 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 16:11:55,205 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 16:11:55,401 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 16:21:59,720 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 16:21:59,911 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 16:32:04,272 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 16:32:04,468 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 16:42:08,880 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 16:42:09,070 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 16:52:13,991 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 16:52:18,322 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-05 17:02:19",
+  "raw_logs": "2026-12-05 15:01:18,313 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-05 15:01:18,313 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-05 15:01:18,314 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 15:01:22,631 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-05 15:01:23,341 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angelo Calcagno (Rigas29 -2BR)]: \"You're very welcome, Angelo! 😊 We can't wait to host you either! If you have any other questions before your trip, feel free to reach out anytime. Safe travels and see you soon! ✈️\"\n2026-12-05 15:11:27,882 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 15:11:28,087 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 15:21:32,712 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 15:21:32,902 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 15:31:37,161 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 15:31:37,400 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 15:41:41,744 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 15:41:41,923 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 15:51:46,185 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 15:51:46,382 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 16:01:50,702 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 16:01:50,892 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 16:11:55,205 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 16:11:55,401 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 16:21:59,720 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 16:21:59,911 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 16:32:04,272 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 16:32:04,468 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 16:42:08,880 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 16:42:09,070 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 16:52:13,991 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 16:52:18,322 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-05 17:02:22,616 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 17:02:23,457 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 1\n2026-12-05 17:02:23,488 [INFO] 🧠 Mesaj NOU #26669 (1 lipite) de la Lucy Youngs (Rigas29 -2BR): \"Hello, just wondering if there are any more towels please? There are 3 of us and we can only see 2...\"\n2026-12-05 17:02:23,488 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-05 17:02:23,489 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 17:02:24,363 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-05 17:02:25,190 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Lucy Youngs (Rigas29 -2BR)]: \"Hi Lucy! Thank you for letting us know! I have immediately informed the manager about this, and he will get back to you in the shortest time possible.\"\n2026-12-05 17:02:25,435 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
+  "last_cloud_sync": "2026-12-05 17:12:26",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
