@@ -1,11 +1,11 @@
 {
-  "updated_at": "20:04:40",
+  "updated_at": "20:14:44",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 14,
-    "time_saved_str": "1h 36m",
-    "actions_today": 32,
-    "last_check": "20:04"
+    "time_saved_str": "1h 39m",
+    "actions_today": 33,
+    "last_check": "20:14"
   },
   "core_agents": [
     {
@@ -44,9 +44,9 @@
       "role": "Acordă automat 5 stele oaspeților fără probleme la ora 20:00",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "0 recenzii azi",
+      "worked_today": "1 recenzii azi",
       "metric_label": "Total auto-review",
-      "metric_value": "85 acordate",
+      "metric_value": "86 acordate",
       "skipped_count": 7
     },
     {
@@ -1884,8 +1884,17 @@
       "apartment": "Biserica Amzei 27",
       "keyword": "problem",
       "reason": "Cuvânt de risc 'problem' detectat în conversația cu Alexia-Maria.",
-      "date": "2026-12-04 20:05",
+      "date": "2026-12-05 20:05",
       "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1831772631591108700"
+    },
+    {
+      "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1833903013318637231",
+      "guest": "Benedikt",
+      "apartment": "Old Town Carada 5",
+      "keyword": "mess",
+      "reason": "Cuvânt de risc 'mess' detectat în conversația cu Benedikt.",
+      "date": "2026-12-05 20:05",
+      "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1833903013318637231"
     },
     {
       "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1831729433135060428",
@@ -1895,15 +1904,6 @@
       "reason": "Cuvânt de risc 'mess' detectat în conversația cu Andrea.",
       "date": "2026-12-04 20:05",
       "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1831729433135060428"
-    },
-    {
-      "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1833229451229643729",
-      "guest": "Andrei",
-      "apartment": "Tonitza 11 A with terrace",
-      "keyword": "problem",
-      "reason": "Cuvânt de risc 'problem' detectat în conversația cu Andrei.",
-      "date": "2026-12-04 20:02",
-      "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1833229451229643729"
     },
     {
       "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1829589047961620869",
@@ -1943,6 +1943,13 @@
     }
   ],
   "feed": [
+    {
+      "time": "20:04",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-05 20:04:43,705 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
     {
       "time": "19:54",
       "icon": "🔄",
@@ -1991,17 +1998,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-05 19:04:11,693 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "18:54",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-05 18:54:06,819 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-05 18:23:43,327 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-05 18:33:47,588 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 18:33:48,368 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 2\n2026-12-05 18:33:48,401 [INFO] 🧠 Mesaj NOU #26684 (1 lipite) de la Lucy Youngs (Rigas29 -2BR): \"We’re out at Christmas markets not sure when we will be back. Shall I message you when we leave?...\"\n2026-12-05 18:33:48,402 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-05 18:33:48,402 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 18:33:51,718 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-05 18:33:52,385 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Lucy Youngs (Rigas29 -2BR)]: \"Enjoy the Christmas markets, Lucy! 🎄 There is no need to send a message when you leave. Have a wonderful time!\"\n2026-12-05 18:33:52,387 [INFO] 🧠 Mesaj NOU #26682 (1 lipite) de la אדם אליתים (Magheru 29C -2BR): \"Excellent , we are planning to leave around 10:50 tomorrow...\"\n2026-12-05 18:33:52,388 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-05 18:33:52,388 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 18:33:54,095 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-05 18:33:55,202 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> אדם אליתים (Magheru 29C -2BR)]: \"Hello Adam! Thank you for letting us know. Safe travels ahead, and please remember to leave the keys back inside the lockbox and scramble the code when you depart. Have a wonderful trip back home! 😊\"\n2026-12-05 18:33:55,679 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-05 18:43:59,917 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 18:44:01,063 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-05 18:54:06,150 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 18:54:06,819 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-05 19:04:10,972 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 19:04:11,693 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-05 19:14:15,925 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 19:14:16,593 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-05 19:24:20,707 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 19:24:21,394 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 1\n2026-12-05 19:24:21,428 [INFO] 🧠 Mesaj NOU #26687 (1 lipite) de la Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR): \"Hi Alxandru. Thanks for the information. It was impossible for me to reply via the app (though it wo...\"\n2026-12-05 19:24:21,429 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-05 19:24:21,430 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 19:24:24,058 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-05 19:24:24,780 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR)]: \"Hi Gustavo! That's wonderful news! We are thrilled to host you, and congratulations to your friend on the scholarship from the University of Bucharest—what an amazing achievement! If you need anything else before your arrival, please don't hesitate to ask. Safe travels, and see you soon! 😊\"\n2026-12-05 19:34:28,885 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 19:34:29,588 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-05 19:44:33,758 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 19:44:34,506 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-05 19:54:38,635 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 19:54:39,293 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-05 20:04:40",
+  "raw_logs": "2026-12-05 18:33:48,401 [INFO] 🧠 Mesaj NOU #26684 (1 lipite) de la Lucy Youngs (Rigas29 -2BR): \"We’re out at Christmas markets not sure when we will be back. Shall I message you when we leave?...\"\n2026-12-05 18:33:48,402 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-05 18:33:48,402 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 18:33:51,718 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-05 18:33:52,385 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Lucy Youngs (Rigas29 -2BR)]: \"Enjoy the Christmas markets, Lucy! 🎄 There is no need to send a message when you leave. Have a wonderful time!\"\n2026-12-05 18:33:52,387 [INFO] 🧠 Mesaj NOU #26682 (1 lipite) de la אדם אליתים (Magheru 29C -2BR): \"Excellent , we are planning to leave around 10:50 tomorrow...\"\n2026-12-05 18:33:52,388 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-05 18:33:52,388 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 18:33:54,095 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-05 18:33:55,202 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> אדם אליתים (Magheru 29C -2BR)]: \"Hello Adam! Thank you for letting us know. Safe travels ahead, and please remember to leave the keys back inside the lockbox and scramble the code when you depart. Have a wonderful trip back home! 😊\"\n2026-12-05 18:33:55,679 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-05 18:43:59,917 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 18:44:01,063 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-05 18:54:06,150 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 18:54:06,819 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-05 19:04:10,972 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 19:04:11,693 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-05 19:14:15,925 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 19:14:16,593 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-05 19:24:20,707 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 19:24:21,394 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 1\n2026-12-05 19:24:21,428 [INFO] 🧠 Mesaj NOU #26687 (1 lipite) de la Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR): \"Hi Alxandru. Thanks for the information. It was impossible for me to reply via the app (though it wo...\"\n2026-12-05 19:24:21,429 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-05 19:24:21,430 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 19:24:24,058 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-05 19:24:24,780 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR)]: \"Hi Gustavo! That's wonderful news! We are thrilled to host you, and congratulations to your friend on the scholarship from the University of Bucharest—what an amazing achievement! If you need anything else before your arrival, please don't hesitate to ask. Safe travels, and see you soon! 😊\"\n2026-12-05 19:34:28,885 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 19:34:29,588 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-05 19:44:33,758 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 19:44:34,506 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-05 19:54:38,635 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 19:54:39,293 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-05 20:04:43,513 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 20:04:43,705 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-05 20:04:43,707 [INFO] ⭐ [AUTO-REVIEWS] Pornesc sesiunea zilnică de acordare recenzii Airbnb 5★...",
+  "last_cloud_sync": "2026-12-05 20:14:44",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
