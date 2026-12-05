@@ -1279,12 +1279,19 @@
                 if (!res.ok) throw new Error('HTTP ' + res.status);
                 const data = await res.json();
 
+                /* SYNC_ERROR_FIX_V1 */
                 const pill = document.getElementById('livePill');
                 const statusTxt = document.getElementById('liveStatusText');
                 const banner = document.getElementById('watchdogBanner');
-                const bannerText = document.getElementById('watchdogBannerText');
-                let alerteActive = [];
+                let bannerText = document.getElementById('watchdogBannerText');
+                if (banner && !bannerText) {
+                    bannerText = document.createElement('div');
+                    bannerText.id = 'watchdogBannerText';
+                    bannerText.style.flex = '1';
+                    banner.appendChild(bannerText);
+                }
 
+                let alerteActive = [];
                 if (data.watchdog_status && data.watchdog_status.healthy === false) {
                     alerteActive = alerteActive.concat(data.watchdog_status.alerts || []);
                 }
@@ -1297,24 +1304,71 @@
                     }
                 }
 
-                if (alerteActive.length > 0) {
-                    pill.classList.add('offline');
-                    statusTxt.innerText = 'Alertă • ' + data.updated_at;
-                    banner.classList.add('visible');
-                    bannerText.innerHTML = '<strong>Watchdog Alert:</strong> ' + alerteActive.join(' • ');
+                const dismissedSet = (typeof getDismissedErrorsSet === 'function') ? getDismissedErrorsSet() : new Set();
+                const unreadAlerts = alerteActive
+                    .map(a => String(a || '').trim())
+                    .filter(a => a && !dismissedSet.has(a) && !dismissedSet.has(normalizeErrKey(a)) && !dismissedSet.has('Watchdog Alert: ' + a));
+
+                currentVisibleErrors = unreadAlerts;
+
+                if (unreadAlerts.length > 0) {
+                    if (pill) {
+                        pill.classList.add('offline');
+                        pill.style.background = '';
+                        pill.style.borderColor = '';
+                        pill.style.color = '';
+                    }
+                    if (statusTxt) {
+                        statusTxt.innerText = 'Alertă • ' + (data.updated_at || '');
+                        statusTxt.title = unreadAlerts.join(' | ');
+                    }
+                    if (banner) {
+                        banner.classList.add('visible');
+                        banner.style.display = 'flex';
+                        banner.style.justifyContent = 'space-between';
+                        banner.style.alignItems = 'center';
+                        banner.style.gap = '12px';
+                    }
+                    if (bannerText) {
+                        bannerText.style.flex = '1';
+                        const safeAlerts = unreadAlerts.map(a => (typeof escapeHtml === 'function' ? escapeHtml(a) : a));
+                        bannerText.innerHTML = '<strong>Watchdog Alert:</strong> ' + safeAlerts.join(' • ');
+                    }
+                    if (banner && !banner.querySelector('.err-dismiss-btn')) {
+                        const btn = document.createElement('button');
+                        btn.className = 'err-dismiss-btn';
+                        btn.textContent = '✓ Marchează ca citite';
+                        btn.onclick = dismissAllErrors;
+                        banner.appendChild(btn);
+                    }
                 } else {
-                    pill.classList.remove('offline');
-                    statusTxt.innerText = 'Connected • ' + data.updated_at;
-                    banner.classList.remove('visible');
+                    if (pill) {
+                        pill.classList.remove('offline');
+                        pill.style.background = '';
+                        pill.style.borderColor = '';
+                        pill.style.color = '';
+                    }
+                    if (statusTxt) {
+                        statusTxt.innerText = 'Connected • ' + (data.updated_at || '');
+                        statusTxt.title = 'Ultimul sync: ' + (data.last_cloud_sync || data.updated_at || '');
+                    }
+                    if (banner) {
+                        banner.classList.remove('visible');
+                        banner.style.display = 'none';
+                    }
                 }
 
-                document.getElementById('kpiApts').innerText = data.summary.apartments_count;
-                document.getElementById('kpiTimeSaved').innerText = data.summary.time_saved_str;
-                document.getElementById('kpiConvs').innerText = data.summary.conversations_monitored;
-                document.getElementById('kpiActions').innerText = data.summary.actions_today;
+                const setTxtSafe = (id, val) => { const el = document.getElementById(id); if (el) el.innerText = val; };
+                if (data.summary) {
+                    setTxtSafe('kpiApts', data.summary.apartments_count);
+                    setTxtSafe('kpiTimeSaved', data.summary.time_saved_str);
+                    setTxtSafe('kpiConvs', data.summary.conversations_monitored);
+                    setTxtSafe('kpiActions', data.summary.actions_today);
+                }
 
                 const coreHtml = data.core_agents.map(bot => {
-                    const isErr = bot.state === 'error';
+                    const isErr = (bot.state === 'error') && (unreadAlerts.length > 0);
+                    const botStatusText = (bot.state === 'error' && !isErr) ? 'Activ • OK' : bot.status;
                     const title = shortNames[bot.id] || bot.name;
                     const svg = agentSvgs[bot.id] || agentSvgs.pms;
                     const path = sparkPaths[bot.id] || sparkPaths.pms;
@@ -1336,7 +1390,7 @@
                                         <div class="agent-icon-box">${svg}</div>
                                         <div style="min-width:0;">
                                             <div class="agent-name">${title}</div>
-                                            <span class="agent-substatus ${isErr ? 'err' : ''}">${bot.status}</span>${(bot.id === "reviews" && (bot.skipped_count || 0) > 0) ? `<div class="agent-rev-pill">⚠️ ${bot.skipped_count} neacordate • Click</div>` : ""}
+                                            <span class="agent-substatus ${isErr ? 'err' : ''}">${botStatusText}</span>${(bot.id === "reviews" && (bot.skipped_count || 0) > 0) ? `<div class="agent-rev-pill">⚠️ ${bot.skipped_count} neacordate • Click</div>` : ""}
                                         </div>
                                     </div>
                                     <span class="agent-led ${isErr ? 'err' : ''}"></span>
@@ -1382,14 +1436,27 @@
 
                 document.getElementById('rawLogs').innerText = data.raw_logs;
             } catch (err) {
-                console.error(err);
-                document.getElementById('liveStatusText').innerText = 'Sync Error';
+                console.error('Dashboard refresh error:', err);
+                const statusTxt = document.getElementById('liveStatusText');
+                if (statusTxt) {
+                    statusTxt.innerText = 'Sync Error';
+                    statusTxt.title = String(err && err.message ? err.message : err);
+                }
             }
         }
 
 
 
         let currentVisibleErrors = [];
+
+        function normalizeErrKey(txt) {
+            const s = String(txt || '').replace(/^Watchdog Alert:\s*/i, '').trim();
+            const mSync = s.match(/ultimul sync:\s*([^)]+)/i);
+            if (s.includes('Laptopul nu a mai trimis date') && mSync) {
+                return 'STALE_SYNC::' + mSync[1].trim();
+            }
+            return s;
+        }
 
         function getDismissedErrorsSet() {
             try {
@@ -1577,111 +1644,33 @@
 
         function dismissAllErrors() {
             const dismissed = getDismissedErrorsSet();
-            currentVisibleErrors.forEach(errTxt => dismissed.add(errTxt));
+            (currentVisibleErrors || []).forEach(errTxt => {
+                dismissed.add(errTxt);
+                dismissed.add(normalizeErrKey(errTxt));
+            });
             saveDismissedErrorsSet(dismissed);
             currentVisibleErrors = [];
-            const banner = document.getElementById('errorBanner') || document.querySelector('.error-banner, .alert-banner, [id*="error" i][style*="display"]');
+
+            const banner = document.getElementById('watchdogBanner');
             if (banner) {
+                banner.classList.remove('visible');
                 banner.style.display = 'none';
             }
-            applyCleanStateToHeaderAndCards(true);
+            const pill = document.getElementById('livePill');
+            if (pill) {
+                pill.classList.remove('offline');
+                pill.style.background = '';
+                pill.style.borderColor = '';
+                pill.style.color = '';
+            }
+            const statusTxt = document.getElementById('liveStatusText');
+            if (statusTxt) {
+                const upd = (window.lastDashboardData && window.lastDashboardData.updated_at) ? window.lastDashboardData.updated_at : '';
+                statusTxt.innerText = upd ? ('Connected • ' + upd) : 'Connected';
+                statusTxt.title = '';
+            }
             if (typeof refreshDashboard === 'function') {
-        
-        // Hook automat pe orice banner care afișează "Watchdog Alert" sau erori
-        setInterval(() => {
-            const candidates = document.querySelectorAll('[id*="banner" i], [id*="error" i], [id*="alert" i], .error-banner, .alert-banner');
-            const dismissed = getDismissedErrorsSet();
-            candidates.forEach(el => {
-                if (el.id === 'aiCmdStatus' || el.closest('#aiCommandBar') || el.closest('.modal')) return;
-                const rawTxt = (el.getAttribute('data-raw-err') || el.innerText || '').replace('✓ Marchează ca citite', '').trim();
-                if (!rawTxt) return;
-                if (rawTxt.includes('Watchdog Alert') || rawTxt.includes('Eroare repetată') || rawTxt.includes('⚠️') || rawTxt.includes('❌')) {
-                    el.setAttribute('data-raw-err', rawTxt);
-                    // Împărțim erorile individuale separate prin • sau linie nouă
-                    const parts = rawTxt.split(/•|\n/).map(s => s.trim()).filter(Boolean);
-                    const unread = parts.filter(p => !dismissed.has(p));
-
-                    if (unread.length === 0) {
-                        el.style.display = 'none';
-                        applyCleanStateToHeaderAndCards(true);
-                    } else {
-                        currentVisibleErrors = unread;
-                        el.style.display = 'flex';
-                        el.style.justifyContent = 'space-between';
-                        el.style.alignItems = 'center';
-                        el.style.gap = '12px';
-                        if (!el.querySelector('.err-dismiss-btn')) {
-                            el.innerHTML = `<div style="flex:1;">${unread.join(' • ')}</div><button class="err-dismiss-btn" onclick="dismissAllErrors()">✓ Marchează ca citite</button>`;
-                        } else {
-                            const txtDiv = el.querySelector('div');
-                            if (txtDiv && txtDiv.innerText !== unread.join(' • ')) {
-                                txtDiv.innerText = unread.join(' • ');
-                            }
-                        }
-                    }
-                }
-            });
-        }, 1200);
-
-
-        function upgradeKpiStripToHeroCards() {
-            const allEls = Array.from(document.querySelectorAll('div, section, ul'));
-            const kpiContainer = allEls.find(el => {
-                if (el.classList.contains('kpi-hero-grid')) return false;
-                const txt = el.innerText || '';
-                return txt.includes('Proprietăți') && txt.includes('Timp economisit azi') &&
-                       txt.includes('Discuții azi') && txt.includes('Acțiuni azi') &&
-                       el.children.length >= 4 && el.children.length <= 8;
-            });
-            if (!kpiContainer) return;
-
-            kpiContainer.classList.add('kpi-hero-grid');
-
-            if (window.location.search.includes('hub=1')) {
-                document.body.classList.add('hub-mode');
-            }
-            const hdr = kpiContainer.closest('header, .header, .top-bar, nav');
-            if (hdr && hdr.parentNode) {
-                hdr.parentNode.insertBefore(kpiContainer, hdr.nextSibling);
-            }
-
-
-            const metaMap = [
-                { match: 'Proprietăți',         accent: 'accent-indigo',  icon: '🏢' },
-                { match: 'Timp economisit azi', accent: 'accent-emerald', icon: '⏱️' },
-                { match: 'Discuții azi',        accent: 'accent-sky',     icon: '💬' },
-                { match: 'Acțiuni azi',         accent: 'accent-amber',   icon: '⚡' }
-            ];
-
-            Array.from(kpiContainer.children).forEach(child => {
-                if (child.classList.contains('kpi-hero-card')) return;
-                const txt = (child.innerText || '').trim();
-                const cfg = metaMap.find(m => txt.includes(m.match));
-                if (!cfg) return;
-
-                child.classList.add('kpi-hero-card', cfg.accent);
-
-                // Găsim elementul care ține valoarea (ca să păstrăm ID-ul intact pentru refresh live!)
-                const valEl = child.querySelector('strong, b, [id]') || child.lastElementChild;
-                const labelText = cfg.match;
-
-                if (valEl && valEl !== child) {
-                    valEl.classList.add('kpi-hero-value');
-                    // Curățăm nodurile de text vechi și construim structura Hero păstrând exact nodul valEl
-                    const topRow = document.createElement('div');
-                    topRow.className = 'kpi-hero-top';
-                    topRow.innerHTML = `<span class="kpi-hero-label">${labelText}</span><span class="kpi-hero-icon">${cfg.icon}</span>`;
-
-                    child.innerHTML = '';
-                    child.appendChild(topRow);
-                    child.appendChild(valEl);
-                }
-            });
-        }
-
-        upgradeKpiStripToHeroCards();
-        setTimeout(upgradeKpiStripToHeroCards, 800);
-        refreshDashboard();
+                refreshDashboard();
             }
         }
 
@@ -1794,43 +1783,6 @@
                 btnPrev.disabled = false;
             }
         }
-
-
-        // Hook automat pe orice banner care afișează "Watchdog Alert" sau erori
-        setInterval(() => {
-            const candidates = document.querySelectorAll('[id*="banner" i], [id*="error" i], [id*="alert" i], .error-banner, .alert-banner');
-            const dismissed = getDismissedErrorsSet();
-            candidates.forEach(el => {
-                if (el.id === 'aiCmdStatus' || el.closest('#aiCommandBar') || el.closest('.modal')) return;
-                const rawTxt = (el.getAttribute('data-raw-err') || el.innerText || '').replace('✓ Marchează ca citite', '').trim();
-                if (!rawTxt) return;
-                if (rawTxt.includes('Watchdog Alert') || rawTxt.includes('Eroare repetată') || rawTxt.includes('⚠️') || rawTxt.includes('❌')) {
-                    el.setAttribute('data-raw-err', rawTxt);
-                    // Împărțim erorile individuale separate prin • sau linie nouă
-                    const parts = rawTxt.split(/•|\n/).map(s => s.trim()).filter(Boolean);
-                    const unread = parts.filter(p => !dismissed.has(p));
-
-                    if (unread.length === 0) {
-                        el.style.display = 'none';
-                        applyCleanStateToHeaderAndCards(true);
-                    } else {
-                        currentVisibleErrors = unread;
-                        el.style.display = 'flex';
-                        el.style.justifyContent = 'space-between';
-                        el.style.alignItems = 'center';
-                        el.style.gap = '12px';
-                        if (!el.querySelector('.err-dismiss-btn')) {
-                            el.innerHTML = `<div style="flex:1;">${unread.join(' • ')}</div><button class="err-dismiss-btn" onclick="dismissAllErrors()">✓ Marchează ca citite</button>`;
-                        } else {
-                            const txtDiv = el.querySelector('div');
-                            if (txtDiv && txtDiv.innerText !== unread.join(' • ')) {
-                                txtDiv.innerText = unread.join(' • ');
-                            }
-                        }
-                    }
-                }
-            });
-        }, 1200);
 
 
         function upgradeKpiStripToHeroCards() {
