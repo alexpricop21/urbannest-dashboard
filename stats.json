@@ -1,11 +1,11 @@
 {
-  "updated_at": "05:15:57",
+  "updated_at": "05:26:02",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 14,
     "time_saved_str": "12 min",
     "actions_today": 4,
-    "last_check": "05:15"
+    "last_check": "05:26"
   },
   "core_agents": [
     {
@@ -1647,7 +1647,7 @@
           "time": "11:02",
           "is_today": false,
           "guest": "Luca Corrado Maggio",
-          "guest_msg": "Hello thanks for the reminder,we are leaving the apartment now. Thanks for all have a good day...",
+          "guest_msg": "",
           "text": "Thank you for staying with us, Luca! Have a wonderful trip back home and a great rest of the day. Safe travels! 🌟",
           "source": "Agent AI"
         }
@@ -1872,6 +1872,13 @@
   ],
   "feed": [
     {
+      "time": "05:16",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-05 05:16:01,674 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
+    {
       "time": "05:05",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1919,17 +1926,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-05 04:05:28,751 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
       "type": "success"
-    },
-    {
-      "time": "04:05",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-05 04:05:28,749 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gabriel Pasitoniu (Old Town Victoriei 25)]: \"Thank you v",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-05 03:45:12,342 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-05 03:55:16,658 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 03:55:16,876 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-05 04:05:21,629 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 04:05:21,796 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 1\n2026-12-05 04:05:21,824 [INFO] 🧠 Mesaj NOU #26587 (1 lipite) de la Gabriel Pasitoniu (Old Town Victoriei 25): \"Just sent it...\"\n2026-12-05 04:05:21,825 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-05 04:05:21,825 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 04:05:24,088 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-05 04:05:24,090 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-05 04:05:24,090 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-05 04:05:24,091 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 04:05:24,177 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-05 04:05:24,178 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-05 04:05:24,178 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-05 04:05:24,178 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 04:05:24,268 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-05 04:05:24,269 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-05 04:05:24,269 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-05 04:05:24,269 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 04:05:28,006 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-05 04:05:28,749 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gabriel Pasitoniu (Old Town Victoriei 25)]: \"Thank you very much, Gabriel! We have noted your payment. If you have any questions or need further assistance before your arrival, please don't hesitate to reach out!\"\n2026-12-05 04:05:28,751 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-05 04:15:33,435 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 04:15:33,607 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-05 04:25:38,050 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 04:25:38,263 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-05 04:35:42,661 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 04:35:42,857 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-05 04:45:48,083 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 04:45:48,241 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-05 04:55:52,630 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 04:55:52,793 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-05 05:05:56,991 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 05:05:57,169 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-05 05:15:58",
+  "raw_logs": "2026-12-05 03:55:16,876 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-05 04:05:21,629 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 04:05:21,796 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 1\n2026-12-05 04:05:21,824 [INFO] 🧠 Mesaj NOU #26587 (1 lipite) de la Gabriel Pasitoniu (Old Town Victoriei 25): \"Just sent it...\"\n2026-12-05 04:05:21,825 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-05 04:05:21,825 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 04:05:24,088 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-05 04:05:24,090 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-05 04:05:24,090 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-05 04:05:24,091 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 04:05:24,177 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-05 04:05:24,178 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-05 04:05:24,178 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-05 04:05:24,178 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 04:05:24,268 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-05 04:05:24,269 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-05 04:05:24,269 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-05 04:05:24,269 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-05 04:05:28,006 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-05 04:05:28,749 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gabriel Pasitoniu (Old Town Victoriei 25)]: \"Thank you very much, Gabriel! We have noted your payment. If you have any questions or need further assistance before your arrival, please don't hesitate to reach out!\"\n2026-12-05 04:05:28,751 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-05 04:15:33,435 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 04:15:33,607 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-05 04:25:38,050 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 04:25:38,263 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-05 04:35:42,661 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 04:35:42,857 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-05 04:45:48,083 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 04:45:48,241 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-05 04:55:52,630 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 04:55:52,793 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-05 05:05:56,991 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 05:05:57,169 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-05 05:16:01,466 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-05 05:16:01,674 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0",
+  "last_cloud_sync": "2026-12-05 05:26:02",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
