@@ -1,11 +1,11 @@
 {
-  "updated_at": "15:24:32",
+  "updated_at": "15:34:38",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 28,
     "time_saved_str": "1h 33m",
     "actions_today": 31,
-    "last_check": "15:24"
+    "last_check": "15:34"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "30 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "34 mesaje"
+      "metric_value": "35 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "17 alerte azi",
+      "worked_today": "18 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -1063,7 +1063,7 @@
       "tasks_total": 2,
       "manual_minutes": 6,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "14:44",
+      "last_time": "15:19",
       "status": "working",
       "guest": "Violeta Velasco",
       "urgenta_azi": false,
@@ -1917,6 +1917,27 @@
   ],
   "feed": [
     {
+      "time": "15:24",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-06 15:24:37,516 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "15:24",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-06 15:24:37,514 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #110825 (Apartament UrbanNest)]: \"Hello! Thank y",
+      "type": "success"
+    },
+    {
+      "time": "15:24",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-06 15:24:35,920 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "15:14",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1950,31 +1971,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-06 14:44:17,321 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #108606 (Apartament UrbanNest)]: \"Hello Oaspete!",
       "type": "success"
-    },
-    {
-      "time": "14:44",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-06 14:44:15,775 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "14:34",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-06 14:34:11,606 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "14:34",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-06 14:34:11,604 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #106975 (Apartament UrbanNest)]: \"Thank you so m",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-06 14:24:02,578 [INFO] 🧠 Mesaj NOU #26800 (1 lipite) de la Chloe Janssens (Tonitza 11 A with terrace): \"Bonjour, oui c’est payé. Bonne journée !\nMesaj tradus: Hello. Yes, it's paid. Have a good day!...\"\n2026-12-06 14:24:02,578 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 14:24:02,579 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 14:24:03,410 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 14:24:03,974 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Chloe Janssens (Tonitza 11 A with terrace)]: \"Thank you so much, Chloe! Have a wonderful day ahead, and we hope to host you again soon! 🌟\"\n2026-12-06 14:24:03,976 [INFO] 🧠 Mesaj NOU #26799 (1 lipite) de la George Tsabikos Makris (Old Town Tonitza 11 B): \"Πλήρωσα τον φόρο σας ευχαριστώ\nMesaj tradus: I paid the tax. Thank you....\"\n2026-12-06 14:24:03,977 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 14:24:03,977 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 14:24:04,783 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 14:24:05,397 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Thank you so much, George! We greatly appreciate it. Have a wonderful rest of your day, and we look forward to welcoming you tomorrow! Safe travels!\"\n2026-12-06 14:24:05,399 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-06 14:34:09,497 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 14:34:09,655 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 1\n2026-12-06 14:34:09,687 [INFO] 🧠 Mesaj NOU #26803 (1 lipite) de la Oaspete #106975 (Apartament UrbanNest): \"Just paid 👍🏼...\"\n2026-12-06 14:34:09,687 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 14:34:09,687 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 14:34:10,972 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 14:34:11,604 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #106975 (Apartament UrbanNest)]: \"Thank you so much for confirming your payment! 👍🏼 We have received it. If you need any assistance before your arrival, please don't hesitate to let us know. Have a wonderful day!\"\n2026-12-06 14:34:11,606 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-06 14:44:15,570 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 14:44:15,775 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 1\n2026-12-06 14:44:15,813 [INFO] 🧠 Mesaj NOU #26805 (1 lipite) de la Oaspete #108606 (Apartament UrbanNest): \"Hello! I don't believe I should have to pay a fee that was announced after the booking was confirmed...\"\n2026-12-06 14:44:15,814 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 14:44:15,814 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 14:44:16,772 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 14:44:17,321 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #108606 (Apartament UrbanNest)]: \"Hello Oaspete! Thank you for your message. I understand your concern regarding the city tax. Let me check the details of your reservation and clarify this with our management team, and we will get back to you shortly. Thank you for your patience!\"\n2026-12-06 14:44:17,326 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-06 14:54:21,357 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 14:54:21,551 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-06 15:04:27,371 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 15:04:27,570 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-06 15:14:31,575 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 15:14:31,733 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-06 15:24:32",
+  "raw_logs": "2026-12-06 14:24:03,977 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 14:24:04,783 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 14:24:05,397 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Thank you so much, George! We greatly appreciate it. Have a wonderful rest of your day, and we look forward to welcoming you tomorrow! Safe travels!\"\n2026-12-06 14:24:05,399 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-06 14:34:09,497 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 14:34:09,655 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 1\n2026-12-06 14:34:09,687 [INFO] 🧠 Mesaj NOU #26803 (1 lipite) de la Oaspete #106975 (Apartament UrbanNest): \"Just paid 👍🏼...\"\n2026-12-06 14:34:09,687 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 14:34:09,687 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 14:34:10,972 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 14:34:11,604 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #106975 (Apartament UrbanNest)]: \"Thank you so much for confirming your payment! 👍🏼 We have received it. If you need any assistance before your arrival, please don't hesitate to let us know. Have a wonderful day!\"\n2026-12-06 14:34:11,606 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-06 14:44:15,570 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 14:44:15,775 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 1\n2026-12-06 14:44:15,813 [INFO] 🧠 Mesaj NOU #26805 (1 lipite) de la Oaspete #108606 (Apartament UrbanNest): \"Hello! I don't believe I should have to pay a fee that was announced after the booking was confirmed...\"\n2026-12-06 14:44:15,814 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 14:44:15,814 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 14:44:16,772 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 14:44:17,321 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #108606 (Apartament UrbanNest)]: \"Hello Oaspete! Thank you for your message. I understand your concern regarding the city tax. Let me check the details of your reservation and clarify this with our management team, and we will get back to you shortly. Thank you for your patience!\"\n2026-12-06 14:44:17,326 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-06 14:54:21,357 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 14:54:21,551 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-06 15:04:27,371 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 15:04:27,570 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-06 15:14:31,575 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 15:14:31,733 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-06 15:24:35,745 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 15:24:35,920 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-06 15:24:35,954 [INFO] 🧠 Mesaj NOU #26807 (1 lipite) de la Oaspete #110825 (Apartament UrbanNest): \"Bună ziua, am făcut plata. Mulțumim 🤗\nMesaj tradus: Hello, I have made the payment. Thank you 🤗...\"\n2026-12-06 15:24:35,955 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 15:24:35,955 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 15:24:36,975 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 15:24:37,514 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #110825 (Apartament UrbanNest)]: \"Hello! Thank you very much for letting us know and for completing the payment. We have noted it down. If you need any assistance before your arrival, please feel free to reach out. We look forward to welcoming you! 😊\"\n2026-12-06 15:24:37,516 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+  "last_cloud_sync": "2026-12-06 15:34:38",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
