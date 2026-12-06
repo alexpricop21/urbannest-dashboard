@@ -1,11 +1,11 @@
 {
-  "updated_at": "08:20:08",
+  "updated_at": "08:30:14",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 28,
     "time_saved_str": "0 min",
     "actions_today": 0,
-    "last_check": "08:20"
+    "last_check": "08:30"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "0 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "0 mesaje"
+      "metric_value": "1 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "10 alerte azi",
+      "worked_today": "9 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -237,7 +237,7 @@
           "time": "11:25",
           "is_today": false,
           "guest": "Virgil Virgil-Andrei",
-          "guest_msg": "multumesc\n Mesaj tradus: Thank you...",
+          "guest_msg": "",
           "text": "You're very welcome, Virgil! 😊 If you need anything else before your arrival, please don't hesitate to reach out. Have a wonderful day!",
           "source": "Agent AI"
         },
@@ -1632,13 +1632,22 @@
       "tasks_today": 0,
       "tasks_total": 0,
       "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
+      "last_action": "A analizat mesajul oaspetelui",
+      "last_time": "08:14",
+      "status": "working",
       "guest": "Fabio Musella (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-06 08:20",
+          "time": "08:20",
+          "is_today": true,
+          "guest": "Alex Brook",
+          "guest_msg": "Morning Alexandru, I just wanted to check what the process for self check-in was, our plane is arriv...",
+          "text": "Good morning Alex! ☀️ There is no problem at all with your late arrival; you can easily check in anytime after 3:00 PM via self check-in. All exact access instructions and key details will be sent to you automatically via a dedicated message 1 day before your arrival. Have a safe flight, and we look forward to welcoming you! ✈️",
+          "source": "Agent AI"
+        },
         {
           "date": "30 Nov 2026 18:5",
           "time": "18:56",
@@ -1764,18 +1773,9 @@
           "guest_msg": "Ok grazie mille. È possibile effettuare prima il check in?\n Mesaj tradus: Okay, thank you so much. I...",
           "text": "Hi Fabio! Standard check-in starts at 3:00 PM (15:00). We will do our best to have the apartment ready before 3:00 PM, and we will let you know as soon as the cleaning team finishes! Also, if you arrive after 11:00 AM on your check-in day, you are welcome to drop off your luggage inside the apartment as long as you leave the key back in the lockbox for our cleaners. 🧳",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-03 11:10",
-          "time": "11:10",
-          "is_today": false,
-          "guest": "Luca Marco Dunarintu",
-          "guest_msg": "acum fac check out ul\n Mesaj tradus: I'm checking out now...",
-          "text": "Thank you so much for staying with us, Luca! We wish you a wonderful trip back and hope to host you again soon in Bucharest! 🌟",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 0
+      "mesaje_trimise_azi": 1
     }
   ],
   "reviews_skipped": [
@@ -1845,6 +1845,20 @@
   ],
   "feed": [
     {
+      "time": "08:20",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-06 08:20:13,949 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"Good morning A",
+      "type": "success"
+    },
+    {
+      "time": "08:20",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-06 08:20:12,375 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "08:10",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1885,24 +1899,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-06 07:19:46,515 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "07:09",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-06 07:09:42,312 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "06:59",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-06 06:59:38,121 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-06 05:18:53,986 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 05:28:58,119 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 05:28:58,265 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 05:39:02,262 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 05:39:02,474 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 05:49:06,913 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 05:49:07,103 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 05:59:11,286 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 05:59:11,450 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 06:09:15,822 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 06:09:15,982 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 06:19:20,100 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 06:19:20,271 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 06:29:24,436 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 06:29:24,610 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 06:39:28,618 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 06:39:28,809 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 06:49:32,814 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 06:49:32,985 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 06:59:37,961 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 06:59:38,121 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 07:09:42,126 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 07:09:42,312 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 07:19:46,321 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 07:19:46,515 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 07:29:50,540 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 07:29:50,713 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 07:39:54,738 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 07:39:54,948 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 07:49:58,973 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 07:49:59,138 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 08:00:03,455 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 08:00:03,629 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 08:10:07,980 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 08:10:08,179 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-06 08:20:09",
+  "raw_logs": "2026-12-06 05:59:11,286 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 05:59:11,450 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 06:09:15,822 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 06:09:15,982 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 06:19:20,100 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 06:19:20,271 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 06:29:24,436 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 06:29:24,610 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 06:39:28,618 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 06:39:28,809 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 06:49:32,814 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 06:49:32,985 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 06:59:37,961 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 06:59:38,121 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 07:09:42,126 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 07:09:42,312 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 07:19:46,321 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 07:19:46,515 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 07:29:50,540 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 07:29:50,713 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 07:39:54,738 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 07:39:54,948 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 07:49:58,973 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 07:49:59,138 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 08:00:03,455 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 08:00:03,629 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 08:10:07,980 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 08:10:08,179 [INFO] 📊 Conversatii verificate: 60 | Rezervari cu mesaje NOI: 0\n2026-12-06 08:20:12,179 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 08:20:12,375 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 1\n2026-12-06 08:20:12,421 [INFO] 🧠 Mesaj NOU #26707 (1 lipite) de la Alex Brook (Tonitza 11 A with terrace): \"Morning Alexandru, I just wanted to check what the process for self check-in was, our plane is arriv...\"\n2026-12-06 08:20:12,422 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 08:20:12,423 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 08:20:13,362 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 08:20:13,949 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"Good morning Alex! ☀️ There is no problem at all with your late arrival; you can easily check in anytime after 3:00 PM via self check-in. All exact access instructions and key details will be sent to you automatically via a dedicated message 1 day before your arrival. Have a safe flight, and we look forward to welcoming you! ✈️\"",
+  "last_cloud_sync": "2026-12-06 08:30:14",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
