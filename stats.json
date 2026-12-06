@@ -1,11 +1,11 @@
 {
-  "updated_at": "21:07:34",
+  "updated_at": "21:17:40",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 28,
-    "time_saved_str": "2h 15m",
-    "actions_today": 45,
-    "last_check": "21:07"
+    "time_saved_str": "2h 18m",
+    "actions_today": 46,
+    "last_check": "21:17"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "40 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "47 mesaje"
+      "metric_value": "48 mesaje"
     },
     {
       "id": "clean",
@@ -34,7 +34,7 @@
       "role": "Actualizează Google Sheets și anunță echipa la check-out / bagaje",
       "status": "Activ (Sync 15m)",
       "state": "working",
-      "worked_today": "2 update-uri azi",
+      "worked_today": "3 update-uri azi",
       "metric_label": "Google Sheets",
       "metric_value": "Live Dark UI"
     },
@@ -213,16 +213,25 @@
     },
     {
       "name": "Tonitza 11 A with terrace",
-      "tasks_today": 8,
-      "tasks_total": 8,
-      "manual_minutes": 24,
-      "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "20:07",
+      "tasks_today": 9,
+      "tasks_total": 9,
+      "manual_minutes": 27,
+      "last_action": "Check-out înregistrat la ora 11:00 + Sync Tabel",
+      "last_time": "21:07",
       "status": "working",
       "guest": "Fabio Musella (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-06 21:07",
+          "time": "21:07",
+          "is_today": true,
+          "guest": "Katie Rowlands",
+          "guest_msg": "Hello plan to check out at 11am. I will message if we leave earlier ☺️...",
+          "text": "Thank you for letting us know, Katie! Safe travels, and please remember to place the keys back inside the lockbox and scramble the code when you leave. We hope you enjoyed your stay with us! 😊",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-06 20:07",
           "time": "20:07",
@@ -348,18 +357,9 @@
           "guest_msg": "thank you for all the help...",
           "text": "You're very welcome, Leyla! 😊 If you need anything else during your stay, please don't hesitate to reach out. Have a wonderful evening!",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-04 21:32",
-          "time": "21:32",
-          "is_today": false,
-          "guest": "Leyla Finley",
-          "guest_msg": "hello, we seem to be having issues with the wifi the tv will not connect and the wifi network says t...",
-          "text": "Hello Leyla! I am so sorry to hear that you are having trouble with the Wi-Fi and TV. I have just notified the property manager right now, who is immediately checking into the technical issue and will get back to you as quickly as possible to help you sort this out!",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 7
+      "mesaje_trimise_azi": 8
     },
     {
       "name": "Biserica Amzei 27",
@@ -1650,7 +1650,7 @@
           "time": "08:46",
           "is_today": false,
           "guest": "Manisor Jenica",
-          "guest_msg": "Buna dimineata! Voiam sa va anunt ca tot nu este apa calda si nu mi se pare ok absolut deloc.\n Mesaj...",
+          "guest_msg": "",
           "text": "Dear Manisor, I completely understand your frustration and I am so deeply sorry that this issue has not been resolved yet. I have immediately escalated this urgent matter directly to our property manager right now, and they are contacting the building administration to get this fixed as quickly as possible. We will update you very shortly. Thank you for your patience and for letting us know.",
           "source": "Agent AI"
         },
@@ -1962,6 +1962,27 @@
   ],
   "feed": [
     {
+      "time": "21:07",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-06 21:07:39,741 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "21:07",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-06 21:07:39,158 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Katie Rowlands (Tonitza 11 A with terrace)]: \"Thank you ",
+      "type": "success"
+    },
+    {
+      "time": "21:07",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-06 21:07:37,522 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "20:57",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1995,31 +2016,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-06 20:37:21,545 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "20:27",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-06 20:27:17,337 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "20:17",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-06 20:17:12,974 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "20:07",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-06 20:07:08,706 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Anna Zanini (Tonitza 11 A with terrace)]: \"You're very w",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-06 19:36:53,109 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 0\n2026-12-06 19:46:57,331 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 19:46:57,504 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 0\n2026-12-06 19:57:01,570 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 19:57:01,782 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 1\n2026-12-06 19:57:01,818 [INFO] 🧠 Mesaj NOU #26843 (1 lipite) de la Stefan Stefanov (Biserica Amzei 27): \"Hi, is there something that i should do before my arrival?...\"\n2026-12-06 19:57:01,819 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 19:57:01,819 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 19:57:02,701 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 19:57:03,137 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefan Stefanov (Biserica Amzei 27)]: \"Hi Stefan! 👋 No action is needed on your part right now. All exact check-in instructions, including self check-in details and access codes, will be sent to you automatically 1 day before your arrival. If you have any questions in the meantime, feel free to ask!\"\n2026-12-06 20:07:07,131 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 20:07:07,335 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 1\n2026-12-06 20:07:07,365 [INFO] 🧠 Mesaj NOU #26845 (1 lipite) de la Anna Zanini (Tonitza 11 A with terrace): \"Perfect thank you!...\"\n2026-12-06 20:07:07,366 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 20:07:07,366 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 20:07:08,171 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 20:07:08,706 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Anna Zanini (Tonitza 11 A with terrace)]: \"You're very welcome, Anna! 😊 If you need anything else before your arrival, please don't hesitate to ask. Have a wonderful day!\"\n2026-12-06 20:07:08,713 [INFO] ⭐ [AUTO-REVIEWS] Pornesc sesiunea zilnică de acordare recenzii Airbnb 5★...\n2026-12-06 20:17:12,797 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 20:17:12,974 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-06 20:27:17,114 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 20:27:17,337 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-06 20:37:21,354 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 20:37:21,545 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-06 20:47:25,609 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 20:47:25,820 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 1\n2026-12-06 20:47:25,855 [INFO] 🧠 Mesaj NOU #26847 (1 lipite) de la Lucy Youngs (Rigas29 -2BR): \"Hey, thank you, I will send over the city tax now. We will likely leave around 10am.\nThe apartment ...\"\n2026-12-06 20:47:25,856 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 20:47:25,856 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 20:47:26,934 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 20:47:27,474 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Lucy Youngs (Rigas29 -2BR)]: \"Thank you so much for your kind words, Lucy! We are thrilled to hear you've enjoyed your stay and the location. 🌟 Noted for your check-out around 10:00 AM. Please don't forget to place the keys back inside the lockbox and scramble the code when you leave. Have a safe and pleasant journey back home!\"\n2026-12-06 20:47:28,029 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-06 20:57:32,287 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 20:57:32,477 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-06 21:07:34",
+  "raw_logs": "2026-12-06 19:57:02,701 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 19:57:03,137 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefan Stefanov (Biserica Amzei 27)]: \"Hi Stefan! 👋 No action is needed on your part right now. All exact check-in instructions, including self check-in details and access codes, will be sent to you automatically 1 day before your arrival. If you have any questions in the meantime, feel free to ask!\"\n2026-12-06 20:07:07,131 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 20:07:07,335 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 1\n2026-12-06 20:07:07,365 [INFO] 🧠 Mesaj NOU #26845 (1 lipite) de la Anna Zanini (Tonitza 11 A with terrace): \"Perfect thank you!...\"\n2026-12-06 20:07:07,366 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 20:07:07,366 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 20:07:08,171 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 20:07:08,706 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Anna Zanini (Tonitza 11 A with terrace)]: \"You're very welcome, Anna! 😊 If you need anything else before your arrival, please don't hesitate to ask. Have a wonderful day!\"\n2026-12-06 20:07:08,713 [INFO] ⭐ [AUTO-REVIEWS] Pornesc sesiunea zilnică de acordare recenzii Airbnb 5★...\n2026-12-06 20:17:12,797 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 20:17:12,974 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-06 20:27:17,114 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 20:27:17,337 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-06 20:37:21,354 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 20:37:21,545 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-06 20:47:25,609 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 20:47:25,820 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 1\n2026-12-06 20:47:25,855 [INFO] 🧠 Mesaj NOU #26847 (1 lipite) de la Lucy Youngs (Rigas29 -2BR): \"Hey, thank you, I will send over the city tax now. We will likely leave around 10am.\nThe apartment ...\"\n2026-12-06 20:47:25,856 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 20:47:25,856 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 20:47:26,934 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 20:47:27,474 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Lucy Youngs (Rigas29 -2BR)]: \"Thank you so much for your kind words, Lucy! We are thrilled to hear you've enjoyed your stay and the location. 🌟 Noted for your check-out around 10:00 AM. Please don't forget to place the keys back inside the lockbox and scramble the code when you leave. Have a safe and pleasant journey back home!\"\n2026-12-06 20:47:28,029 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-06 20:57:32,287 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 20:57:32,477 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-06 21:07:37,349 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 21:07:37,522 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 1\n2026-12-06 21:07:37,554 [INFO] 🧠 Mesaj NOU #26850 (1 lipite) de la Katie Rowlands (Tonitza 11 A with terrace): \"Hello plan to check out at 11am. I will message if we leave earlier ☺️...\"\n2026-12-06 21:07:37,555 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 21:07:37,555 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 21:07:38,519 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 21:07:39,158 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Katie Rowlands (Tonitza 11 A with terrace)]: \"Thank you for letting us know, Katie! Safe travels, and please remember to place the keys back inside the lockbox and scramble the code when you leave. We hope you enjoyed your stay with us! 😊\"\n2026-12-06 21:07:39,741 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+  "last_cloud_sync": "2026-12-06 21:17:40",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
