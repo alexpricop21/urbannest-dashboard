@@ -1,11 +1,11 @@
 {
-  "updated_at": "11:21:47",
+  "updated_at": "11:31:53",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 28,
-    "time_saved_str": "27 min",
-    "actions_today": 9,
-    "last_check": "11:21"
+    "time_saved_str": "33 min",
+    "actions_today": 11,
+    "last_check": "11:31"
   },
   "core_agents": [
     {
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "8 răspunsuri azi",
+      "worked_today": "10 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "11 mesaje"
+      "metric_value": "12 mesaje"
     },
     {
       "id": "clean",
@@ -213,16 +213,25 @@
     },
     {
       "name": "Old Town Tonitza 11 B",
-      "tasks_today": 3,
-      "tasks_total": 3,
-      "manual_minutes": 9,
+      "tasks_today": 4,
+      "tasks_total": 4,
+      "manual_minutes": 12,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "11:05",
+      "last_time": "11:13",
       "status": "working",
       "guest": "Georgios Alexandros Liagkos (Check-out azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-06 11:21",
+          "time": "11:21",
+          "is_today": true,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Σας ευχαριστώ ισχύει οτι 11 μπορώ να αφήσω τα πράγματα?\n Mesaj tradus: Thank you. Is it still okay f...",
+          "text": "Hello George! Yes, since your check-in is tomorrow (December 7th), you are welcome to drop off your luggage in the apartment after 11:00 AM once the previous guests check out. Just please make sure to place the key right back inside the lockbox immediately after leaving your bags, as it is the only key available for our cleaning team to enter and clean. We will also message you as soon as the apartment is fully clean and ready for you! Have a wonderful evening!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-06 11:11",
           "time": "11:11",
@@ -348,24 +357,15 @@
           "guest_msg": "Καλημερα την Δευτέρα 10και κατι το πρωι θα είμαστε βουκουρεστι ξέρεις αν θα μπορούμε να μπούμε πιο ν...",
           "text": "Good morning, George! Standard check-in starts at 3:00 PM (15:00), but we will do our best to have the apartment ready for you earlier if possible, and we'll let you know as soon as the cleaning team finishes! Also, please note that since your check-in is today (Monday), you are welcome to drop off your luggage inside the apartment after 11:00 AM once the previous guests leave, on the condition that you place the key back in the lockbox for our cleaners. Have a great trip!",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-04 18:10",
-          "time": "18:10",
-          "is_today": false,
-          "guest": "Genny Seri",
-          "guest_msg": "Ok siamo qua fuori\n Mesaj tradus: Ok, we're out here | Oggi l’avevamo presa correttamente\n Mesaj t...",
-          "text": "Hi Genny! I am so sorry for this frustrating situation! I have immediately notified our property manager, Alexandru Pricop, who is checking the lockbox issue right now. You can reach him directly at +40 746 977 387. He is on his way to help you get inside right away. Thank you so much for your patience!",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 4
+      "mesaje_trimise_azi": 5
     },
     {
       "name": "Campineanu22 B",
-      "tasks_today": 1,
-      "tasks_total": 1,
-      "manual_minutes": 3,
+      "tasks_today": 2,
+      "tasks_total": 2,
+      "manual_minutes": 6,
       "last_action": "Check-out înregistrat la ora 11:00 + Sync Tabel",
       "last_time": "11:11",
       "status": "working",
@@ -1625,12 +1625,12 @@
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-01 16:48",
-          "time": "16:48",
+          "date": "2026-12-01 17:38",
+          "time": "17:38",
           "is_today": false,
           "guest": "Rosantonella Graziano",
-          "guest_msg": "Buonasera , volevo gentilmente chiedere se possibile farci trovare una bottiglia di acqua e delle ca...",
-          "text": "Hello Rosantonella! Thank you for letting us know. I have immediately informed the manager about your request regarding the water, extra coffee capsules, and towels, and he will get back to you in the shortest time possible! 😊",
+          "guest_msg": "Volevo sapere il costo per favore | Due bottiglie  di acqua e altri due asciugamani...",
+          "text": "Hello Rosantonella! Thank you for letting us know. I have immediately informed the manager about your request regarding the water and extra towels, and he will get back to you with all the details in the shortest time possible! 😊",
           "source": "Agent AI"
         }
       ],
@@ -1854,6 +1854,27 @@
   ],
   "feed": [
     {
+      "time": "11:21",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-06 11:21:52,654 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "11:21",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-06 11:21:52,393 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Hello ",
+      "type": "success"
+    },
+    {
+      "time": "11:21",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-06 11:21:50,436 [INFO] 📊 Conversatii verificate: 63 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "11:11",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1887,31 +1908,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-06 11:11:42,256 [INFO] 📊 Conversatii verificate: 63 | Rezervari cu mesaje NOI: 2",
       "type": "info"
-    },
-    {
-      "time": "11:01",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-06 11:01:38,075 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "11:01",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-06 11:01:37,807 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Hello ",
-      "type": "success"
-    },
-    {
-      "time": "11:01",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-06 11:01:35,982 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-06 10:41:23,189 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 10:41:23,787 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 10:41:24,264 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Katie Rowlands (Tonitza 11 A with terrace)]: \"You're very welcome, Katie! 😊 Enjoy your day, and we'll let you know as soon as the apartment is ready. Let us know if you need anything else!\"\n2026-12-06 10:51:28,465 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 10:51:28,643 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 1\n2026-12-06 10:51:28,673 [INFO] 🧠 Mesaj NOU #26733 (2 lipite) de la George Tsabikos Makris (Old Town Tonitza 11 B): \"Απλα  μου είχες πει πριν κανω κρατηση οτι δεν θα υπάρχουν εργασίες μονο βάψιμο\nMesaj tradus: You j...\"\n2026-12-06 10:51:28,673 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 10:51:28,674 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 10:51:29,937 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 10:51:30,453 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Hello George! I have immediately informed the manager regarding the noise and construction work, and he is looking into it right away and will get back to you shortly. Regarding the building entrance, please note that all exact check-in instructions, building photos, and access details will be sent to you automatically via message 1 day before your check-in date. We truly appreciate your understanding and apologize for any inconvenience!\"\n2026-12-06 10:51:30,732 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-06 11:01:35,788 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 11:01:35,982 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 1\n2026-12-06 11:01:36,012 [INFO] 🧠 Mesaj NOU #26737 (1 lipite) de la George Tsabikos Makris (Old Town Tonitza 11 B): \"Μου εχουν έρθει οι πληροφορίες απλα θελω να ξερω πως ειναι εμφανισιακά απο εξω αν γίνεται και για το...\"\n2026-12-06 11:01:36,012 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 11:01:36,013 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 11:01:37,236 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 11:01:37,807 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Hello George! I completely understand your concern regarding the noise. I have immediately informed the manager about this once again, and he is looking into it and will get back to you shortly. Regarding the building exterior, please note that all exact building photos, check-in instructions, and access details are sent to you automatically via message 1 day before your check-in date for security reasons. Thank you for your patience and understanding!\"\n2026-12-06 11:01:38,075 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-06 11:11:42,079 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 11:11:42,256 [INFO] 📊 Conversatii verificate: 63 | Rezervari cu mesaje NOI: 2\n2026-12-06 11:11:42,291 [INFO] 🧠 Mesaj NOU #26742 (1 lipite) de la George Tsabikos Makris (Old Town Tonitza 11 B): \"τελεια ελπιζω μονο τους τοιχους να βαφουν σας ευχαριστω αυριο το πρωι μπορειτε να μου πειτε γυρω στι...\"\n2026-12-06 11:11:42,292 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 11:11:42,293 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 11:11:43,412 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 11:11:44,053 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Hello George! Thank you for your message. Standard check-in starts at 3:00 PM (15:00), but we will do our best to have the apartment ready before then and we will let you know as soon as the cleaning team finishes! Have a wonderful evening, and see you tomorrow!\"\n2026-12-06 11:11:44,338 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-06 11:11:44,338 [INFO] 🧠 Mesaj NOU #26746 (1 lipite) de la Flavio Capriati (Campineanu22 B): \"Re: Hai un messaggio da Campineanu22 B - UrbanNest Bucharest\nGood morning, I confirm that we'll lea...\"\n2026-12-06 11:11:44,339 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 11:11:44,339 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 11:11:45,173 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 11:11:45,976 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Flavio Capriati (Campineanu22 B)]: \"Good morning Flavio! Thank you for the update. Safe travels and we hope to host you again soon! Please remember to leave the keys back inside the keybox upon your departure. Have a wonderful trip back!\"\n2026-12-06 11:11:46,157 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
-  "last_cloud_sync": "2026-12-06 11:21:47",
+  "raw_logs": "2026-12-06 10:51:29,937 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 10:51:30,453 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Hello George! I have immediately informed the manager regarding the noise and construction work, and he is looking into it right away and will get back to you shortly. Regarding the building entrance, please note that all exact check-in instructions, building photos, and access details will be sent to you automatically via message 1 day before your check-in date. We truly appreciate your understanding and apologize for any inconvenience!\"\n2026-12-06 10:51:30,732 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-06 11:01:35,788 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 11:01:35,982 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 1\n2026-12-06 11:01:36,012 [INFO] 🧠 Mesaj NOU #26737 (1 lipite) de la George Tsabikos Makris (Old Town Tonitza 11 B): \"Μου εχουν έρθει οι πληροφορίες απλα θελω να ξερω πως ειναι εμφανισιακά απο εξω αν γίνεται και για το...\"\n2026-12-06 11:01:36,012 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 11:01:36,013 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 11:01:37,236 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 11:01:37,807 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Hello George! I completely understand your concern regarding the noise. I have immediately informed the manager about this once again, and he is looking into it and will get back to you shortly. Regarding the building exterior, please note that all exact building photos, check-in instructions, and access details are sent to you automatically via message 1 day before your check-in date for security reasons. Thank you for your patience and understanding!\"\n2026-12-06 11:01:38,075 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-06 11:11:42,079 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 11:11:42,256 [INFO] 📊 Conversatii verificate: 63 | Rezervari cu mesaje NOI: 2\n2026-12-06 11:11:42,291 [INFO] 🧠 Mesaj NOU #26742 (1 lipite) de la George Tsabikos Makris (Old Town Tonitza 11 B): \"τελεια ελπιζω μονο τους τοιχους να βαφουν σας ευχαριστω αυριο το πρωι μπορειτε να μου πειτε γυρω στι...\"\n2026-12-06 11:11:42,292 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 11:11:42,293 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 11:11:43,412 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 11:11:44,053 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Hello George! Thank you for your message. Standard check-in starts at 3:00 PM (15:00), but we will do our best to have the apartment ready before then and we will let you know as soon as the cleaning team finishes! Have a wonderful evening, and see you tomorrow!\"\n2026-12-06 11:11:44,338 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-06 11:11:44,338 [INFO] 🧠 Mesaj NOU #26746 (1 lipite) de la Flavio Capriati (Campineanu22 B): \"Re: Hai un messaggio da Campineanu22 B - UrbanNest Bucharest\nGood morning, I confirm that we'll lea...\"\n2026-12-06 11:11:44,339 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 11:11:44,339 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 11:11:45,173 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 11:11:45,976 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Flavio Capriati (Campineanu22 B)]: \"Good morning Flavio! Thank you for the update. Safe travels and we hope to host you again soon! Please remember to leave the keys back inside the keybox upon your departure. Have a wonderful trip back!\"\n2026-12-06 11:11:46,157 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-06 11:21:50,229 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-06 11:21:50,436 [INFO] 📊 Conversatii verificate: 63 | Rezervari cu mesaje NOI: 1\n2026-12-06 11:21:50,468 [INFO] 🧠 Mesaj NOU #26750 (1 lipite) de la George Tsabikos Makris (Old Town Tonitza 11 B): \"Σας ευχαριστώ ισχύει οτι 11 μπορώ να αφήσω τα πράγματα?\nMesaj tradus: Thank you. Is it still okay f...\"\n2026-12-06 11:21:50,469 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-06 11:21:50,469 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-06 11:21:51,875 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-06 11:21:52,393 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Hello George! Yes, since your check-in is tomorrow (December 7th), you are welcome to drop off your luggage in the apartment after 11:00 AM once the previous guests check out. Just please make sure to place the key right back inside the lockbox immediately after leaving your bags, as it is the only key available for our cleaning team to enter and clean. We will also message you as soon as the apartment is fully clean and ready for you! Have a wonderful evening!\"\n2026-12-06 11:21:52,654 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+  "last_cloud_sync": "2026-12-06 11:31:53",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
