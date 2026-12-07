@@ -1,11 +1,11 @@
 {
-  "updated_at": "18:29:30",
+  "updated_at": "18:39:55",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 33,
-    "time_saved_str": "2h 21m",
-    "actions_today": 47,
-    "last_check": "18:29"
+    "time_saved_str": "2h 30m",
+    "actions_today": 50,
+    "last_check": "18:39"
   },
   "core_agents": [
     {
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "42 răspunsuri azi",
+      "worked_today": "45 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "55 mesaje"
+      "metric_value": "56 mesaje"
     },
     {
       "id": "clean",
@@ -63,11 +63,11 @@
   "apartments": [
     {
       "name": "Old Town Tonitza 11 B",
-      "tasks_today": 18,
-      "tasks_total": 18,
-      "manual_minutes": 54,
+      "tasks_today": 19,
+      "tasks_total": 19,
+      "manual_minutes": 57,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "18:10",
+      "last_time": "18:19",
       "status": "working",
       "guest": "Shir Salis (Check-in azi)",
       "urgenta_azi": false,
@@ -645,7 +645,7 @@
           "time": "21:36",
           "is_today": false,
           "guest": "Aybike Hazan Gur",
-          "guest_msg": "Merhaba, saat 11de evden çıkmış olacağız\n Mesaj tradus: Hi, We'll be leaving the house at 11:00. | D...",
+          "guest_msg": "",
           "text": "Thank you for letting us know, Aybike! 😊 We have noted that you will be checking out at 11:00 AM. When you leave, please kindly place the keys back inside the lockbox and scramble the code. Regarding your stay payment, the booking amount covers your accommodation, but please note that the local city tax (10 RON per person per night) is collected separately via Airbnb. Have a wonderful rest of your stay!",
           "source": "Agent AI"
         },
@@ -663,16 +663,25 @@
     },
     {
       "name": "Magheru 29A 2BR",
-      "tasks_today": 3,
-      "tasks_total": 3,
-      "manual_minutes": 9,
+      "tasks_today": 4,
+      "tasks_total": 4,
+      "manual_minutes": 12,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "18:15",
+      "last_time": "18:26",
       "status": "working",
       "guest": "Ridwaan Ullah (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-07 18:29",
+          "time": "18:29",
+          "is_today": true,
+          "guest": "Gustavo Guillermo Scalvini Imazio",
+          "guest_msg": "Ok. Es que la estufa tampoco está tan caliente como ayer. Ya me dices si hay novedades. Gracias\n Me...",
+          "text": "Hi Gustavo, thank you for letting us know! I am very sorry for this additional discomfort. I have updated our property manager and technical team immediately about the heater as well. They are actively following up on the heating and hot water issue, and we will contact you with news as soon as possible. Thank you so much for your patience!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-07 18:19",
           "time": "18:19",
@@ -798,26 +807,17 @@
           "guest_msg": "",
           "text": "Thank you so much for your understanding and patience, Emmanuell! We truly appreciate it. If you need anything else during your stay, please don't hesitate to reach out. Have a wonderful evening! 😊",
           "source": "5StarDesk"
-        },
-        {
-          "date": "02 Dec 2026 16:4",
-          "time": "16:41",
-          "is_today": false,
-          "guest": "Emmanuell Norbert Tulbure",
-          "guest_msg": "",
-          "text": "Hello Emmanuell! I am sincerely sorry for the ongoing wait and the cold in the apartment. I have immediately contacted our property manager and the technical team again with your urgent update request. They are actively working on it right now, and the manager will get back to you as quickly as possible. Thank you so much for your patience and understanding!",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 4
+      "mesaje_trimise_azi": 5
     },
     {
       "name": "Magheru 29C 2BR",
-      "tasks_today": 3,
-      "tasks_total": 3,
-      "manual_minutes": 9,
+      "tasks_today": 4,
+      "tasks_total": 4,
+      "manual_minutes": 12,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "18:13",
+      "last_time": "18:19",
       "status": "working",
       "guest": "Laura Williams",
       "urgenta_azi": false,
@@ -1935,6 +1935,48 @@
   ],
   "feed": [
     {
+      "time": "18:29",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-07 18:29:54,501 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "18:29",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-07 18:29:54,173 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR)]: \"",
+      "type": "success"
+    },
+    {
+      "time": "18:29",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-07 18:29:49,421 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'me",
+      "type": "success"
+    },
+    {
+      "time": "18:29",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-07 18:29:49,095 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404",
+      "type": "success"
+    },
+    {
+      "time": "18:29",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-07 18:29:49,010 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 5",
+      "type": "success"
+    },
+    {
+      "time": "18:29",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-07 18:29:47,792 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "18:19",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1947,52 +1989,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-07 18:19:29,056 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Laura Williams (Magheru 29C -2BR)]: \"Dear Laura, I am tr",
       "type": "success"
-    },
-    {
-      "time": "18:19",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-07 18:19:26,737 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "18:19",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-07 18:19:26,557 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Thank ",
-      "type": "success"
-    },
-    {
-      "time": "18:19",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-07 18:19:21,140 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'me",
-      "type": "success"
-    },
-    {
-      "time": "18:19",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-07 18:19:21,050 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404",
-      "type": "success"
-    },
-    {
-      "time": "18:19",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-07 18:19:20,951 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 5",
-      "type": "success"
-    },
-    {
-      "time": "18:19",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-07 18:19:20,059 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-07 18:08:54,979 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Hi George, I am very sorry for the inconvenience! I have just notified our property manager right now. He is urgently checking the water issue with the building technical team and will update you as quickly as possible.\"\n2026-12-07 18:08:55,141 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-07 18:19:13,233 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 18:19:13,464 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 3\n2026-12-07 18:19:13,496 [INFO] 🧠 Mesaj NOU #27050 (1 lipite) de la Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR): \"Ok. Espero pueda solucionarse pronto. Estando a estas temperaturas es imposible ducharse con agua fr...\"\n2026-12-07 18:19:13,497 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 18:19:13,497 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:19:19,281 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 18:19:19,811 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR)]: \"Hi Gustavo, I completely understand how frustrating this is, especially with the cold weather, and I am so sorry for the delay! I have escalated this right now as an urgent priority to our property manager and technical team. They are working on it immediately, and we will update you as soon as it is fixed. Thank you so much for your patience.\"\n2026-12-07 18:19:20,059 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-07 18:19:20,059 [INFO] 🧠 Mesaj NOU #27046 (1 lipite) de la George Tsabikos Makris (Old Town Tonitza 11 B): \"Οκ διότι πρέπει να κάνουμε μπάνιο και η πίεση είναι ελάχιστη\nMesaj tradus: Okay, because we need to...\"\n2026-12-07 18:19:20,060 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 18:19:20,060 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:19:20,950 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-07 18:19:20,951 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-07 18:19:20,951 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-07 18:19:20,951 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:19:21,049 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-07 18:19:21,050 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-07 18:19:21,050 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-07 18:19:21,050 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:19:21,139 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-07 18:19:21,140 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-07 18:19:21,140 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-07 18:19:21,140 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:19:25,773 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 18:19:26,557 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Thank you for the update, George. I completely understand how frustrating this is, especially when you need to take a shower. I have followed up with our property manager right away to emphasize the urgency regarding the low water pressure. He is actively checking with the technical team and building administration and will provide an update as soon as possible. Thank you so much for your patience!\"\n2026-12-07 18:19:26,737 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-07 18:19:26,738 [INFO] 🧠 Mesaj NOU #27048 (1 lipite) de la Laura Williams (Magheru 29C -2BR): \"Hi, we will be checking out tonight. We have found a hotel for our remaining night that will provide...\"\n2026-12-07 18:19:26,739 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 18:19:26,739 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:19:28,504 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 18:19:29,056 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Laura Williams (Magheru 29C -2BR)]: \"Dear Laura, I am truly sorry and completely understand your frustration regarding the hot water issue. We apologize for the major inconvenience this caused during your stay. I have immediately notified our property manager about your decision to check out early. Thank you for your patience today, and I wish you a very pleasant evening.\"\n2026-12-07 18:19:29,226 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
-  "last_cloud_sync": "2026-12-07 18:29:30",
+  "raw_logs": "2026-12-07 18:19:21,050 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:19:21,139 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-07 18:19:21,140 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-07 18:19:21,140 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-07 18:19:21,140 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:19:25,773 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 18:19:26,557 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Thank you for the update, George. I completely understand how frustrating this is, especially when you need to take a shower. I have followed up with our property manager right away to emphasize the urgency regarding the low water pressure. He is actively checking with the technical team and building administration and will provide an update as soon as possible. Thank you so much for your patience!\"\n2026-12-07 18:19:26,737 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-07 18:19:26,738 [INFO] 🧠 Mesaj NOU #27048 (1 lipite) de la Laura Williams (Magheru 29C -2BR): \"Hi, we will be checking out tonight. We have found a hotel for our remaining night that will provide...\"\n2026-12-07 18:19:26,739 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 18:19:26,739 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:19:28,504 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 18:19:29,056 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Laura Williams (Magheru 29C -2BR)]: \"Dear Laura, I am truly sorry and completely understand your frustration regarding the hot water issue. We apologize for the major inconvenience this caused during your stay. I have immediately notified our property manager about your decision to check out early. Thank you for your patience today, and I wish you a very pleasant evening.\"\n2026-12-07 18:19:29,226 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-07 18:29:47,422 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 18:29:47,792 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-07 18:29:47,825 [INFO] 🧠 Mesaj NOU #27054 (1 lipite) de la Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR): \"Ok. Es que la estufa tampoco está tan caliente como ayer. Ya me dices si hay novedades. Gracias\nMe...\"\n2026-12-07 18:29:47,826 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 18:29:47,826 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:29:49,009 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-07 18:29:49,010 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-07 18:29:49,010 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-07 18:29:49,010 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:29:49,094 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-07 18:29:49,095 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-07 18:29:49,095 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-07 18:29:49,095 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:29:49,420 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-07 18:29:49,421 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-07 18:29:49,421 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-07 18:29:49,422 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:29:53,588 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 18:29:54,173 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR)]: \"Hi Gustavo, thank you for letting us know! I am very sorry for this additional discomfort. I have updated our property manager and technical team immediately about the heater as well. They are actively following up on the heating and hot water issue, and we will contact you with news as soon as possible. Thank you so much for your patience!\"\n2026-12-07 18:29:54,501 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+  "last_cloud_sync": "2026-12-07 18:39:55",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
