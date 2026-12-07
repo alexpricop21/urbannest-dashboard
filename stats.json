@@ -1,11 +1,11 @@
 {
-  "updated_at": "22:07:42",
+  "updated_at": "22:18:06",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 33,
     "time_saved_str": "3h 21m",
     "actions_today": 67,
-    "last_check": "22:07"
+    "last_check": "22:18"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "56 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "68 mesaje"
+      "metric_value": "69 mesaje"
     },
     {
       "id": "clean",
@@ -374,6 +374,15 @@
       "urgente_mesaje": [],
       "mesaje_trimise": [
         {
+          "date": "2026-12-07 22:08",
+          "time": "22:08",
+          "is_today": true,
+          "guest": "Laura Williams",
+          "guest_msg": "Hi Alex\n\nSort code 04-00-04\nAccount details 05519866\n\nMany thanks,\nLaura...",
+          "text": "Dear Laura, thank you for providing your bank details. I have forwarded this information directly to our property manager to process your reimbursement as requested. Thank you for your patience and understanding.",
+          "source": "Agent AI"
+        },
+        {
           "date": "2026-12-07 19:02",
           "time": "19:02",
           "is_today": true,
@@ -498,18 +507,9 @@
           "guest_msg": "You can charge me  but before you charge send me the receipt or the amount please...",
           "text": "Hello Adam! 🌟 For your reservation on Airbnb, we will send the payment request and breakdown for the city tax (10 RON / person / night) directly through the Airbnb Resolution Center, so you can review and pay it securely right inside the app. Thank you! 😊",
           "source": "Agent AI"
-        },
-        {
-          "date": "06 Dec 2026 14:1",
-          "time": "14:13",
-          "is_today": false,
-          "guest": "Zac Moore`s",
-          "guest_msg": "",
-          "text": "Hi Zac! Thank you so much for the confirmation and for settling the payment. We really appreciate it! Have a wonderful rest of your day, and please let us know if you need anything else. 🌟",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 6
+      "mesaje_trimise_azi": 7
     },
     {
       "name": "Magheru 29A 2BR",
@@ -1478,13 +1478,13 @@
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-04 08:02",
+          "date": "04 Dec 2026 08:0",
           "time": "08:02",
           "is_today": false,
           "guest": "GEORGE Katsanevakis",
-          "guest_msg": "Good morning if the apartment is ready tomorrow earlier let us know thank you very much....",
+          "guest_msg": "",
           "text": "Good morning George! ☀️ Standard check-in starts at 3:00 PM (15:00). We will do our best to have the apartment ready before 3:00 PM and we will let you know as soon as the cleaning team finishes! Also, if you arrive after 11:00 AM, you are welcome to drop off your luggage in the apartment as long as you leave the key back in the lockbox for our cleaners. Have a wonderful trip! 🧳✈️",
-          "source": "Agent AI"
+          "source": "5StarDesk"
         },
         {
           "date": "03 Dec 2026 22:1",
@@ -1953,6 +1953,27 @@
   ],
   "feed": [
     {
+      "time": "22:08",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-07 22:08:05,503 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "22:08",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-07 22:08:05,501 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Laura Williams (Magheru 29C -2BR)]: \"Dear Laura, thank y",
+      "type": "success"
+    },
+    {
+      "time": "22:08",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-07 22:08:00,197 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "21:57",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1986,31 +2007,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-07 21:26:46,046 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Elly Gulu (Campineanu22 A)]: \"Hello Elly! 😊 For Airbnb r",
       "type": "success"
-    },
-    {
-      "time": "21:26",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-07 21:26:44,854 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Violeta Velasco (Old Town Carada 5)]: \"You're very welco",
-      "type": "success"
-    },
-    {
-      "time": "21:26",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-07 21:26:43,407 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 2",
-      "type": "info"
-    },
-    {
-      "time": "21:16",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-07 21:16:21,199 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-07 20:55:39,750 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 20:55:39,750 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 20:55:41,778 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 20:55:42,300 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Elly Gulu (Campineanu22 A)]: \"For Airbnb reservations, we will send you the payment link directly through the Airbnb platform (Resolution Center) so you can easily complete the payment right inside the app. Thank you! 😊\"\n2026-12-07 20:55:42,303 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-07 21:06:00,565 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 21:06:00,812 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-07 21:16:18,766 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 21:16:18,990 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-07 21:16:19,022 [INFO] 🧠 Mesaj NOU #27083 (1 lipite) de la Violeta Velasco (Old Town Carada 5): \"We will be leaving at 11am. Where do we throw away the trash?...\"\n2026-12-07 21:16:19,023 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 21:16:19,023 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 21:16:20,102 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 21:16:20,683 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Violeta Velasco (Old Town Carada 5)]: \"Thank you for letting us know, Violeta! 😊 You can leave the trash bags in the main bin located in the kitchen. As you depart, please remember to place the keys back inside the lockbox and scramble the code. Have a safe journey home, and we hope to host you again!\"\n2026-12-07 21:16:21,199 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-07 21:26:43,228 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 21:26:43,407 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 2\n2026-12-07 21:26:43,437 [INFO] 🧠 Mesaj NOU #27086 (1 lipite) de la Violeta Velasco (Old Town Carada 5): \"Allright, thank you!...\"\n2026-12-07 21:26:43,438 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 21:26:43,438 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 21:26:44,373 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 21:26:44,854 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Violeta Velasco (Old Town Carada 5)]: \"You're very welcome, Violeta! 😊 Have a safe and pleasant journey home. We hope to host you again soon at UrbanNest Bucharest!\"\n2026-12-07 21:26:44,856 [INFO] 🧠 Mesaj NOU #27085 (1 lipite) de la Elly Gulu (Campineanu22 A): \"Trimiteți-mi vă rog linkul\nMesaj tradus: Please send me the link...\"\n2026-12-07 21:26:44,857 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 21:26:44,857 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 21:26:45,578 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 21:26:46,046 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Elly Gulu (Campineanu22 A)]: \"Hello Elly! 😊 For Airbnb reservations, we will send you the payment link directly through the Airbnb platform (Resolution Center) so you can easily complete the payment right inside the app. Thank you! 💳\"\n2026-12-07 21:26:46,049 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-07 21:37:03,732 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 21:37:03,921 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-07 21:47:22,731 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 21:47:22,923 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-07 21:57:40,993 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 21:57:41,204 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-07 22:07:42",
+  "raw_logs": "2026-12-07 21:16:20,102 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 21:16:20,683 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Violeta Velasco (Old Town Carada 5)]: \"Thank you for letting us know, Violeta! 😊 You can leave the trash bags in the main bin located in the kitchen. As you depart, please remember to place the keys back inside the lockbox and scramble the code. Have a safe journey home, and we hope to host you again!\"\n2026-12-07 21:16:21,199 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-07 21:26:43,228 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 21:26:43,407 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 2\n2026-12-07 21:26:43,437 [INFO] 🧠 Mesaj NOU #27086 (1 lipite) de la Violeta Velasco (Old Town Carada 5): \"Allright, thank you!...\"\n2026-12-07 21:26:43,438 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 21:26:43,438 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 21:26:44,373 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 21:26:44,854 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Violeta Velasco (Old Town Carada 5)]: \"You're very welcome, Violeta! 😊 Have a safe and pleasant journey home. We hope to host you again soon at UrbanNest Bucharest!\"\n2026-12-07 21:26:44,856 [INFO] 🧠 Mesaj NOU #27085 (1 lipite) de la Elly Gulu (Campineanu22 A): \"Trimiteți-mi vă rog linkul\nMesaj tradus: Please send me the link...\"\n2026-12-07 21:26:44,857 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 21:26:44,857 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 21:26:45,578 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 21:26:46,046 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Elly Gulu (Campineanu22 A)]: \"Hello Elly! 😊 For Airbnb reservations, we will send you the payment link directly through the Airbnb platform (Resolution Center) so you can easily complete the payment right inside the app. Thank you! 💳\"\n2026-12-07 21:26:46,049 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-07 21:37:03,732 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 21:37:03,921 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-07 21:47:22,731 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 21:47:22,923 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-07 21:57:40,993 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 21:57:41,204 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-07 22:08:00,008 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 22:08:00,197 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-07 22:08:00,236 [INFO] 🧠 Mesaj NOU #27094 (1 lipite) de la Laura Williams (Magheru 29C -2BR): \"Hi Alex\nSort code 04-00-04\nAccount details 05519866\nMany thanks,\nLaura...\"\n2026-12-07 22:08:00,237 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 22:08:00,237 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 22:08:04,996 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 22:08:05,501 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Laura Williams (Magheru 29C -2BR)]: \"Dear Laura, thank you for providing your bank details. I have forwarded this information directly to our property manager to process your reimbursement as requested. Thank you for your patience and understanding.\"\n2026-12-07 22:08:05,503 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+  "last_cloud_sync": "2026-12-07 22:18:06",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
