@@ -1,11 +1,11 @@
 {
-  "updated_at": "00:22:06",
+  "updated_at": "00:32:31",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 19,
     "time_saved_str": "0 min",
     "actions_today": 0,
-    "last_check": "00:22"
+    "last_check": "00:32"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "0 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "0 mesaje"
+      "metric_value": "2 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "15 alerte azi",
+      "worked_today": "16 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -1659,13 +1659,22 @@
       "tasks_today": 0,
       "tasks_total": 0,
       "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
-      "guest": "Fără urgențe",
+      "last_action": "A analizat mesajul oaspetelui",
+      "last_time": "00:19",
+      "status": "working",
+      "guest": "Alex Brook",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-08 00:22",
+          "time": "00:22",
+          "is_today": true,
+          "guest": "Alex Brook",
+          "guest_msg": "Hi, sorry it’s a bit later but we went to the shop. Just got back in trying to connect to the Wi-Fi....",
+          "text": "Hi Alex! I am so sorry for the trouble with the Wi-Fi. I have just notified the property manager right now, who is immediately checking the issue and will get back to you as quickly as possible to get it sorted out! Thank you for your patience.",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-07 23:20",
           "time": "23:20",
@@ -1791,18 +1800,9 @@
           "guest_msg": "thank you for all the help...",
           "text": "You're very welcome, Leyla! 😊 If you need anything else during your stay, please don't hesitate to reach out. Have a wonderful evening!",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-04 21:32",
-          "time": "21:32",
-          "is_today": false,
-          "guest": "Leyla Finley",
-          "guest_msg": "hello, we seem to be having issues with the wifi the tv will not connect and the wifi network says t...",
-          "text": "Hello Leyla! I am so sorry to hear that you are having trouble with the Wi-Fi and TV. I have just notified the property manager right now, who is immediately checking into the technical issue and will get back to you as quickly as possible to help you sort this out!",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 0
+      "mesaje_trimise_azi": 1
     }
   ],
   "reviews_skipped": [
@@ -1881,6 +1881,27 @@
   ],
   "feed": [
     {
+      "time": "00:22",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-08 00:22:29,807 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "00:22",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-08 00:22:29,547 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"Hi Alex! I am ",
+      "type": "success"
+    },
+    {
+      "time": "00:22",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-08 00:22:24,615 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "00:12",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1914,31 +1935,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-07 23:30:51,703 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "23:20",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-07 23:20:41,380 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"You are very w",
-      "type": "success"
-    },
-    {
-      "time": "23:20",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-07 23:20:35,985 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "23:10",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-07 23:10:17,423 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"You're very we",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-07 22:49:34,410 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 22:49:34,411 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 22:49:39,994 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 22:59:58,229 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 22:59:58,423 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 1\n2026-12-07 22:59:58,455 [INFO] 🧠 Mesaj NOU #27107 (1 lipite) de la Vlad Roytman (Magheru 29A -2BR): \"Hi, our plans have slightly changed. We want to add an additional night between 16.12 and 17.12, is ...\"\n2026-12-07 22:59:58,455 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 22:59:58,455 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 22:59:59,363 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 22:59:59,953 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Vlad Roytman (Magheru 29A -2BR)]: \"Hi Vlad! Thank you for letting us know. I have just informed the property manager about your request to add an extra night, and he will check availability and get back to you in the shortest time possible! 😊\"\n2026-12-07 23:00:00,242 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-07 23:10:12,036 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 23:10:12,258 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 1\n2026-12-07 23:10:12,294 [INFO] 🧠 Mesaj NOU #27110 (2 lipite) de la Alex Brook (Tonitza 11 A with terrace): \"Thank you very much. We have checked in okay | Hi, just checking, if we are allowed to smoke outside...\"\n2026-12-07 23:10:12,296 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 23:10:12,296 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 23:10:16,851 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 23:10:17,423 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"You're very welcome, Alex! We are so glad to hear you arrived safely and checked in okay. Regarding smoking, please note that smoking is strictly prohibited inside the apartment. However, since the apartment features a terrace, smoking is permitted outside on the terrace. Please make sure to keep the balcony door closed while smoking so the smoke doesn't enter the room, and use the ashtray provided. Enjoy your stay!\"\n2026-12-07 23:20:35,785 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 23:20:35,985 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 1\n2026-12-07 23:20:36,023 [INFO] 🧠 Mesaj NOU #27112 (1 lipite) de la Alex Brook (Tonitza 11 A with terrace): \"Absolutely, we will do that thank you very much...\"\n2026-12-07 23:20:36,025 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 23:20:36,025 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 23:20:40,835 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 23:20:41,380 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"You are very welcome, Alex! 🌟 If you need anything else during your stay, please don't hesitate to reach out. Have a wonderful time in Bucharest!\"\n2026-12-07 23:30:51,520 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 23:30:51,703 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-12-07 23:41:09,468 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 23:41:09,658 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-12-07 23:51:28,468 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 23:51:28,666 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-12-08 00:01:46,796 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 00:01:47,048 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 0\n2026-12-08 00:12:05,359 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 00:12:05,581 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-08 00:22:07",
+  "raw_logs": "2026-12-07 22:59:59,363 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 22:59:59,953 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Vlad Roytman (Magheru 29A -2BR)]: \"Hi Vlad! Thank you for letting us know. I have just informed the property manager about your request to add an extra night, and he will check availability and get back to you in the shortest time possible! 😊\"\n2026-12-07 23:00:00,242 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-07 23:10:12,036 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 23:10:12,258 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 1\n2026-12-07 23:10:12,294 [INFO] 🧠 Mesaj NOU #27110 (2 lipite) de la Alex Brook (Tonitza 11 A with terrace): \"Thank you very much. We have checked in okay | Hi, just checking, if we are allowed to smoke outside...\"\n2026-12-07 23:10:12,296 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 23:10:12,296 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 23:10:16,851 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 23:10:17,423 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"You're very welcome, Alex! We are so glad to hear you arrived safely and checked in okay. Regarding smoking, please note that smoking is strictly prohibited inside the apartment. However, since the apartment features a terrace, smoking is permitted outside on the terrace. Please make sure to keep the balcony door closed while smoking so the smoke doesn't enter the room, and use the ashtray provided. Enjoy your stay!\"\n2026-12-07 23:20:35,785 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 23:20:35,985 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 1\n2026-12-07 23:20:36,023 [INFO] 🧠 Mesaj NOU #27112 (1 lipite) de la Alex Brook (Tonitza 11 A with terrace): \"Absolutely, we will do that thank you very much...\"\n2026-12-07 23:20:36,025 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 23:20:36,025 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 23:20:40,835 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 23:20:41,380 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"You are very welcome, Alex! 🌟 If you need anything else during your stay, please don't hesitate to reach out. Have a wonderful time in Bucharest!\"\n2026-12-07 23:30:51,520 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 23:30:51,703 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-12-07 23:41:09,468 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 23:41:09,658 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-12-07 23:51:28,468 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 23:51:28,666 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-12-08 00:01:46,796 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 00:01:47,048 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 0\n2026-12-08 00:12:05,359 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 00:12:05,581 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 0\n2026-12-08 00:22:24,398 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 00:22:24,615 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-08 00:22:24,649 [INFO] 🧠 Mesaj NOU #27116 (2 lipite) de la Alex Brook (Tonitza 11 A with terrace): \"Hi, sorry it’s a bit later but we went to the shop. Just got back in trying to connect to the Wi-Fi....\"\n2026-12-08 00:22:24,650 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 00:22:24,650 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 00:22:29,060 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 00:22:29,547 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"Hi Alex! I am so sorry for the trouble with the Wi-Fi. I have just notified the property manager right now, who is immediately checking the issue and will get back to you as quickly as possible to get it sorted out! Thank you for your patience.\"\n2026-12-08 00:22:29,807 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+  "last_cloud_sync": "2026-12-08 00:32:31",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
