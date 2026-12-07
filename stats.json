@@ -1,11 +1,11 @@
 {
-  "updated_at": "09:03:20",
+  "updated_at": "09:13:27",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 33,
     "time_saved_str": "33 min",
     "actions_today": 11,
-    "last_check": "09:03"
+    "last_check": "09:13"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "10 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "11 mesaje"
+      "metric_value": "15 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "9 alerte azi",
+      "worked_today": "8 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -67,12 +67,21 @@
       "tasks_total": 7,
       "manual_minutes": 21,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "06:52",
+      "last_time": "09:02",
       "status": "working",
       "guest": "Shir Salis (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-07 09:03",
+          "time": "09:03",
+          "is_today": true,
+          "guest": "Genny Seri",
+          "guest_msg": "Ciao.. noi siamo già usciti di casa\n Mesaj tradus: Hi... We've already left the house. | E i bagagli...",
+          "text": "Thank you for the update, Genny! Enjoy your visit to the museum at 10:00 AM, and we will see you back around 11:30 AM to pick up your luggage. Have a wonderful morning! 🏛️luggage",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-07 06:52",
           "time": "06:52",
@@ -198,18 +207,9 @@
           "guest_msg": "Μου εχουν έρθει οι πληροφορίες απλα θελω να ξερω πως ειναι εμφανισιακά απο εξω αν γίνεται και για το...",
           "text": "Hello George! I completely understand your concern regarding the noise. I have immediately informed the manager about this once again, and he is looking into it and will get back to you shortly. Regarding the building exterior, please note that all exact building photos, check-in instructions, and access details are sent to you automatically via message 1 day before your check-in date for security reasons. Thank you for your patience and understanding!",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-06 10:51",
-          "time": "10:51",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Απλα  μου είχες πει πριν κανω κρατηση οτι δεν θα υπάρχουν εργασίες μονο βάψιμο\n Mesaj tradus: You j...",
-          "text": "Hello George! I have immediately informed the manager regarding the noise and construction work, and he is looking into it right away and will get back to you shortly. Regarding the building entrance, please note that all exact check-in instructions, building photos, and access details will be sent to you automatically via message 1 day before your check-in date. We truly appreciate your understanding and apologize for any inconvenience!",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 6
+      "mesaje_trimise_azi": 7
     },
     {
       "name": "Kogalniceanu 9 1BR",
@@ -611,15 +611,6 @@
       "urgente_mesaje": [],
       "mesaje_trimise": [
         {
-          "date": "2026-12-02 18:42",
-          "time": "18:42",
-          "is_today": false,
-          "guest": "Virgil Virgil-Andrei",
-          "guest_msg": "",
-          "text": "Thank you for letting us know, Virgil! Have a safe and pleasant trip ahead! 🌟 Please remember to leave the keys back inside the lockbox and scramble the code when you leave. We hope to host you again soon!",
-          "source": "Agent AI"
-        },
-        {
           "date": "06 Dec 2026 14:3",
           "time": "14:34",
           "is_today": false,
@@ -635,6 +626,15 @@
           "guest": "Mihai Ciobanu",
           "guest_msg": "",
           "text": "Hello Oaspete! Thank you for letting us know and for confirming the payment. We hope you had a wonderful stay with us at UrbanNest Bucharest, and we look forward to hosting you again! 🌟",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "02 Dec 2026 18:4",
+          "time": "18:42",
+          "is_today": false,
+          "guest": "Virgil Virgil-Andrei",
+          "guest_msg": "",
+          "text": "Thank you for letting us know, Virgil! Have a safe and pleasant trip ahead! 🌟 Please remember to leave the keys back inside the lockbox and scramble the code when you leave. We hope to host you again soon!",
           "source": "5StarDesk"
         },
         {
@@ -1890,6 +1890,20 @@
   ],
   "feed": [
     {
+      "time": "09:03",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-07 09:03:26,016 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Genny Seri (Old Town Tonitza 11 B)]: \"Thank you for the ",
+      "type": "success"
+    },
+    {
+      "time": "09:03",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-07 09:03:24,478 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "08:53",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1930,24 +1944,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-07 08:02:58,152 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "07:52",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-07 07:52:52,816 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "07:42",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-07 07:42:48,367 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-07 06:42:19,513 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 06:42:20,147 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Good morning, George! Standard check-in starts at 3:00 PM (15:00), but we will do our best to have it ready for you earlier. We will definitely let you know as soon as our cleaning team finishes! Have a safe trip today!\"\n2026-12-07 06:42:20,587 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-07 06:52:24,765 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 06:52:24,936 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 1\n2026-12-07 06:52:24,966 [INFO] 🧠 Mesaj NOU #26892 (1 lipite) de la George Tsabikos Makris (Old Town Tonitza 11 B): \"Σας ευχαριστώ πολυ\nMesaj tradus: Thankyou very much...\"\n2026-12-07 06:52:24,967 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 06:52:24,967 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 06:52:25,804 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 06:52:26,352 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"You are very welcome, George! If you need anything else at all before or during your stay, please don't hesitate to reach out. Have a wonderful day!\"\n2026-12-07 07:02:30,336 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 07:02:30,521 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 07:12:35,243 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 07:12:35,397 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 07:22:39,499 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 07:22:39,672 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 07:32:43,891 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 07:32:44,054 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 07:42:48,187 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 07:42:48,367 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 07:52:52,662 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 07:52:52,816 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 08:02:56,915 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 08:02:58,152 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 08:13:02,286 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 08:13:02,525 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 08:23:06,725 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 08:23:06,902 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 08:33:11,120 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 08:33:11,339 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 08:43:15,431 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 08:43:15,622 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 08:53:19,811 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 08:53:19,981 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-07 09:03:20",
+  "raw_logs": "2026-12-07 06:52:24,967 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 06:52:25,804 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 06:52:26,352 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"You are very welcome, George! If you need anything else at all before or during your stay, please don't hesitate to reach out. Have a wonderful day!\"\n2026-12-07 07:02:30,336 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 07:02:30,521 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 07:12:35,243 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 07:12:35,397 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 07:22:39,499 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 07:22:39,672 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 07:32:43,891 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 07:32:44,054 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 07:42:48,187 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 07:42:48,367 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 07:52:52,662 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 07:52:52,816 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 08:02:56,915 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 08:02:58,152 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 08:13:02,286 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 08:13:02,525 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 08:23:06,725 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 08:23:06,902 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 08:33:11,120 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 08:33:11,339 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 08:43:15,431 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 08:43:15,622 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 08:53:19,811 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 08:53:19,981 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 0\n2026-12-07 09:03:24,204 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 09:03:24,478 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 1\n2026-12-07 09:03:24,511 [INFO] 🧠 Mesaj NOU #26907 (4 lipite) de la Genny Seri (Old Town Tonitza 11 B): \"Ciao.. noi siamo già usciti di casa\nMesaj tradus: Hi... We've already left the house. | E i bagagli...\"\n2026-12-07 09:03:24,512 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 09:03:24,512 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 09:03:25,331 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 09:03:26,016 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Genny Seri (Old Town Tonitza 11 B)]: \"Thank you for the update, Genny! Enjoy your visit to the museum at 10:00 AM, and we will see you back around 11:30 AM to pick up your luggage. Have a wonderful morning! 🏛️luggage\"",
+  "last_cloud_sync": "2026-12-07 09:13:27",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
