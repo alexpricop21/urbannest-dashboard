@@ -1,11 +1,11 @@
 {
-  "updated_at": "19:01:53",
+  "updated_at": "19:12:13",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 33,
     "time_saved_str": "2h 45m",
     "actions_today": 55,
-    "last_check": "19:01"
+    "last_check": "19:12"
   },
   "core_agents": [
     {
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "11 alerte azi",
+      "worked_today": "12 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -524,6 +524,15 @@
       "urgente_mesaje": [],
       "mesaje_trimise": [
         {
+          "date": "2026-12-07 19:02",
+          "time": "19:02",
+          "is_today": true,
+          "guest": "Laura Williams",
+          "guest_msg": "Hi Alex,\n\nI appreciate your gesture, thankyou for looking into the issue.\nI would appreciate the r...",
+          "text": "Dear Laura, thank you for your message. I completely understand your request regarding the reimbursement. I have immediately forwarded this to our property manager so he can review your stay and follow up with you directly regarding the refund. Thank you for your patience and understanding.",
+          "source": "Agent AI"
+        },
+        {
           "date": "2026-12-07 18:40",
           "time": "18:40",
           "is_today": true,
@@ -648,18 +657,9 @@
           "guest_msg": "",
           "text": "Hi Zac! Thank you so much for the confirmation and for settling the payment. We really appreciate it! Have a wonderful rest of your day, and please let us know if you need anything else. 🌟",
           "source": "5StarDesk"
-        },
-        {
-          "date": "02 Dec 2026 19:3",
-          "time": "19:32",
-          "is_today": false,
-          "guest": "Manisor Jenica",
-          "guest_msg": "",
-          "text": "Dear Manisor, thank you so much for your understanding and for your kind words about the apartment and our amenities! Regarding Airbnb refunds, they are typically issued back to your original payment method, though Airbnb sometimes offers travel credit depending on your preference and their policy options when the refund is processed. Thank you again for staying with us, and we hope to welcome you back under much better circumstances in the future! Have a wonderful trip ahead!",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 5
+      "mesaje_trimise_azi": 6
     },
     {
       "name": "Tonitza 11 A with terrace",
@@ -1935,6 +1935,27 @@
   ],
   "feed": [
     {
+      "time": "19:02",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-07 19:02:12,521 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "19:02",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-07 19:02:12,229 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Laura Williams (Magheru 29C -2BR)]: \"Dear Laura, thank y",
+      "type": "success"
+    },
+    {
+      "time": "19:02",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-07 19:02:10,560 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "18:51",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1968,31 +1989,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-07 18:51:14,939 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1",
       "type": "info"
-    },
-    {
-      "time": "18:40",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-07 18:40:55,768 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "18:40",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-07 18:40:55,764 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Elly Gulu (Campineanu22 A)]: \"Good evening, Elly! 😊 No p",
-      "type": "success"
-    },
-    {
-      "time": "18:40",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-07 18:40:44,736 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'me",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-07 18:40:44,639 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-07 18:40:44,639 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-07 18:40:44,639 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:40:44,734 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-07 18:40:44,736 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-07 18:40:44,736 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-07 18:40:44,736 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:40:55,221 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 18:40:55,764 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Elly Gulu (Campineanu22 A)]: \"Good evening, Elly! 😊 No problem at all, thank you for asking!\nThe 10 RON per person per night is the official city tourist tax required by local municipality regulations in Bucharest. The room rate paid on Airbnb covers only the accommodation cost and does not include local municipal taxes.\nThat is why hosts are required by law to collect this local tax separately through the Airbnb platform (Resolution Center).\nIf you have any other questions, please feel free to ask. We look forward to hosting you!\"\n2026-12-07 18:40:55,768 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-07 18:51:14,727 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 18:51:14,939 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-07 18:51:14,974 [INFO] 🧠 Mesaj NOU #27068 (1 lipite) de la Laura Williams (Magheru 29C -2BR): \"Hi Alex,\nI appreciate your gesture, thankyou for looking into the issue.\nI would appreciate the r...\"\n2026-12-07 18:51:14,974 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 18:51:14,975 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:51:32,637 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-07 18:51:32,637 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-07 18:51:32,637 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-07 18:51:32,638 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:51:32,729 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-07 18:51:32,730 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-07 18:51:32,730 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-07 18:51:32,730 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:51:32,832 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-07 18:51:32,833 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-07 18:51:32,833 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-07 18:51:32,833 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:51:52,005 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-07 18:51:52,006 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-07 18:51:52,006 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #27068: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
-  "last_cloud_sync": "2026-12-07 19:01:53",
+  "raw_logs": "That is why hosts are required by law to collect this local tax separately through the Airbnb platform (Resolution Center).\nIf you have any other questions, please feel free to ask. We look forward to hosting you!\"\n2026-12-07 18:40:55,768 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-07 18:51:14,727 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 18:51:14,939 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-07 18:51:14,974 [INFO] 🧠 Mesaj NOU #27068 (1 lipite) de la Laura Williams (Magheru 29C -2BR): \"Hi Alex,\nI appreciate your gesture, thankyou for looking into the issue.\nI would appreciate the r...\"\n2026-12-07 18:51:14,974 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 18:51:14,975 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:51:32,637 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-07 18:51:32,637 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-07 18:51:32,637 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-07 18:51:32,638 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:51:32,729 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-07 18:51:32,730 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-07 18:51:32,730 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-07 18:51:32,730 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:51:32,832 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-07 18:51:32,833 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-07 18:51:32,833 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-07 18:51:32,833 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:51:52,005 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-07 18:51:52,006 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-07 18:51:52,006 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #27068: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}\n2026-12-07 19:02:10,334 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 19:02:10,560 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-07 19:02:10,593 [INFO] 🧠 Mesaj NOU #27068 (1 lipite) de la Laura Williams (Magheru 29C -2BR): \"Hi Alex,\nI appreciate your gesture, thankyou for looking into the issue.\nI would appreciate the r...\"\n2026-12-07 19:02:10,593 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 19:02:10,593 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 19:02:11,733 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 19:02:12,229 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Laura Williams (Magheru 29C -2BR)]: \"Dear Laura, thank you for your message. I completely understand your request regarding the reimbursement. I have immediately forwarded this to our property manager so he can review your stay and follow up with you directly regarding the refund. Thank you for your patience and understanding.\"\n2026-12-07 19:02:12,521 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
+  "last_cloud_sync": "2026-12-07 19:12:13",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
