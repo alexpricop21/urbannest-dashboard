@@ -1,11 +1,11 @@
 {
-  "updated_at": "20:03:46",
+  "updated_at": "20:14:06",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 33,
-    "time_saved_str": "2h 54m",
-    "actions_today": 58,
-    "last_check": "20:03"
+    "time_saved_str": "3h 3m",
+    "actions_today": 61,
+    "last_check": "20:14"
   },
   "core_agents": [
     {
@@ -44,10 +44,10 @@
       "role": "Acordă automat 5 stele oaspeților fără probleme la ora 20:00",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "0 recenzii azi",
+      "worked_today": "3 recenzii azi",
       "metric_label": "Total auto-review",
-      "metric_value": "89 acordate",
-      "skipped_count": 8
+      "metric_value": "92 acordate",
+      "skipped_count": 10
     },
     {
       "id": "wa",
@@ -1866,7 +1866,7 @@
       "apartment": "Biserica Amzei 27",
       "keyword": "problem",
       "reason": "Cuvânt de risc 'problem' detectat în conversația cu Alexia-Maria.",
-      "date": "2026-12-06 20:09",
+      "date": "2026-12-07 20:07",
       "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1831772631591108700"
     },
     {
@@ -1875,8 +1875,17 @@
       "apartment": "Magheru 29A -2BR",
       "keyword": "hot water",
       "reason": "Cuvânt de risc 'hot water' detectat în conversația cu Adam.",
-      "date": "2026-12-06 20:08",
+      "date": "2026-12-07 20:06",
       "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1834677276631507205"
+    },
+    {
+      "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1835403225019327912",
+      "guest": "Genny",
+      "apartment": "Old Town Tonitza 11 B",
+      "keyword": "mess",
+      "reason": "Cuvânt de risc 'mess' detectat în conversația cu Genny.",
+      "date": "2026-12-07 20:05",
+      "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1835403225019327912"
     },
     {
       "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1833903013318637231",
@@ -1884,8 +1893,17 @@
       "apartment": "Old Town Carada 5",
       "keyword": "mess",
       "reason": "Cuvânt de risc 'mess' detectat în conversația cu Benedikt.",
-      "date": "2026-12-06 20:07",
+      "date": "2026-12-07 20:04",
       "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1833903013318637231"
+    },
+    {
+      "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1835375004373615274",
+      "guest": "Katie",
+      "apartment": "Tonitza 11 A with terrace",
+      "keyword": "mess",
+      "reason": "Cuvânt de risc 'mess' detectat în conversația cu Katie.",
+      "date": "2026-12-07 20:04",
+      "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1835375004373615274"
     },
     {
       "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1831729433135060428",
@@ -1935,6 +1953,13 @@
   ],
   "feed": [
     {
+      "time": "20:04",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-07 20:04:04,694 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
+    {
       "time": "19:53",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1982,17 +2007,10 @@
       "title": "Notificare WhatsApp & Sincronizare",
       "desc": "2026-12-07 19:12:30,110 [INFO] 🧠 Mesaj NOU #27070 (1 lipite) de la Florian Craciun (Magheru 29B -2BR): \"O sa fac ch",
       "type": "warning"
-    },
-    {
-      "time": "19:12",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-07 19:12:30,073 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-07 18:51:32,730 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:51:32,832 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-07 18:51:32,833 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-07 18:51:32,833 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-07 18:51:32,833 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:51:52,005 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-07 18:51:52,006 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-07 18:51:52,006 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #27068: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}\n2026-12-07 19:02:10,334 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 19:02:10,560 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-07 19:02:10,593 [INFO] 🧠 Mesaj NOU #27068 (1 lipite) de la Laura Williams (Magheru 29C -2BR): \"Hi Alex,\nI appreciate your gesture, thankyou for looking into the issue.\nI would appreciate the r...\"\n2026-12-07 19:02:10,593 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 19:02:10,593 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 19:02:11,733 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 19:02:12,229 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Laura Williams (Magheru 29C -2BR)]: \"Dear Laura, thank you for your message. I completely understand your request regarding the reimbursement. I have immediately forwarded this to our property manager so he can review your stay and follow up with you directly regarding the refund. Thank you for your patience and understanding.\"\n2026-12-07 19:02:12,521 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-07 19:12:29,875 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 19:12:30,073 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-07 19:12:30,110 [INFO] 🧠 Mesaj NOU #27070 (1 lipite) de la Florian Craciun (Magheru 29B -2BR): \"O sa fac checkout pana in ora 10:30, poate chiar mai devreme.\nMesaj tradus: I will check out by 10:...\"\n2026-12-07 19:12:30,111 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 19:12:30,111 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 19:12:31,309 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 19:12:31,919 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Florian Craciun (Magheru 29B -2BR)]: \"Thank you for letting us know, Florian! Safe travels! When you leave, please remember to place the keys back inside the lockbox and scramble the code. We hope you enjoyed your stay with us at UrbanNest Bucharest and look forward to hosting you again! 😊\"\n2026-12-07 19:12:32,612 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-07 19:22:50,361 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 19:22:50,522 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-07 19:33:08,281 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 19:33:08,502 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-07 19:43:26,560 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 19:43:26,737 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-07 19:53:45,103 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 19:53:45,303 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-07 20:03:46",
+  "raw_logs": "2026-12-07 18:51:32,833 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-07 18:51:32,833 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 18:51:52,005 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-07 18:51:52,006 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-07 18:51:52,006 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #27068: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}\n2026-12-07 19:02:10,334 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 19:02:10,560 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-07 19:02:10,593 [INFO] 🧠 Mesaj NOU #27068 (1 lipite) de la Laura Williams (Magheru 29C -2BR): \"Hi Alex,\nI appreciate your gesture, thankyou for looking into the issue.\nI would appreciate the r...\"\n2026-12-07 19:02:10,593 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 19:02:10,593 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 19:02:11,733 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 19:02:12,229 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Laura Williams (Magheru 29C -2BR)]: \"Dear Laura, thank you for your message. I completely understand your request regarding the reimbursement. I have immediately forwarded this to our property manager so he can review your stay and follow up with you directly regarding the refund. Thank you for your patience and understanding.\"\n2026-12-07 19:02:12,521 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-07 19:12:29,875 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 19:12:30,073 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-07 19:12:30,110 [INFO] 🧠 Mesaj NOU #27070 (1 lipite) de la Florian Craciun (Magheru 29B -2BR): \"O sa fac checkout pana in ora 10:30, poate chiar mai devreme.\nMesaj tradus: I will check out by 10:...\"\n2026-12-07 19:12:30,111 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-07 19:12:30,111 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-07 19:12:31,309 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-07 19:12:31,919 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Florian Craciun (Magheru 29B -2BR)]: \"Thank you for letting us know, Florian! Safe travels! When you leave, please remember to place the keys back inside the lockbox and scramble the code. We hope you enjoyed your stay with us at UrbanNest Bucharest and look forward to hosting you again! 😊\"\n2026-12-07 19:12:32,612 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-07 19:22:50,361 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 19:22:50,522 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-07 19:33:08,281 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 19:33:08,502 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-07 19:43:26,560 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 19:43:26,737 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-07 19:53:45,103 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 19:53:45,303 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-07 20:04:04,456 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-07 20:04:04,694 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-07 20:04:04,695 [INFO] ⭐ [AUTO-REVIEWS] Pornesc sesiunea zilnică de acordare recenzii Airbnb 5★...",
+  "last_cloud_sync": "2026-12-07 20:14:06",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
