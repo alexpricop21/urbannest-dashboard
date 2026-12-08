@@ -1,11 +1,11 @@
 {
-  "updated_at": "15:43:45",
+  "updated_at": "15:53:58",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 20,
-    "time_saved_str": "1h 15m",
-    "actions_today": 25,
-    "last_check": "15:43"
+    "time_saved_str": "1h 21m",
+    "actions_today": 27,
+    "last_check": "15:53"
   },
   "core_agents": [
     {
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "24 răspunsuri azi",
+      "worked_today": "26 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "38 mesaje"
+      "metric_value": "39 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "7 alerte azi",
+      "worked_today": "6 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -63,11 +63,11 @@
   "apartments": [
     {
       "name": "Old Town Tonitza 11 B",
-      "tasks_today": 6,
-      "tasks_total": 6,
-      "manual_minutes": 18,
+      "tasks_today": 7,
+      "tasks_total": 7,
+      "manual_minutes": 21,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "15:24",
+      "last_time": "15:33",
       "status": "working",
       "guest": "Andreas Sonneck (Check-in azi)",
       "urgenta_azi": false,
@@ -363,16 +363,25 @@
     },
     {
       "name": "Old Town Ghica 1",
-      "tasks_today": 4,
-      "tasks_total": 4,
-      "manual_minutes": 12,
+      "tasks_today": 5,
+      "tasks_total": 5,
+      "manual_minutes": 15,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "15:26",
+      "last_time": "15:36",
       "status": "working",
       "guest": "Radu Andrei Matei (Check-out azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-08 15:43",
+          "time": "15:43",
+          "is_today": true,
+          "guest": "Stefania Schiavi",
+          "guest_msg": "Muchas gracias por todo🤗...",
+          "text": "You are very welcome, Stefania! 🤗 We are so glad we could help. If you need anything else before your arrival, please don't hesitate to ask. Have a wonderful day! 🌟",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-08 15:33",
           "time": "15:33",
@@ -500,7 +509,7 @@
           "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 5
+      "mesaje_trimise_azi": 6
     },
     {
       "name": "Campineanu22 A",
@@ -992,13 +1001,13 @@
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-05 03:35",
+          "date": "05 Dec 2026 03:3",
           "time": "03:35",
           "is_today": false,
           "guest": "Gabriel Pasitoniu",
-          "guest_msg": "Alright, I can leave it in cash once in the apartment...",
+          "guest_msg": "",
           "text": "Hello Gabriel! For the city tax, unfortunately we cannot accept cash payments inside the apartment as our payments are handled digitally. Since your reservation is on Booking.com, you can easily pay via bank transfer in EUR, Revolut, Wise, or PayPal. Would you prefer us to send you the details for one of these payment methods?",
-          "source": "Agent AI"
+          "source": "5StarDesk"
         },
         {
           "date": "04 Dec 2026 11:1",
@@ -1962,6 +1971,20 @@
   ],
   "feed": [
     {
+      "time": "15:43",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-08 15:43:57,179 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefania Schiavi (Old Town Ghica 1)]: \"You are very welc",
+      "type": "success"
+    },
+    {
+      "time": "15:43",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-08 15:43:55,517 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "15:33",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -2002,24 +2025,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-08 15:23:16,605 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefania Schiavi (Old Town Ghica 1)]: \"Hello Stefania! ☀",
       "type": "success"
-    },
-    {
-      "time": "15:23",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-08 15:23:15,109 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "15:23",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-08 15:23:14,854 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Hello ",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-08 15:12:48,454 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 15:12:48,455 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 15:12:51,499 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 15:12:52,366 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefania Schiavi (Old Town Ghica 1)]: \"Hello Stefania! ☀️ For your reservation with 2 adults and 3 nights (Dec 10 - Dec 13), the total city tax is 60 RON (10 RON per person per night). Calculated in EUR at the current approximate rate, it is around 12 EUR. You can easily complete this via PayPal using the link provided previously: https://www.paypal.me/pricopalexandrumihai\nPlease let us know once completed. Thank you! 💳\"\n2026-12-08 15:12:52,369 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-08 15:23:11,752 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 15:23:11,955 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 2\n2026-12-08 15:23:11,987 [INFO] 🧠 Mesaj NOU #27237 (6 lipite) de la George Tsabikos Makris (Old Town Tonitza 11 B): \"Το βραδυ θα γυρίσω αργά σας ειπα\nMesaj tradus: I told you I'll be back late tonight. | Ναι θα το αφ...\"\n2026-12-08 15:23:11,988 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 15:23:11,988 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 15:23:14,185 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 15:23:14,854 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Hello George! Thank you for the update. I have just notified our property manager and the handyman right now about this, and they will coordinate with you and call you before coming over tomorrow. Regarding the lockbox, please do not worry—our manager will provide you with the exact instructions on how to use it when leaving the key. Thank you for your patience and cooperation!\"\n2026-12-08 15:23:15,109 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-08 15:23:15,109 [INFO] 🧠 Mesaj NOU #27239 (1 lipite) de la Stefania Schiavi (Old Town Ghica 1): \"El pago está hecho...\"\n2026-12-08 15:23:15,111 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 15:23:15,111 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 15:23:15,926 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 15:23:16,605 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefania Schiavi (Old Town Ghica 1)]: \"Hello Stefania! ☀️ Thank you very much for confirming the payment. We have noted it and look forward to welcoming you soon! Have a wonderful day! 🎒\"\n2026-12-08 15:23:16,608 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-08 15:33:34,062 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 15:33:34,244 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 2\n2026-12-08 15:33:34,282 [INFO] 🧠 Mesaj NOU #27242 (1 lipite) de la George Tsabikos Makris (Old Town Tonitza 11 B): \"Οκ θα δω την πίεση το βραδυ όμως και θα σου πω εαν ειναι μα έρθει η οχι οκ ?\nMesaj tradus: Okay, I'...\"\n2026-12-08 15:33:34,283 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 15:33:34,284 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 15:33:39,429 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 15:33:40,146 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Thank you for the update, George! Please check the water pressure tonight and let us know. If you still need the handyman to come tomorrow, just give us the word and we will have him coordinate with you. Have a great evening!\"\n2026-12-08 15:33:40,390 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-08 15:33:40,391 [INFO] 🧠 Mesaj NOU #27243 (1 lipite) de la Stefania Schiavi (Old Town Ghica 1): \"Gracias y igualmente....me quedo a la espera de recibir la información para entrar en el apartamento...\"\n2026-12-08 15:33:40,392 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 15:33:40,392 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 15:33:43,869 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 15:33:44,586 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefania Schiavi (Old Town Ghica 1)]: \"Hello Stefania! ☀️ Thank you! There is no problem at all to arrive after 18:00 for your check-in. Please note that all exact check-in and access instructions will be sent to you automatically via a dedicated message 1 day before your arrival. Have a great day! 🎒\"",
-  "last_cloud_sync": "2026-12-08 15:43:46",
+  "raw_logs": "2026-12-08 15:23:11,955 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 2\n2026-12-08 15:23:11,987 [INFO] 🧠 Mesaj NOU #27237 (6 lipite) de la George Tsabikos Makris (Old Town Tonitza 11 B): \"Το βραδυ θα γυρίσω αργά σας ειπα\nMesaj tradus: I told you I'll be back late tonight. | Ναι θα το αφ...\"\n2026-12-08 15:23:11,988 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 15:23:11,988 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 15:23:14,185 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 15:23:14,854 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Hello George! Thank you for the update. I have just notified our property manager and the handyman right now about this, and they will coordinate with you and call you before coming over tomorrow. Regarding the lockbox, please do not worry—our manager will provide you with the exact instructions on how to use it when leaving the key. Thank you for your patience and cooperation!\"\n2026-12-08 15:23:15,109 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-08 15:23:15,109 [INFO] 🧠 Mesaj NOU #27239 (1 lipite) de la Stefania Schiavi (Old Town Ghica 1): \"El pago está hecho...\"\n2026-12-08 15:23:15,111 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 15:23:15,111 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 15:23:15,926 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 15:23:16,605 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefania Schiavi (Old Town Ghica 1)]: \"Hello Stefania! ☀️ Thank you very much for confirming the payment. We have noted it and look forward to welcoming you soon! Have a wonderful day! 🎒\"\n2026-12-08 15:23:16,608 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-08 15:33:34,062 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 15:33:34,244 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 2\n2026-12-08 15:33:34,282 [INFO] 🧠 Mesaj NOU #27242 (1 lipite) de la George Tsabikos Makris (Old Town Tonitza 11 B): \"Οκ θα δω την πίεση το βραδυ όμως και θα σου πω εαν ειναι μα έρθει η οχι οκ ?\nMesaj tradus: Okay, I'...\"\n2026-12-08 15:33:34,283 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 15:33:34,284 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 15:33:39,429 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 15:33:40,146 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Thank you for the update, George! Please check the water pressure tonight and let us know. If you still need the handyman to come tomorrow, just give us the word and we will have him coordinate with you. Have a great evening!\"\n2026-12-08 15:33:40,390 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-08 15:33:40,391 [INFO] 🧠 Mesaj NOU #27243 (1 lipite) de la Stefania Schiavi (Old Town Ghica 1): \"Gracias y igualmente....me quedo a la espera de recibir la información para entrar en el apartamento...\"\n2026-12-08 15:33:40,392 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 15:33:40,392 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 15:33:43,869 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 15:33:44,586 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefania Schiavi (Old Town Ghica 1)]: \"Hello Stefania! ☀️ Thank you! There is no problem at all to arrive after 18:00 for your check-in. Please note that all exact check-in and access instructions will be sent to you automatically via a dedicated message 1 day before your arrival. Have a great day! 🎒\"\n2026-12-08 15:43:55,302 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 15:43:55,517 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-08 15:43:55,550 [INFO] 🧠 Mesaj NOU #27248 (1 lipite) de la Stefania Schiavi (Old Town Ghica 1): \"Muchas gracias por todo🤗...\"\n2026-12-08 15:43:55,551 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 15:43:55,551 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 15:43:56,420 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 15:43:57,179 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefania Schiavi (Old Town Ghica 1)]: \"You are very welcome, Stefania! 🤗 We are so glad we could help. If you need anything else before your arrival, please don't hesitate to ask. Have a wonderful day! 🌟\"",
+  "last_cloud_sync": "2026-12-08 15:53:58",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
