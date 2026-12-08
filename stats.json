@@ -1,11 +1,11 @@
 {
-  "updated_at": "01:55:01",
+  "updated_at": "02:05:21",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 20,
     "time_saved_str": "12 min",
     "actions_today": 4,
-    "last_check": "01:55"
+    "last_check": "02:05"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "4 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "6 mesaje"
+      "metric_value": "7 mesaje"
     },
     {
       "id": "clean",
@@ -217,12 +217,21 @@
       "tasks_total": 1,
       "manual_minutes": 3,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "00:43",
+      "last_time": "01:45",
       "status": "working",
       "guest": "Andrea Rossi (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-08 01:55",
+          "time": "01:55",
+          "is_today": true,
+          "guest": "Lucrezia Caliccia",
+          "guest_msg": "I'd like to request check-in at 10:00 - 11:00. Is this ok?...",
+          "text": "Hello Lucrezia! ☀️ Standard check-in starts at 3:00 PM (15:00), but if you arrive between 10:00 and 11:00 AM, you are welcome to drop off your luggage inside the apartment once the previous guests check out at 11:00 AM, provided you leave the key back in the lockbox for our cleaning team. We will do our absolute best to have the apartment ready for you as early as possible, and we'll let you know the moment cleaning is finished! Let me know if you need anything else! 😊",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-08 00:43",
           "time": "00:43",
@@ -278,13 +287,13 @@
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-04 11:14",
+          "date": "04 Dec 2026 11:1",
           "time": "11:14",
           "is_today": false,
           "guest": "Katharina Grin",
-          "guest_msg": "Hi we will arrive at 16:00 ☺️...",
+          "guest_msg": "",
           "text": "Hello Katharina! 😊 That's no problem at all. You can easily check in anytime after 15:00 using our self check-in system. All the exact access instructions and key details will be sent to you automatically 1 day before your arrival. Have a wonderful trip, and we look forward to hosting you!",
-          "source": "Agent AI"
+          "source": "5StarDesk"
         },
         {
           "date": "03 Dec 2026 18:3",
@@ -314,7 +323,7 @@
           "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 1
+      "mesaje_trimise_azi": 2
     },
     {
       "name": "Biserica Amzei 27",
@@ -1346,17 +1355,8 @@
           "date": "2026-12-04 11:14",
           "time": "11:14",
           "is_today": false,
-          "guest": "Benedikt Schiemer",
-          "guest_msg": "",
-          "text": "Hello Benedikt! 🌟 Thank you for letting us know your arrival time. There is no problem at all to check in around 21:00 via self check-in! As a reminder, exact access instructions and keybox details will be sent to you automatically via a dedicated message 1 day before your arrival. Have a wonderful trip! ✈️",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-04 11:14",
-          "time": "11:14",
-          "is_today": false,
           "guest": "Violeta Velasco",
-          "guest_msg": "Thank you! Would be possible to acces before 15h?...",
+          "guest_msg": "",
           "text": "Hello Violeta! 😊 Standard check-in starts at 3:00 PM (15:00). We will do our best to have the apartment ready for you before then, and we will let you know as soon as the cleaning team finishes! If you happen to arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment as long as you leave the key back in the lockbox for our cleaning team. Let us know if you have any other questions!",
           "source": "Agent AI"
         },
@@ -1385,6 +1385,15 @@
           "guest": "Ignacio Moreno Garcia",
           "guest_msg": "",
           "text": "Hello Oaspete! Thank you for your message. I understand your concern regarding the city tax. Let me check the details of your reservation and clarify this with our management team, and we will get back to you shortly. Thank you for your patience!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "04 Dec 2026 11:1",
+          "time": "11:14",
+          "is_today": false,
+          "guest": "Benedikt Schiemer",
+          "guest_msg": "",
+          "text": "Hello Benedikt! 🌟 Thank you for letting us know your arrival time. There is no problem at all to check in around 21:00 via self check-in! As a reminder, exact access instructions and keybox details will be sent to you automatically via a dedicated message 1 day before your arrival. Have a wonderful trip! ✈️",
           "source": "5StarDesk"
         },
         {
@@ -1890,6 +1899,27 @@
   ],
   "feed": [
     {
+      "time": "01:55",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-08 01:55:20,446 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "01:55",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-08 01:55:20,178 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Lucrezia Caliccia (Old Town Victoriei 25)]: \"Hello Lucre",
+      "type": "success"
+    },
+    {
+      "time": "01:55",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-08 01:55:18,131 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "01:45",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1923,31 +1953,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-08 01:03:54,335 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "00:53",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-08 00:53:36,098 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"You are very w",
-      "type": "success"
-    },
-    {
-      "time": "00:53",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-08 00:53:33,951 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "00:43",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-08 00:43:15,620 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Hugo Lahoz Tejero (Old Town Victoriei 25)]: \"Hello Hugo!",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-08 00:22:29,060 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 00:22:29,547 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"Hi Alex! I am so sorry for the trouble with the Wi-Fi. I have just notified the property manager right now, who is immediately checking the issue and will get back to you as quickly as possible to get it sorted out! Thank you for your patience.\"\n2026-12-08 00:22:29,807 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-08 00:32:47,125 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 00:32:47,308 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 0\n2026-12-08 00:43:05,651 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 00:43:05,851 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 2\n2026-12-08 00:43:05,883 [INFO] 🧠 Mesaj NOU #27122 (1 lipite) de la Alex Brook (Tonitza 11 A with terrace): \"Okay, that’s amazing thank you. Also, was there any cloths for washing up the dishes? I can’t seem t...\"\n2026-12-08 00:43:05,884 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 00:43:05,884 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 00:43:11,686 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 00:43:12,174 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"Hi Alex! Thank you for letting us know. I have immediately informed the manager about this, and he will get back to you in the shortest time possible! Let us know if you need anything else in the meantime.\"\n2026-12-08 00:43:12,426 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-08 00:43:12,426 [INFO] 🧠 Mesaj NOU #27121 (1 lipite) de la Hugo Lahoz Tejero (Old Town Victoriei 25): \"I'd like to request check-in at 15:00 - 16:00. Is this ok?...\"\n2026-12-08 00:43:12,427 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 00:43:12,427 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 00:43:14,429 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 00:43:15,620 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Hugo Lahoz Tejero (Old Town Victoriei 25)]: \"Hello Hugo! 👋 Yes, that is totally fine. Standard check-in starts at 15:00, so you can easily arrive anytime between 15:00 and 16:00 (or later) via self check-in. All the exact access instructions and key details will be sent to you automatically 1 day before your arrival. Let me know if you need anything else! 🏙️\"\n2026-12-08 00:53:33,746 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 00:53:33,951 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 1\n2026-12-08 00:53:33,985 [INFO] 🧠 Mesaj NOU #27126 (2 lipite) de la Alex Brook (Tonitza 11 A with terrace): \"Wi-Fi is fixed thank you very much for that | Thank you for the Wi-Fi!...\"\n2026-12-08 00:53:33,986 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 00:53:33,986 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 00:53:35,540 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 00:53:36,098 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"You are very welcome, Alex! I'm so glad to hear the Wi-Fi is working properly now. If you need anything else at all during your stay, please don't hesitate to reach out. Have a wonderful time!\"\n2026-12-08 01:03:54,151 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 01:03:54,335 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 0\n2026-12-08 01:14:12,355 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 01:14:12,592 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 0\n2026-12-08 01:24:30,704 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 01:24:30,919 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 0\n2026-12-08 01:34:49,057 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 01:34:49,231 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 0\n2026-12-08 01:45:00,168 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 01:45:00,381 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-08 01:55:01",
+  "raw_logs": "2026-12-08 00:43:05,884 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 00:43:05,884 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 00:43:11,686 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 00:43:12,174 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"Hi Alex! Thank you for letting us know. I have immediately informed the manager about this, and he will get back to you in the shortest time possible! Let us know if you need anything else in the meantime.\"\n2026-12-08 00:43:12,426 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-08 00:43:12,426 [INFO] 🧠 Mesaj NOU #27121 (1 lipite) de la Hugo Lahoz Tejero (Old Town Victoriei 25): \"I'd like to request check-in at 15:00 - 16:00. Is this ok?...\"\n2026-12-08 00:43:12,427 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 00:43:12,427 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 00:43:14,429 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 00:43:15,620 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Hugo Lahoz Tejero (Old Town Victoriei 25)]: \"Hello Hugo! 👋 Yes, that is totally fine. Standard check-in starts at 15:00, so you can easily arrive anytime between 15:00 and 16:00 (or later) via self check-in. All the exact access instructions and key details will be sent to you automatically 1 day before your arrival. Let me know if you need anything else! 🏙️\"\n2026-12-08 00:53:33,746 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 00:53:33,951 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 1\n2026-12-08 00:53:33,985 [INFO] 🧠 Mesaj NOU #27126 (2 lipite) de la Alex Brook (Tonitza 11 A with terrace): \"Wi-Fi is fixed thank you very much for that | Thank you for the Wi-Fi!...\"\n2026-12-08 00:53:33,986 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 00:53:33,986 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 00:53:35,540 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 00:53:36,098 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"You are very welcome, Alex! I'm so glad to hear the Wi-Fi is working properly now. If you need anything else at all during your stay, please don't hesitate to reach out. Have a wonderful time!\"\n2026-12-08 01:03:54,151 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 01:03:54,335 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 0\n2026-12-08 01:14:12,355 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 01:14:12,592 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 0\n2026-12-08 01:24:30,704 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 01:24:30,919 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 0\n2026-12-08 01:34:49,057 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 01:34:49,231 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 0\n2026-12-08 01:45:00,168 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 01:45:00,381 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 0\n2026-12-08 01:55:17,917 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-08 01:55:18,131 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 1\n2026-12-08 01:55:18,164 [INFO] 🧠 Mesaj NOU #27129 (1 lipite) de la Lucrezia Caliccia (Old Town Victoriei 25): \"I'd like to request check-in at 10:00 - 11:00. Is this ok?...\"\n2026-12-08 01:55:18,165 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-08 01:55:18,165 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-08 01:55:19,273 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-08 01:55:20,178 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Lucrezia Caliccia (Old Town Victoriei 25)]: \"Hello Lucrezia! ☀️ Standard check-in starts at 3:00 PM (15:00), but if you arrive between 10:00 and 11:00 AM, you are welcome to drop off your luggage inside the apartment once the previous guests check out at 11:00 AM, provided you leave the key back in the lockbox for our cleaning team. We will do our absolute best to have the apartment ready for you as early as possible, and we'll let you know the moment cleaning is finished! Let me know if you need anything else! 😊\"\n2026-12-08 01:55:20,446 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+  "last_cloud_sync": "2026-12-08 02:05:21",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
