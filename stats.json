@@ -1,11 +1,11 @@
 {
-  "updated_at": "18:04:23",
+  "updated_at": "18:15:06",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 20,
-    "time_saved_str": "36 min",
-    "actions_today": 12,
-    "last_check": "18:04"
+    "time_saved_str": "39 min",
+    "actions_today": 13,
+    "last_check": "18:15"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "12 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "15 mesaje"
+      "metric_value": "17 mesaje"
     },
     {
       "id": "clean",
@@ -34,7 +34,7 @@
       "role": "Actualizează Google Sheets și anunță echipa la check-out / bagaje",
       "status": "Activ (Sync 15m)",
       "state": "working",
-      "worked_today": "0 update-uri azi",
+      "worked_today": "1 update-uri azi",
       "metric_label": "Google Sheets",
       "metric_value": "Live Dark UI"
     },
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "1 alerte azi",
+      "worked_today": "2 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -63,16 +63,25 @@
   "apartments": [
     {
       "name": "Magheru 29C 2BR",
-      "tasks_today": 3,
-      "tasks_total": 3,
-      "manual_minutes": 9,
-      "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "17:02",
+      "tasks_today": 4,
+      "tasks_total": 4,
+      "manual_minutes": 12,
+      "last_action": "Check-out înregistrat la ora 11:00 + Sync Tabel",
+      "last_time": "18:05",
       "status": "working",
       "guest": "Erna Cseh",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-09 18:05",
+          "time": "18:05",
+          "is_today": true,
+          "guest": "Shallaw Jarjis Saeed",
+          "guest_msg": "Hi  i will check out at 11...",
+          "text": "Hi Shallaw! Thank you for letting us know. Have a safe journey ahead! 🌟 Please remember to leave the keys inside the lockbox and scramble the code when you depart. We hope to host you again soon!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-09 17:02",
           "time": "17:02",
@@ -198,18 +207,9 @@
           "guest_msg": "",
           "text": "Hello Adam! 🌟 For your reservation on Airbnb, we will send the payment request and breakdown for the city tax (10 RON / person / night) directly through the Airbnb Resolution Center, so you can review and pay it securely right inside the app. Thank you! 😊",
           "source": "5StarDesk"
-        },
-        {
-          "date": "02 Dec 2026 19:3",
-          "time": "19:32",
-          "is_today": false,
-          "guest": "Manisor Jenica",
-          "guest_msg": "",
-          "text": "Dear Manisor, thank you so much for your understanding and for your kind words about the apartment and our amenities! Regarding Airbnb refunds, they are typically issued back to your original payment method, though Airbnb sometimes offers travel credit depending on your preference and their policy options when the refund is processed. Thank you again for staying with us, and we hope to welcome you back under much better circumstances in the future! Have a wonderful trip ahead!",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 3
+      "mesaje_trimise_azi": 4
     },
     {
       "name": "Magheru 29A 2BR",
@@ -1290,10 +1290,10 @@
       "tasks_today": 0,
       "tasks_total": 0,
       "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
-      "guest": "Fără urgențe",
+      "last_action": "A analizat mesajul oaspetelui",
+      "last_time": "18:03",
+      "status": "working",
+      "guest": "Charbel Turk",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
@@ -1917,64 +1917,64 @@
   ],
   "feed": [
     {
+      "time": "18:05",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-09 18:05:04,488 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "18:05",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-09 18:05:03,797 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Shallaw Jarjis Saeed (Magheru 29C -2BR)]: \"Hi Shallaw! T",
+      "type": "success"
+    },
+    {
+      "time": "18:05",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-09 18:05:02,319 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': ",
+      "type": "success"
+    },
+    {
+      "time": "18:04",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-09 18:04:42,927 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'me",
+      "type": "success"
+    },
+    {
+      "time": "18:04",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-09 18:04:42,837 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404",
+      "type": "success"
+    },
+    {
+      "time": "18:04",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-09 18:04:42,738 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 5",
+      "type": "success"
+    },
+    {
+      "time": "18:04",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-09 18:04:41,662 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 2",
+      "type": "info"
+    },
+    {
       "time": "17:54",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-09 17:54:21,950 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "17:44",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-09 17:44:02,321 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "17:33",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-09 17:33:42,606 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "17:23",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-09 17:23:22,146 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "17:13",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-09 17:13:02,841 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "17:02",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-09 17:02:42,730 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Erna Cseh (Magheru 29C -2BR)]: \"You are very welcome, Er",
-      "type": "success"
-    },
-    {
-      "time": "17:02",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-09 17:02:41,151 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "16:52",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-09 16:52:18,035 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Erna Cseh (Magheru 29C -2BR)]: \"You are very welcome, Er",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-09 16:21:16,421 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! Thank you for the update. I have noted that there will be 2 guests staying in the apartment. Please let me know if you need anything else before your arrival!\"\n2026-12-09 16:31:35,751 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 16:31:35,980 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-09 16:31:36,012 [INFO] 🧠 Mesaj NOU #27366 (1 lipite) de la Mert Can (Magheru 29A -2BR): \"Top, danke\nMesaj tradus: Great, thanks...\"\n2026-12-09 16:31:36,013 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 16:31:36,013 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 16:31:37,122 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 16:31:38,012 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"You're very welcome, Mert! Please let me know if you need anything else before your arrival. Have a great day! 😊\"\n2026-12-09 16:41:57,144 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 16:41:57,323 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-09 16:52:16,459 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 16:52:16,681 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-09 16:52:16,714 [INFO] 🧠 Mesaj NOU #27370 (1 lipite) de la Erna Cseh (Magheru 29C -2BR): \"Thank you ☺️...\"\n2026-12-09 16:52:16,715 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 16:52:16,715 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 16:52:17,456 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 16:52:18,035 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Erna Cseh (Magheru 29C -2BR)]: \"You are very welcome, Erna! 😊 If you need anything else before your arrival, please let us know. Have a wonderful day!\"\n2026-12-09 17:02:40,930 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 17:02:41,151 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-09 17:02:41,188 [INFO] 🧠 Mesaj NOU #27373 (1 lipite) de la Erna Cseh (Magheru 29C -2BR): \"Sure, thank you for your kind support. We will arrive I think in time or a bit after 3 PM, once we c...\"\n2026-12-09 17:02:41,189 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 17:02:41,190 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 17:02:42,203 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 17:02:42,730 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Erna Cseh (Magheru 29C -2BR)]: \"You are very welcome, Erna! 😊 We look forward to welcoming you tomorrow. Have a wonderful rest of your day, and safe travels to Bucharest!\"\n2026-12-09 17:13:02,212 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 17:13:02,841 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-09 17:23:21,938 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 17:23:22,146 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-09 17:33:42,372 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 17:33:42,606 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-09 17:44:02,119 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 17:44:02,321 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-09 17:54:21,751 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 17:54:21,950 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-09 18:04:23",
+  "raw_logs": "2026-12-09 17:33:42,606 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-09 17:44:02,119 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 17:44:02,321 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-09 17:54:21,751 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 17:54:21,950 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-09 18:04:41,444 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 18:04:41,662 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 2\n2026-12-09 18:04:41,705 [INFO] 🧠 Mesaj NOU #27383 (1 lipite) de la Charbel Turk (Kogalniceanu 9 -1BR): \"Helloo\nHow are you ?\nThank you for all your beautiful messages!\nI have already paid the taxes\nAnd to...\"\n2026-12-09 18:04:41,705 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 18:04:41,706 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:04:42,737 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-09 18:04:42,738 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-09 18:04:42,738 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-09 18:04:42,738 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:04:42,836 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-09 18:04:42,837 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-09 18:04:42,837 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-09 18:04:42,837 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:04:42,926 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-09 18:04:42,927 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-09 18:04:42,927 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-09 18:04:42,927 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:05:02,318 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-09 18:05:02,319 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-09 18:05:02,319 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #27383: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}\n2026-12-09 18:05:02,321 [INFO] 🧠 Mesaj NOU #27384 (1 lipite) de la Shallaw Jarjis Saeed (Magheru 29C -2BR): \"Hi  i will check out at 11...\"\n2026-12-09 18:05:02,322 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 18:05:02,323 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:05:03,214 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 18:05:03,797 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Shallaw Jarjis Saeed (Magheru 29C -2BR)]: \"Hi Shallaw! Thank you for letting us know. Have a safe journey ahead! 🌟 Please remember to leave the keys inside the lockbox and scramble the code when you depart. We hope to host you again soon!\"\n2026-12-09 18:05:04,488 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+  "last_cloud_sync": "2026-12-09 18:15:06",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
