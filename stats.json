@@ -1,11 +1,11 @@
 {
-  "updated_at": "23:58:48",
+  "updated_at": "00:09:08",
   "summary": {
     "apartments_count": 13,
-    "conversations_monitored": 20,
-    "time_saved_str": "1h 21m",
-    "actions_today": 27,
-    "last_check": "23:58"
+    "conversations_monitored": 13,
+    "time_saved_str": "0 min",
+    "actions_today": 0,
+    "last_check": "00:09"
   },
   "core_agents": [
     {
@@ -14,9 +14,9 @@
       "role": "Verifică rezervările și mesajele noi din Airbnb & Booking",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "20 discuții azi",
+      "worked_today": "13 discuții azi",
       "metric_label": "Rezervări active azi",
-      "metric_value": "20 check-in/out"
+      "metric_value": "13 check-in/out"
     },
     {
       "id": "ai",
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "22 răspunsuri azi",
+      "worked_today": "0 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "33 mesaje"
+      "metric_value": "0 mesaje"
     },
     {
       "id": "clean",
@@ -34,7 +34,7 @@
       "role": "Actualizează Google Sheets și anunță echipa la check-out / bagaje",
       "status": "Activ (Sync 15m)",
       "state": "working",
-      "worked_today": "3 update-uri azi",
+      "worked_today": "0 update-uri azi",
       "metric_label": "Google Sheets",
       "metric_value": "Live Dark UI"
     },
@@ -44,10 +44,10 @@
       "role": "Acordă automat 5 stele oaspeților fără probleme la ora 20:00",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "2 recenzii azi",
+      "worked_today": "0 recenzii azi",
       "metric_label": "Total auto-review",
       "metric_value": "96 acordate",
-      "skipped_count": 9
+      "skipped_count": 8
     },
     {
       "id": "wa",
@@ -62,321 +62,354 @@
   ],
   "apartments": [
     {
-      "name": "Magheru 29C 2BR",
-      "tasks_today": 6,
-      "tasks_total": 6,
-      "manual_minutes": 18,
-      "last_action": "Check-out înregistrat la ora 11:00 + Sync Tabel",
-      "last_time": "18:05",
-      "status": "working",
-      "guest": "Erna Cseh",
+      "name": "Biserica Amzei 27",
+      "tasks_today": 0,
+      "tasks_total": 0,
+      "manual_minutes": 0,
+      "last_action": "Monitorizează rezervările și mesajele noi",
+      "last_time": "Azi",
+      "status": "standby",
+      "guest": "Fără urgențe",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
         {
-          "date": "2026-12-09 18:16",
-          "time": "18:16",
-          "is_today": true,
-          "guest": "Shallaw Jarjis Saeed",
-          "guest_msg": "Thank you so much...",
-          "text": "You're very welcome, Shallaw! We wish you a safe and pleasant journey ahead, and we hope to host you again soon! 🌟",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-09 18:05",
-          "time": "18:05",
-          "is_today": true,
-          "guest": "Shallaw Jarjis Saeed",
-          "guest_msg": "Hi  i will check out at 11...",
-          "text": "Hi Shallaw! Thank you for letting us know. Have a safe journey ahead! 🌟 Please remember to leave the keys inside the lockbox and scramble the code when you depart. We hope to host you again soon!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-09 17:02",
-          "time": "17:02",
-          "is_today": true,
-          "guest": "Erna Cseh",
-          "guest_msg": "Sure, thank you for your kind support. We will arrive I think in time or a bit after 3 PM, once we c...",
-          "text": "You are very welcome, Erna! 😊 We look forward to welcoming you tomorrow. Have a wonderful rest of your day, and safe travels to Bucharest!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-09 16:52",
-          "time": "16:52",
-          "is_today": true,
-          "guest": "Erna Cseh",
-          "guest_msg": "Thank you ☺️...",
-          "text": "You are very welcome, Erna! 😊 If you need anything else before your arrival, please let us know. Have a wonderful day!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-09 15:49",
-          "time": "15:49",
-          "is_today": true,
-          "guest": "Erna Cseh",
-          "guest_msg": "Hello, thank you very much for the provided information and guidance, we are waiting to arrive at yo...",
-          "text": "Hi Erna,\n\nThank you so much for your kind message! We are looking forward to hosting you at UrbanNest.\n\nAs a reminder, all detailed check-in instructions and access info will be sent to you automatically 1 day before your arrival.\n\nHave a wonderful day ahead as well!\n\nWarm regards,\nUrbanNest Team",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-07 22:28",
-          "time": "22:28",
+          "date": "2026-12-06 19:57",
+          "time": "19:57",
           "is_today": false,
-          "guest": "Laura Williams",
-          "guest_msg": "Laura Roche and the currency is GBP...",
-          "text": "Dear Laura, thank you for providing those details. I have forwarded this information directly to our property manager so he can review and process your reimbursement accordingly. Thank you for your patience and understanding.",
+          "guest": "Stefan Stefanov",
+          "guest_msg": "Hi, is there something that i should do before my arrival?...",
+          "text": "Hi Stefan! 👋 No action is needed on your part right now. All exact check-in instructions, including self check-in details and access codes, will be sent to you automatically 1 day before your arrival. If you have any questions in the meantime, feel free to ask!",
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-07 22:08",
-          "time": "22:08",
+          "date": "2026-12-06 17:25",
+          "time": "17:25",
           "is_today": false,
-          "guest": "Laura Williams",
-          "guest_msg": "Hi Alex\n\nSort code 04-00-04\nAccount details 05519866\n\nMany thanks,\nLaura...",
-          "text": "Dear Laura, thank you for providing your bank details. I have forwarded this information directly to our property manager to process your reimbursement as requested. Thank you for your patience and understanding.",
+          "guest": "Calin Eremia",
+          "guest_msg": "Salut, nu am primit nimic pe mail.\nIar plata pentru city tax a fost facuta in ziua in care am parasi...",
+          "text": "Hi Calin! 👋 Thank you for letting us know and for confirming the city tax payment on Airbnb. There is no need to send the receipt via WhatsApp, as we can check the payment directly on our platform. Have a wonderful day, and safe travels! 🌟",
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-07 19:02",
-          "time": "19:02",
+          "date": "06 Dec 2026 12:4",
+          "time": "12:42",
           "is_today": false,
-          "guest": "Laura Williams",
-          "guest_msg": "Hi Alex,\n\nI appreciate your gesture, thankyou for looking into the issue.\nI would appreciate the r...",
-          "text": "Dear Laura, thank you for your message. I completely understand your request regarding the reimbursement. I have immediately forwarded this to our property manager so he can review your stay and follow up with you directly regarding the refund. Thank you for your patience and understanding.",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-07 18:40",
-          "time": "18:40",
-          "is_today": false,
-          "guest": "Laura Williams",
-          "guest_msg": "Hi Alex,\n\nI’m sorry i don’t find this acceptable i notified you about the hot water at 10am this mo...",
-          "text": "Dear Laura,\n\nI completely understand your frustration, and I am truly sorry for how disappointing and inconvenient this experience has been for you.\n\nThank you for letting us know that you have checked out and returned the key to the lockbox. I have immediately notified our property manager about your message so he can review this and follow up with you directly.\n\nWe sincerely apologize again for the hot water issue and the inconvenience caused during your stay. Wishing you a comfortable evening ahead.",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-07 18:19",
-          "time": "18:19",
-          "is_today": false,
-          "guest": "Laura Williams",
-          "guest_msg": "Hi, we will be checking out tonight. We have found a hotel for our remaining night that will provide...",
-          "text": "Dear Laura, I am truly sorry and completely understand your frustration regarding the hot water issue. We apologize for the major inconvenience this caused during your stay. I have immediately notified our property manager about your decision to check out early. Thank you for your patience today, and I wish you a very pleasant evening.",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-07 17:58",
-          "time": "17:58",
-          "is_today": false,
-          "guest": "Laura Williams",
-          "guest_msg": "Hi, we’ve just got home and still have no hot water...",
-          "text": "Dear Laura, I am so sorry to hear that the hot water is still not working after you came back! Please rest assured that I have immediately notified our property manager once again about this, and he is pressing the building administration and technical team right now to get this fixed for you as quickly as possible. Thank you so much for your continued patience and understanding.",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-07 10:34",
-          "time": "10:34",
-          "is_today": false,
-          "guest": "Laura Williams",
-          "guest_msg": "Thank you...",
-          "text": "You are very welcome, Laura! Our property manager is actively investigating the water issue with the building administration right now, and we will update you as soon as we have a solution. Thank you for your continued patience.",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-07 10:24",
-          "time": "10:24",
-          "is_today": false,
-          "guest": "Laura Williams",
-          "guest_msg": "Good morning, i have had a cold shower this morning and now my husband has tried it and there is no ...",
-          "text": "Dear Laura, I am so sorry to hear that you have no water and no hot water this morning! Please rest assured that I have just notified the property manager right now, who is immediately checking the issue with the building administration and technical team, and we will get back to you and resolve this as quickly as possible. Thank you for your patience and for letting us know right away.",
-          "source": "Agent AI"
-        },
-        {
-          "date": "05 Dec 2026 18:3",
-          "time": "18:33",
-          "is_today": false,
-          "guest": "אדם אליתים",
+          "guest": "Eduard-Constantin Neagovici-Negrila",
           "guest_msg": "",
-          "text": "Hello Adam! Thank you for letting us know. Safe travels ahead, and please remember to leave the keys back inside the lockbox and scramble the code when you depart. Have a wonderful trip back home! 😊",
+          "text": "Thank you for confirming the exact date! I have forwarded this information to our finance team so they can double-check and match your payment from November 24th. We appreciate your patience!",
           "source": "5StarDesk"
         },
         {
-          "date": "05 Dec 2026 18:2",
-          "time": "18:23",
+          "date": "06 Dec 2026 12:3",
+          "time": "12:32",
           "is_today": false,
-          "guest": "אדם אליתים",
+          "guest": "Eduard-Constantin Neagovici-Negrila",
           "guest_msg": "",
-          "text": "Hello Adam! 🌟 For your reservation on Airbnb, we will send the payment request and breakdown for the city tax (10 RON / person / night) directly through the Airbnb Resolution Center, so you can review and pay it securely right inside the app. Thank you! 😊",
+          "text": "Thank you for letting us know! I have noted this and forwarded it to our finance team to check and confirm your payment right away. We appreciate your cooperation!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "06 Dec 2026 12:2",
+          "time": "12:22",
+          "is_today": false,
+          "guest": "George Soltuzu",
+          "guest_msg": "",
+          "text": "You're very welcome! If you need anything else during your stay, please don't hesitate to reach out. Have a wonderful day! 😊",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "03 Dec 2026 20:0",
+          "time": "20:05",
+          "is_today": false,
+          "guest": "Irina Purice",
+          "guest_msg": "",
+          "text": "Hello Irina! Yes, everything is all set and confirmed for your stay from December 17 to December 19 at Biserica Amzei 27. 😊\n\nIf you have any questions or need any assistance before your arrival, please feel free to let us know. We look forward to hosting you!",
           "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 5
+      "mesaje_trimise_azi": 0
     },
     {
-      "name": "Old Town Tonitza 11 B",
-      "tasks_today": 4,
-      "tasks_total": 4,
-      "manual_minutes": 12,
-      "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "21:44",
-      "status": "working",
-      "guest": "George Tsabikos Makris",
+      "name": "Campineanu22 A",
+      "tasks_today": 0,
+      "tasks_total": 0,
+      "manual_minutes": 0,
+      "last_action": "Monitorizează rezervările și mesajele noi",
+      "last_time": "Azi",
+      "status": "standby",
+      "guest": "Rosi Tasheva (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
         {
-          "date": "2026-12-09 21:44",
-          "time": "21:44",
-          "is_today": true,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Σας ευχαριστώ\n Mesaj tradus: Thank you...",
-          "text": "You are very welcome, George! Please rest assured that our property manager is closely following up with the building administration and technical team regarding the elevator, and we will update you as soon as we have any news. Wishing your wife all the best, and please let us know if you need anything else in the meantime! 🙏",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-09 21:33",
-          "time": "21:33",
-          "is_today": true,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Σας ευχαριστώ συγνώμη κιόλας που σου στέλνω συνέχεια αλλα αυτό με το ασανσέρ αν ειναι και αυριονολη ...",
-          "text": "Hello George! Please do not apologize at all, you are completely right to be concerned, especially with your wife being pregnant. I fully understand how difficult this is for you. I have just alerted our property manager right now with this urgent follow-up, and he is pushing the building administration and technical team as hard as possible to get the elevator fixed immediately. We will keep you updated right away with any new information!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-09 21:13",
-          "time": "21:13",
-          "is_today": true,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Έκανα οτι μου είπες δεν έφτιαξε δυστυχώς...\n Mesaj tradus: I did what you told me. Unfortunately, it...",
-          "text": "Hello George! I am so sorry to hear that it still didn't work. I have immediately notified our property manager right now about this urgent update, and he is pressing the building administration and technical team to rush over and fix it as quickly as possible. We will keep you updated right away!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-09 20:21",
-          "time": "20:21",
-          "is_today": true,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Δεν λειτουργεί το ασανσέρ μπορεί να γινει κατι ?\n Mesaj tradus: The elevator isn't working. Is there...",
-          "text": "Hello George! I am so sorry to hear that the elevator is not working and stuck on the 3rd floor, especially with your wife being pregnant. I have just notified the property manager right now about this urgent issue, and he is immediately checking with the building administration and technical team to get it resolved as quickly as possible. We will keep you updated!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 19:42",
-          "time": "19:42",
+          "date": "2026-12-09 19:29",
+          "time": "19:29",
           "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Καλό βράδυ\n Mesaj tradus: Good night...",
-          "text": "Good evening, George! Thank you, and have a wonderful and restful night! If you need anything else during your stay, please don't hesitate to let us know. 🌙✨",
+          "guest": "Elly Gulu",
+          "guest_msg": "Bună seara îmi puteți da vă rog numărul de telefon căci nu mă descurc\n Mesaj tradus: Good evening. ...",
+          "text": "Hello Elly! 😊 I am so sorry you are having trouble! For any urgent assistance, you can call our manager Alexandru Pricop directly at +40 746 977 387 right now, and he will guide you immediately. I have also alerted him right now!",
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-08 19:20",
-          "time": "19:20",
+          "date": "2026-12-08 18:19",
+          "time": "18:19",
           "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Η πίεση ειναι Εντάξει λιγο καλύτερα μην έρθει ο μάστορας\n Mesaj tradus: The pressure is okay. A lit...",
-          "text": "Thank you for the update, George! I'm glad to hear the water pressure is better. We have canceled the handyman's visit for tomorrow as you requested. If you need anything else during your stay, please let us know. Have a wonderful evening!",
+          "guest": "Fransiskus Asisi Bagus",
+          "guest_msg": "Thank you :)...",
+          "text": "You are very welcome, Fransiskus! We are so glad you enjoyed your stay with us. Safe travels back home, and we hope to welcome you again to Bucharest soon! 🌟✈️",
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-08 15:33",
-          "time": "15:33",
+          "date": "2026-12-08 18:08",
+          "time": "18:08",
           "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Οκ θα δω την πίεση το βραδυ όμως και θα σου πω εαν ειναι μα έρθει η οχι οκ ?\n Mesaj tradus: Okay, I'...",
-          "text": "Thank you for the update, George! Please check the water pressure tonight and let us know. If you still need the handyman to come tomorrow, just give us the word and we will have him coordinate with you. Have a great evening!",
+          "guest": "Fransiskus Asisi Bagus",
+          "guest_msg": "Hi,\nI think we’re gonna leave short before 11 am.  We have a pleasant stay, thank you :)\n\nFor the e...",
+          "text": "Hi Fransiskus! 🌟 Thank you so much for your kind words; we are thrilled you had a pleasant stay with us! Yes, exactly, the extra payment refers to the city tax. Thank you for taking care of it! Safe travels, and we hope to welcome you back to Bucharest soon! ✈️",
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-08 15:23",
-          "time": "15:23",
+          "date": "2026-12-08 10:20",
+          "time": "10:20",
           "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Το βραδυ θα γυρίσω αργά σας ειπα\n Mesaj tradus: I told you I'll be back late tonight. | Ναι θα το αφ...",
-          "text": "Hello George! Thank you for the update. I have just notified our property manager and the handyman right now about this, and they will coordinate with you and call you before coming over tomorrow. Regarding the lockbox, please do not worry—our manager will provide you with the exact instructions on how to use it when leaving the key. Thank you for your patience and cooperation!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 11:23",
-          "time": "11:23",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Όταν γυρίσουμε θα σου στειλω μυνημα\n Mesaj tradus: When we get back, I'll send you a message....",
-          "text": "Sounds good, George! Take your time and just drop us a message when you're back. Have a lovely afternoon out of town! 🌟",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 11:12",
-          "time": "11:12",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Είμαστε εκτός πόλης μόλις φυγαμε\n Mesaj tradus: We're out of town. We just left. | Θα γυρίσουμε το α...",
-          "text": "Thank you for letting us know, George! Have a wonderful time out of the city, and just let us know when you are back or if you need anything else. Safe travels! 🌟",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 10:41",
-          "time": "10:41",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Σας ευχαριστώ\n Mesaj tradus: Thank you...",
-          "text": "You are very welcome, George! Our property manager and technical team are looking into the water pressure and internet issue right away, and we will update you as soon as we have news. Thank you for your continued patience!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 10:31",
-          "time": "10:31",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Το ίδιο μονο το κρύο νερό εχει πίεση το ζεστό το ίδιο\n Mesaj tradus: Only the cold water has pressu...",
-          "text": "George, I am so sorry that the hot water pressure is still low. I am escalating this exact detail right now to our property manager and the building technical team urgently so they can check the boiler and hot water line immediately. Thank you for your continued patience while we get this sorted out for you!",
+          "guest": "Elly Gulu",
+          "guest_msg": "Și unde pot vedea direct din aplicație linkul\n Mesaj tradus: And where can I see the link directly ...",
+          "text": "Hello Elly! 😊 For Airbnb reservations, the payment link will appear directly in the Airbnb Resolution Center. You can check your messages and notifications inside the Airbnb app where the payment request is sent. Thank you! 💳",
           "source": "Agent AI"
         },
         {
           "date": "2026-12-08 10:10",
           "time": "10:10",
           "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Καλημερα εχουμε κάποια εξέλιξη με το νερό ακόμα η πίεση ειναι η ίδια δεν μπορω να κανω μπάνιο με το ...",
-          "text": "Good morning, George! I am terribly sorry that you are still facing this water pressure issue and the internet drops, and I completely understand your frustration about not being able to take a proper shower. I am escalating this immediately and following up urgently with our property manager and the building technical team right now to get this resolved as quickly as possible. I will update you the very second I have news from them. Thank you so much for your continued patience!",
+          "guest": "Elly Gulu",
+          "guest_msg": "Dați-mi vă rog frumos un link ca nu mă descurc sau dați-mi un cont un iban să vă trimit bănuți\n Mes...",
+          "text": "Hello Elly! 😊 For Airbnb reservations, we send the payment link directly through the Airbnb platform (Resolution Center) so you can easily complete the payment right inside the app. I have just sent it to you there. Thank you! 💳",
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-07 20:35",
-          "time": "20:35",
+          "date": "2026-12-07 21:26",
+          "time": "21:26",
           "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Τελεια όταν εχεις απάντηση πες μου πάντως το σπιτι ειναι τέλειο σε σχέση με αλλα που εχουμε μείνει\n ...",
-          "text": "Thank you so much for your kind words, George! We truly appreciate it. I am still following up closely with our property manager and the building technical team regarding the water pressure, and I will let you know as soon as I have an update. Thank you for your continued patience!",
+          "guest": "Elly Gulu",
+          "guest_msg": "Trimiteți-mi vă rog linkul\n Mesaj tradus: Please send me the link...",
+          "text": "Hello Elly! 😊 For Airbnb reservations, we will send you the payment link directly through the Airbnb platform (Resolution Center) so you can easily complete the payment right inside the app. Thank you! 💳",
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-07 18:19",
-          "time": "18:19",
+          "date": "2026-12-07 20:55",
+          "time": "20:55",
           "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Οκ διότι πρέπει να κάνουμε μπάνιο και η πίεση είναι ελάχιστη\n Mesaj tradus: Okay, because we need to...",
-          "text": "Thank you for the update, George. I completely understand how frustrating this is, especially when you need to take a shower. I have followed up with our property manager right away to emphasize the urgency regarding the low water pressure. He is actively checking with the technical team and building administration and will provide an update as soon as possible. Thank you so much for your patience!",
+          "guest": "Elly Gulu",
+          "guest_msg": "Okey și pe ce trimit ?\n Mesaj tradus: Okay, and what should I send it through?...",
+          "text": "For Airbnb reservations, we will send you the payment link directly through the Airbnb platform (Resolution Center) so you can easily complete the payment right inside the app. Thank you! 😊",
           "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-07 18:40",
+          "time": "18:40",
+          "is_today": false,
+          "guest": "Elly Gulu",
+          "guest_msg": "Dar de ce să mai plătesc 10 Ron dacă eu deja am plătit pentru ședere\n Mesaj tradus: But why should ...",
+          "text": "Good evening, Elly! 😊 No problem at all, thank you for asking!\n\nThe 10 RON per person per night is the official city tourist tax required by local municipality regulations in Bucharest. The room rate paid on Airbnb covers only the accommodation cost and does not include local municipal taxes.\n\nThat is why hosts are required by law to collect this local tax separately through the Airbnb platform (Resolution Center).\n\nIf you have any other questions, please feel free to ask. We look forward to hosting you!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "06 Dec 2026 14:3",
+          "time": "14:34",
+          "is_today": false,
+          "guest": "Matthew Medellin",
+          "guest_msg": "",
+          "text": "Thank you so much for confirming your payment! 👍🏼 We have received it. If you need any assistance before your arrival, please don't hesitate to let us know. Have a wonderful day!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "06 Dec 2026 12:4",
+          "time": "12:42",
+          "is_today": false,
+          "guest": "Mihai Ciobanu",
+          "guest_msg": "",
+          "text": "Hello Oaspete! Thank you for letting us know and for confirming the payment. We hope you had a wonderful stay with us at UrbanNest Bucharest, and we look forward to hosting you again! 🌟",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "02 Dec 2026 18:4",
+          "time": "18:42",
+          "is_today": false,
+          "guest": "Virgil Virgil-Andrei",
+          "guest_msg": "",
+          "text": "Thank you for letting us know, Virgil! Have a safe and pleasant trip ahead! 🌟 Please remember to leave the keys back inside the lockbox and scramble the code when you leave. We hope to host you again soon!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "02 Dec 2026 15:1",
+          "time": "15:10",
+          "is_today": false,
+          "guest": "Virgil Virgil-Andrei",
+          "guest_msg": "",
+          "text": "Hello Virgil! 😊 I am so sorry for the trouble! I have just notified our property manager right now, who is immediately checking the access details and will contact you in the shortest time possible to get you settled in quickly!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "02 Dec 2026 15:0",
+          "time": "15:00",
+          "is_today": false,
+          "guest": "Virgil Virgil-Andrei",
+          "guest_msg": "",
+          "text": "Hello Virgil! 😊 Standard check-in starts at 3:00 PM (15:00), but we are doing our best to have the apartment ready for you sooner. We will let you know as soon as the cleaning team finishes! If you arrive earlier after 11:00 AM, you are welcome to drop off your luggage inside the apartment, provided you leave the key back in the lockbox for the cleaners. Exact access instructions will be sent automatically today before check-in time. We look forward to welcoming you!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "02 Dec 2026 13:5",
+          "time": "13:59",
+          "is_today": false,
+          "guest": "Virgil Virgil-Andrei",
+          "guest_msg": "",
+          "text": "Hello Virgil! 😊 Standard check-in starts at 3:00 PM (15:00), but we will do our best to have the apartment ready for you sooner. We will let you know as soon as the cleaning team finishes! If you arrive earlier, you are welcome to drop off your luggage inside the apartment after 11:00 AM, provided you leave the key back in the lockbox for the cleaners. We look forward to welcoming you!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "02 Dec 2026 11:1",
+          "time": "11:17",
+          "is_today": false,
+          "guest": "Veronica Ghitiu",
+          "guest_msg": "",
+          "text": "Good morning, Veronica! Thank you so much for letting us know and for staying with us. We hope you had a wonderful time in Bucharest! Just a gentle reminder to please leave the keys inside the lockbox and scramble the code when you head out. Have a safe and pleasant journey home! 😊",
+          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 4
+      "mesaje_trimise_azi": 0
+    },
+    {
+      "name": "Campineanu22 B",
+      "tasks_today": 0,
+      "tasks_total": 0,
+      "manual_minutes": 0,
+      "last_action": "Monitorizează rezervările și mesajele noi",
+      "last_time": "Azi",
+      "status": "standby",
+      "guest": "Antonia Salvemini (Check-in azi)",
+      "urgenta_azi": false,
+      "urgente_mesaje": [],
+      "mesaje_trimise": [
+        {
+          "date": "2026-12-08 09:28",
+          "time": "09:28",
+          "is_today": false,
+          "guest": "Chloe Anderson",
+          "guest_msg": "Thankyou for the update. I wasn't quite prepared for Ronanian winter 😂....",
+          "text": "Hello Chloe! Haha, Romanian winters can definitely be quite chilly! ❄️ Our property manager is on top of the heating issue and will get back to you as soon as possible to make sure you are warm and comfortable. Let us know if you need anything else in the meantime!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 08:26",
+          "time": "08:26",
+          "is_today": false,
+          "guest": "Chloe Anderson",
+          "guest_msg": "Hi, I was wondering if the radiators work at all please? I have used the air con unit but its still ...",
+          "text": "Hello Chloe! I am very sorry to hear that the apartment is cold and the radiators are not working properly. I have just notified our property manager right now about this heating issue, and he is checking it immediately and will get back to you as quickly as possible to resolve it. Thank you for your patience!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-07 01:29",
+          "time": "01:29",
+          "is_today": false,
+          "guest": "Antonia Salvemini",
+          "guest_msg": "I'd like to request check-in at 18:00 - 19:00. Is this ok?...",
+          "text": "Hello Antonia! Yes, that is completely fine. You can check in anytime after 15:00 using our self check-in system. Exact access instructions will be sent to you automatically 1 day before your arrival. Have a wonderful trip!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "06 Dec 2026 11:1",
+          "time": "11:11",
+          "is_today": false,
+          "guest": "Flavio Capriati",
+          "guest_msg": "",
+          "text": "Good morning Flavio! Thank you for the update. Safe travels and we hope to host you again soon! Please remember to leave the keys back inside the keybox upon your departure. Have a wonderful trip back!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "05 Dec 2026 00:4",
+          "time": "00:43",
+          "is_today": false,
+          "guest": "nelia boucheboura",
+          "guest_msg": "",
+          "text": "Hello Nelia! 😊 Standard check-in starts at 3:00 PM (15:00). We will do our best to have the apartment ready before 3:00 PM and will let you know as soon as the cleaning team finishes! Also, if you arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment as long as you leave the key back in the lockbox for the cleaning team. Let us know if you have any other questions!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "04 Dec 2026 12:2",
+          "time": "12:26",
+          "is_today": false,
+          "guest": "Chloe Anderson",
+          "guest_msg": "",
+          "text": "Hello Chloe! For luggage storage on your check-out day, we recommend using Bounce Luggage Storage Bucharest, as they have secure locations across the city where you can store your bags comfortably until your evening flight! 🧳 Let us know if you need any other recommendations for your stay.",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "04 Dec 2026 12:0",
+          "time": "12:06",
+          "is_today": false,
+          "guest": "Chloe Anderson",
+          "guest_msg": "",
+          "text": "Hello Chloe! Thank you for following up. As standard check-out is at 11:00 AM to allow our cleaning team time to prepare the apartment, late check-out availability depends on the booking schedule for incoming guests on December 10th. I have bumped your request with our property manager and noted that you are willing to pay for a late check-out. We will get back to you with a confirmation as soon as the schedule for that day is finalized. Thank you for your patience!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "02 Dec 2026 22:5",
+          "time": "22:54",
+          "is_today": false,
+          "guest": "Giovanni Altieri",
+          "guest_msg": "",
+          "text": "You're very welcome, Giovanni! 😊 If you need anything else before your arrival, just let us know. Have a wonderful day!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "02 Dec 2026 22:4",
+          "time": "22:44",
+          "is_today": false,
+          "guest": "Giovanni Altieri",
+          "guest_msg": "",
+          "text": "Hello Giovanni! 👋 Regarding the city tax (tourist tax), according to local regulations it is 10 RON per person per night. Since your reservation is on Booking.com, you can pay this easily via bank transfer, Revolut, Wise, or PayPal. Would you prefer a bank transfer or another payment method, and I will gladly provide you with the exact details? Let us know!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "02 Dec 2026 22:3",
+          "time": "22:34",
+          "is_today": false,
+          "guest": "Giovanni Altieri",
+          "guest_msg": "",
+          "text": "Hello Giovanni! 👋 Standard check-in starts at 3:00 PM (15:00). However, since your check-in date is coming up, we will do our best to have the apartment ready before 3:00 PM and will notify you as soon as the cleaning team finishes! If you arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment while cleaning is in progress, provided you leave the key back in the lockbox for the cleaning team. Let us know if you need anything else! 🧳✨",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "02 Dec 2026 20:5",
+          "time": "20:53",
+          "is_today": false,
+          "guest": "Vascauteanu Nicoleta",
+          "guest_msg": "",
+          "text": "Hello Vascauteanu! 👋 Yes, checking in between 18:00 and 19:00 is completely fine. Our self check-in allows you to arrive anytime after 15:00 at your convenience. All exact access instructions and details will be sent to you automatically 1 day before your arrival. Let us know if you need anything else!",
+          "source": "5StarDesk"
+        }
+      ],
+      "mesaje_trimise_azi": 0
     },
     {
       "name": "Kogalniceanu 9 1BR",
-      "tasks_today": 3,
-      "tasks_total": 3,
-      "manual_minutes": 9,
-      "last_action": "Check-out înregistrat la ora 11:00 + Sync Tabel",
-      "last_time": "18:37",
-      "status": "working",
-      "guest": "Charbel Turk",
+      "tasks_today": 0,
+      "tasks_total": 0,
+      "manual_minutes": 0,
+      "last_action": "Monitorizează rezervările și mesajele noi",
+      "last_time": "Azi",
+      "status": "standby",
+      "guest": "Chiriac Monica (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
         {
           "date": "2026-12-09 18:57",
           "time": "18:57",
-          "is_today": true,
+          "is_today": false,
           "guest": "Aybike Hazan Gur",
           "guest_msg": "Ödemeyi yapmaya calısıyorum fakat onaylanmıyor hata oluştu diyor\n Mesaj tradus: I'm trying to make ...",
           "text": "I am so sorry to hear that you are experiencing an issue with the payment on Airbnb, Aybike! Since your booking is through Airbnb, could you please try using a different card or refreshing the page? If the error persists, we kindly recommend reaching out directly to Airbnb Support, as all payments and resolution center transactions for your reservation are processed securely on their platform. Let us know if you need any further assistance!",
@@ -385,7 +418,7 @@
         {
           "date": "2026-12-09 18:37",
           "time": "18:37",
-          "is_today": true,
+          "is_today": false,
           "guest": "Charbel Turk",
           "guest_msg": "Helloo\nHow are you ?\nThank you for all your beautiful messages!\nI have already paid the taxes\nAnd to...",
           "text": "Hello Charbel! 👋 Thank you so much for the kind words! We are glad to hear the city taxes are settled. We have noted that you will be checking out tomorrow at 11:00 AM. When leaving, please don't forget to place the keys back inside the lockbox and scramble the code. We hope you had a wonderful stay with us at UrbanNest Bucharest, and we wish you a safe and pleasant journey home! ✈️",
@@ -509,24 +542,24 @@
           "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 2
+      "mesaje_trimise_azi": 0
     },
     {
       "name": "Magheru 29A 2BR",
-      "tasks_today": 2,
-      "tasks_total": 2,
-      "manual_minutes": 6,
-      "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "16:31",
-      "status": "working",
-      "guest": "Mert Can",
+      "tasks_today": 0,
+      "tasks_total": 0,
+      "manual_minutes": 0,
+      "last_action": "Monitorizează rezervările și mesajele noi",
+      "last_time": "Azi",
+      "status": "standby",
+      "guest": "Fără urgențe",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
         {
           "date": "2026-12-09 16:31",
           "time": "16:31",
-          "is_today": true,
+          "is_today": false,
           "guest": "Mert Can",
           "guest_msg": "Top, danke\n Mesaj tradus: Great, thanks...",
           "text": "You're very welcome, Mert! Please let me know if you need anything else before your arrival. Have a great day! 😊",
@@ -535,7 +568,7 @@
         {
           "date": "2026-12-09 16:21",
           "time": "16:21",
-          "is_today": true,
+          "is_today": false,
           "guest": "Mert Can",
           "guest_msg": "Hallo eine kleine Info,\n\nWir sind nur noch  zwei Personen\n Mesaj tradus: Hi, just a quick update:\n...",
           "text": "Hi Mert! Thank you for the update. I have noted that there will be 2 guests staying in the apartment. Please let me know if you need anything else before your arrival!",
@@ -614,60 +647,69 @@
           "source": "Agent AI"
         },
         {
-          "date": "05 Dec 2026 21:1",
-          "time": "21:15",
+          "date": "09 Dec 2026 22:3",
+          "time": "22:36",
           "is_today": false,
-          "guest": "Adam Robinson",
+          "guest": "Andrei Vornicu",
           "guest_msg": "",
-          "text": "Hello Adam! ✈️ Thank you for letting us know. Safe travels to the airport! You don't need to worry about the towels, bedding, or litter—just leave everything as it is. Please remember to place the keys back inside the lockbox (keybox) and scramble the code when you leave. Have a wonderful trip back home and hope to host you again! 😊",
+          "text": "Thank you so much, Oaspete! We have received your payment confirmation via Revolut. It was a pleasure hosting you, and we hope you enjoyed your stay with UrbanNest Bucharest. We look forward to welcoming you back soon! 🌟",
           "source": "5StarDesk"
         },
         {
-          "date": "05 Dec 2026 19:2",
-          "time": "19:24",
+          "date": "09 Dec 2026 22:2",
+          "time": "22:25",
           "is_today": false,
-          "guest": "Gustavo Guillermo Scalvini Imazio",
+          "guest": "Andrei Vornicu",
           "guest_msg": "",
-          "text": "Hi Gustavo! That's wonderful news! We are thrilled to host you, and congratulations to your friend on the scholarship from the University of Bucharest—what an amazing achievement! If you need anything else before your arrival, please don't hesitate to ask. Safe travels, and see you soon! 😊",
+          "text": "Hello Oaspete! Thank you for letting us know. Yes, exactly—it is for 1 night. The city tax is 10 RON per person per night. You can send the payment directly via our PayPal link: https://www.paypal.me/pricopalexandrumihai. Please make sure to include your name or reservation dates in the payment reference. Thank you so much! 🌟",
           "source": "5StarDesk"
         },
         {
-          "date": "04 Dec 2026 08:3",
-          "time": "08:32",
+          "date": "09 Dec 2026 22:1",
+          "time": "22:15",
           "is_today": false,
-          "guest": "Adam Robinson",
+          "guest": "Andrei Vornicu",
           "guest_msg": "",
-          "text": "You're very welcome, Adam! 😊 Please let us know if you need anything else during your stay. Have a wonderful time!",
+          "text": "Hello Oaspete! Thank you for letting us know. Since this is a Booking.com reservation, you can easily pay using one of the following methods:\n\n- **PayPal:** https://www.paypal.me/pricopalexandrumihai\n- **Revolut tag:** @alexpricop\n- **Wise tag:** @alexandrup80 (or payment link: https://wise.com/pay/me/alexandrup80)\n- **Bank account (EUR IBAN):** RO40REVO0000107967693391 (Account holder: Alexandru-Mihai Pricop)\n\nPlease let us know which option you prefer or have used, and kindly include your name or reservation dates in the payment reference. Thank you so much! 🌟",
           "source": "5StarDesk"
         },
         {
-          "date": "04 Dec 2026 08:2",
-          "time": "08:22",
+          "date": "07 Dec 2026 22:4",
+          "time": "22:49",
           "is_today": false,
-          "guest": "Adam Robinson",
+          "guest": "Andrei Vornicu",
           "guest_msg": "",
-          "text": "Hello Adam! 🛠️ I am so sorry for this inconvenience! I have just notified the property manager right now, who is immediately checking the issue with the building administration and technical team, and we will get back to you as quickly as possible to resolve it.",
+          "text": "Hello Oaspete! Thank you for letting us know. Let me double-check this for you right away and I will make sure the payment request is sent through the platform shortly. Thank you for your patience! 🌟",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "06 Dec 2026 13:3",
+          "time": "13:33",
+          "is_today": false,
+          "guest": "Razvan Prata",
+          "guest_msg": "",
+          "text": "Thank you so much! Wishing you a wonderful day as well! 😊 Let us know if you need anything else.",
           "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 2
+      "mesaje_trimise_azi": 0
     },
     {
       "name": "Magheru 29B 2BR",
-      "tasks_today": 2,
-      "tasks_total": 2,
-      "manual_minutes": 6,
-      "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "00:51",
-      "status": "working",
-      "guest": "Bianca-Claudia Puhacel (Check-in azi)",
+      "tasks_today": 0,
+      "tasks_total": 0,
+      "manual_minutes": 0,
+      "last_action": "Monitorizează rezervările și mesajele noi",
+      "last_time": "Azi",
+      "status": "standby",
+      "guest": "Fără urgențe",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
         {
           "date": "2026-12-09 00:51",
           "time": "00:51",
-          "is_today": true,
+          "is_today": false,
           "guest": "Andrea Gonzalez",
           "guest_msg": "Gracias\n Mesaj tradus: Thank you...",
           "text": "You're very welcome, Andrea! 😊 If you need anything else during your stay, please let us know. Have a wonderful time!",
@@ -676,7 +718,7 @@
         {
           "date": "2026-12-09 00:41",
           "time": "00:41",
-          "is_today": true,
+          "is_today": false,
           "guest": "Andrea Gonzalez",
           "guest_msg": "Hola! No funcionan ni los enchufes del baño ni los de la habitación\n Mesaj tradus: Hi! Neither the ...",
           "text": "Hello Andrea! I am so sorry for this inconvenience! I have just notified the property manager right now, who is immediately checking the issue with the electrical system and will get back to you as quickly as possible to resolve it. Thank you for your patience!",
@@ -800,24 +842,174 @@
           "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 2
+      "mesaje_trimise_azi": 0
+    },
+    {
+      "name": "Magheru 29C 2BR",
+      "tasks_today": 0,
+      "tasks_total": 0,
+      "manual_minutes": 0,
+      "last_action": "Monitorizează rezervările și mesajele noi",
+      "last_time": "Azi",
+      "status": "standby",
+      "guest": "Erna Cseh (Check-in azi)",
+      "urgenta_azi": false,
+      "urgente_mesaje": [],
+      "mesaje_trimise": [
+        {
+          "date": "2026-12-09 18:16",
+          "time": "18:16",
+          "is_today": false,
+          "guest": "Shallaw Jarjis Saeed",
+          "guest_msg": "Thank you so much...",
+          "text": "You're very welcome, Shallaw! We wish you a safe and pleasant journey ahead, and we hope to host you again soon! 🌟",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-09 18:05",
+          "time": "18:05",
+          "is_today": false,
+          "guest": "Shallaw Jarjis Saeed",
+          "guest_msg": "Hi  i will check out at 11...",
+          "text": "Hi Shallaw! Thank you for letting us know. Have a safe journey ahead! 🌟 Please remember to leave the keys inside the lockbox and scramble the code when you depart. We hope to host you again soon!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-09 17:02",
+          "time": "17:02",
+          "is_today": false,
+          "guest": "Erna Cseh",
+          "guest_msg": "Sure, thank you for your kind support. We will arrive I think in time or a bit after 3 PM, once we c...",
+          "text": "You are very welcome, Erna! 😊 We look forward to welcoming you tomorrow. Have a wonderful rest of your day, and safe travels to Bucharest!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-09 16:52",
+          "time": "16:52",
+          "is_today": false,
+          "guest": "Erna Cseh",
+          "guest_msg": "Thank you ☺️...",
+          "text": "You are very welcome, Erna! 😊 If you need anything else before your arrival, please let us know. Have a wonderful day!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-09 15:49",
+          "time": "15:49",
+          "is_today": false,
+          "guest": "Erna Cseh",
+          "guest_msg": "Hello, thank you very much for the provided information and guidance, we are waiting to arrive at yo...",
+          "text": "Hi Erna,\n\nThank you so much for your kind message! We are looking forward to hosting you at UrbanNest.\n\nAs a reminder, all detailed check-in instructions and access info will be sent to you automatically 1 day before your arrival.\n\nHave a wonderful day ahead as well!\n\nWarm regards,\nUrbanNest Team",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-07 22:28",
+          "time": "22:28",
+          "is_today": false,
+          "guest": "Laura Williams",
+          "guest_msg": "Laura Roche and the currency is GBP...",
+          "text": "Dear Laura, thank you for providing those details. I have forwarded this information directly to our property manager so he can review and process your reimbursement accordingly. Thank you for your patience and understanding.",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-07 22:08",
+          "time": "22:08",
+          "is_today": false,
+          "guest": "Laura Williams",
+          "guest_msg": "Hi Alex\n\nSort code 04-00-04\nAccount details 05519866\n\nMany thanks,\nLaura...",
+          "text": "Dear Laura, thank you for providing your bank details. I have forwarded this information directly to our property manager to process your reimbursement as requested. Thank you for your patience and understanding.",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-07 19:02",
+          "time": "19:02",
+          "is_today": false,
+          "guest": "Laura Williams",
+          "guest_msg": "Hi Alex,\n\nI appreciate your gesture, thankyou for looking into the issue.\nI would appreciate the r...",
+          "text": "Dear Laura, thank you for your message. I completely understand your request regarding the reimbursement. I have immediately forwarded this to our property manager so he can review your stay and follow up with you directly regarding the refund. Thank you for your patience and understanding.",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-07 18:40",
+          "time": "18:40",
+          "is_today": false,
+          "guest": "Laura Williams",
+          "guest_msg": "Hi Alex,\n\nI’m sorry i don’t find this acceptable i notified you about the hot water at 10am this mo...",
+          "text": "Dear Laura,\n\nI completely understand your frustration, and I am truly sorry for how disappointing and inconvenient this experience has been for you.\n\nThank you for letting us know that you have checked out and returned the key to the lockbox. I have immediately notified our property manager about your message so he can review this and follow up with you directly.\n\nWe sincerely apologize again for the hot water issue and the inconvenience caused during your stay. Wishing you a comfortable evening ahead.",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-07 18:19",
+          "time": "18:19",
+          "is_today": false,
+          "guest": "Laura Williams",
+          "guest_msg": "Hi, we will be checking out tonight. We have found a hotel for our remaining night that will provide...",
+          "text": "Dear Laura, I am truly sorry and completely understand your frustration regarding the hot water issue. We apologize for the major inconvenience this caused during your stay. I have immediately notified our property manager about your decision to check out early. Thank you for your patience today, and I wish you a very pleasant evening.",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-07 17:58",
+          "time": "17:58",
+          "is_today": false,
+          "guest": "Laura Williams",
+          "guest_msg": "Hi, we’ve just got home and still have no hot water...",
+          "text": "Dear Laura, I am so sorry to hear that the hot water is still not working after you came back! Please rest assured that I have immediately notified our property manager once again about this, and he is pressing the building administration and technical team right now to get this fixed for you as quickly as possible. Thank you so much for your continued patience and understanding.",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-07 10:34",
+          "time": "10:34",
+          "is_today": false,
+          "guest": "Laura Williams",
+          "guest_msg": "Thank you...",
+          "text": "You are very welcome, Laura! Our property manager is actively investigating the water issue with the building administration right now, and we will update you as soon as we have a solution. Thank you for your continued patience.",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-07 10:24",
+          "time": "10:24",
+          "is_today": false,
+          "guest": "Laura Williams",
+          "guest_msg": "Good morning, i have had a cold shower this morning and now my husband has tried it and there is no ...",
+          "text": "Dear Laura, I am so sorry to hear that you have no water and no hot water this morning! Please rest assured that I have just notified the property manager right now, who is immediately checking the issue with the building administration and technical team, and we will get back to you and resolve this as quickly as possible. Thank you for your patience and for letting us know right away.",
+          "source": "Agent AI"
+        },
+        {
+          "date": "06 Dec 2026 14:1",
+          "time": "14:13",
+          "is_today": false,
+          "guest": "Zac Moore`s",
+          "guest_msg": "",
+          "text": "Hi Zac! Thank you so much for the confirmation and for settling the payment. We really appreciate it! Have a wonderful rest of your day, and please let us know if you need anything else. 🌟",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "05 Dec 2026 18:3",
+          "time": "18:33",
+          "is_today": false,
+          "guest": "אדם אליתים",
+          "guest_msg": "",
+          "text": "Hello Adam! Thank you for letting us know. Safe travels ahead, and please remember to leave the keys back inside the lockbox and scramble the code when you depart. Have a wonderful trip back home! 😊",
+          "source": "5StarDesk"
+        }
+      ],
+      "mesaje_trimise_azi": 0
     },
     {
       "name": "Old Town Carada 5",
-      "tasks_today": 2,
-      "tasks_total": 2,
-      "manual_minutes": 6,
-      "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "16:10",
-      "status": "working",
-      "guest": "Ewen Jamieson Hoad (Check-in azi)",
+      "tasks_today": 0,
+      "tasks_total": 0,
+      "manual_minutes": 0,
+      "last_action": "Monitorizează rezervările și mesajele noi",
+      "last_time": "Azi",
+      "status": "standby",
+      "guest": "Cecilia Beltramone (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
         {
           "date": "2026-12-09 16:10",
           "time": "16:10",
-          "is_today": true,
+          "is_today": false,
           "guest": "Cecilia Beltramone",
           "guest_msg": "Thank you!...",
           "text": "You're very welcome, Cecilia! If you need anything else before your arrival, please don't hesitate to ask. Have a wonderful day!",
@@ -826,7 +1018,7 @@
         {
           "date": "2026-12-09 10:09",
           "time": "10:09",
-          "is_today": true,
+          "is_today": false,
           "guest": "Arpad Pakucs",
           "guest_msg": "Thank you | The 20 Ron  is on the desk. Thanks...",
           "text": "Thank you very much, Arpad! We hope you enjoyed your stay at Old Town Carada 5. Have a safe and pleasant journey home, and we look forward to welcoming you back soon! 🌟",
@@ -858,6 +1050,33 @@
           "guest_msg": "done!...",
           "text": "Thank you, Violeta! 😊 Let us know if you need anything else during your stay. Have a wonderful time!",
           "source": "Agent AI"
+        },
+        {
+          "date": "06 Dec 2026 16:5",
+          "time": "16:55",
+          "is_today": false,
+          "guest": "Ignacio Moreno Garcia",
+          "guest_msg": "",
+          "text": "Hello Oaspete! Thank you for sharing your feedback with us. I completely understand your perspective, and I will share your comments with our management team for future improvements. We truly appreciate you staying with us and hope you had a wonderful time in Bucharest. Wishing you safe travels ahead! 🌟",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "06 Dec 2026 15:2",
+          "time": "15:24",
+          "is_today": false,
+          "guest": "Marilena Gianina Birsan",
+          "guest_msg": "",
+          "text": "Hello! Thank you very much for letting us know and for completing the payment. We have noted it down. If you need any assistance before your arrival, please feel free to reach out. We look forward to welcoming you! 😊",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "06 Dec 2026 14:4",
+          "time": "14:44",
+          "is_today": false,
+          "guest": "Ignacio Moreno Garcia",
+          "guest_msg": "",
+          "text": "Hello Oaspete! Thank you for your message. I understand your concern regarding the city tax. Let me check the details of your reservation and clarify this with our management team, and we will get back to you shortly. Thank you for your patience!",
+          "source": "5StarDesk"
         },
         {
           "date": "05 Dec 2026 21:1",
@@ -912,26 +1131,35 @@
           "guest_msg": "",
           "text": "Hello Violeta! 😊 Standard check-in starts at 3:00 PM (15:00). We will do our best to have the apartment ready for you before then, and we will let you know as soon as the cleaning team finishes! If you happen to arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment as long as you leave the key back in the lockbox for our cleaning team. Let us know if you have any other questions!",
           "source": "5StarDesk"
+        },
+        {
+          "date": "03 Dec 2026 19:3",
+          "time": "19:35",
+          "is_today": false,
+          "guest": "Belgin Turkbeyler",
+          "guest_msg": "",
+          "text": "Thank you so much for your kind words, Belgin! We are delighted that you enjoyed your stay with us. Have a safe and wonderful trip back home, and we hope to welcome you back to UrbanNest Bucharest in the future! 🌟",
+          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 2
+      "mesaje_trimise_azi": 0
     },
     {
       "name": "Old Town Ghica 1",
-      "tasks_today": 2,
-      "tasks_total": 2,
-      "manual_minutes": 6,
-      "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "16:10",
-      "status": "working",
-      "guest": "Anastasia Sardi (Check-in azi)",
+      "tasks_today": 0,
+      "tasks_total": 0,
+      "manual_minutes": 0,
+      "last_action": "Monitorizează rezervările și mesajele noi",
+      "last_time": "Azi",
+      "status": "standby",
+      "guest": "Stefania Schiavi (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
         {
           "date": "2026-12-09 15:49",
           "time": "15:49",
-          "is_today": true,
+          "is_today": false,
           "guest": "Stefania Schiavi",
           "guest_msg": "Buenos días Denisa y Alex, muchas gracias por las informaciones, en caso de tener problemas os conta...",
           "text": "Good morning Stefania! ☀️ You are very welcome! Regarding your question, yes, there are several cafes and bakeries around the University Square area (just a short walk from the building) that open early in the morning around 6:00 AM, such as local bakeries (like Paul or local spots). If you need any specific recommendations once you arrive, just let us know! Have a wonderful day! ☕",
@@ -1053,26 +1281,281 @@
           "guest_msg": "",
           "text": "Hello Antonio! Yes, the apartment is fully equipped with a powerful hair dryer, an iron, and fresh bath towels for your stay. Regarding your arrival, since you will land at the airport around 18:30, you can easily check in anytime after 15:00 using our self check-in system. All exact access instructions and keybox details will be sent to you automatically 1 day before your check-in date. Let me know if you need anything else!",
           "source": "5StarDesk"
+        },
+        {
+          "date": "03 Dec 2026 11:4",
+          "time": "11:40",
+          "is_today": false,
+          "guest": "Juan Carlos ParamoAlejandro Paramo Lopez",
+          "guest_msg": "",
+          "text": "Hello Juan! 👋 Thank you for clarifying. Regarding the city tax (10 RON per person per night), since cash payments left inside the apartment are not accepted, you can easily pay using one of our online methods: Revolut (@alexpricop), Wise (https://wise.com/pay/me/alexandrup80), PayPal (https://www.paypal.me/pricopalexandrumihai), or bank transfer. Please let us know which option you prefer and we will provide the exact details, or feel free to use any of the links above and let us know once completed. Thank you so much, and safe travels! ✈️",
+          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 1
+      "mesaje_trimise_azi": 0
+    },
+    {
+      "name": "Old Town Tonitza 11 B",
+      "tasks_today": 0,
+      "tasks_total": 0,
+      "manual_minutes": 0,
+      "last_action": "Monitorizează rezervările și mesajele noi",
+      "last_time": "Azi",
+      "status": "standby",
+      "guest": "Fără urgențe",
+      "urgenta_azi": false,
+      "urgente_mesaje": [],
+      "mesaje_trimise": [
+        {
+          "date": "2026-12-09 21:44",
+          "time": "21:44",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Σας ευχαριστώ\n Mesaj tradus: Thank you...",
+          "text": "You are very welcome, George! Please rest assured that our property manager is closely following up with the building administration and technical team regarding the elevator, and we will update you as soon as we have any news. Wishing your wife all the best, and please let us know if you need anything else in the meantime! 🙏",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-09 21:33",
+          "time": "21:33",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Σας ευχαριστώ συγνώμη κιόλας που σου στέλνω συνέχεια αλλα αυτό με το ασανσέρ αν ειναι και αυριονολη ...",
+          "text": "Hello George! Please do not apologize at all, you are completely right to be concerned, especially with your wife being pregnant. I fully understand how difficult this is for you. I have just alerted our property manager right now with this urgent follow-up, and he is pushing the building administration and technical team as hard as possible to get the elevator fixed immediately. We will keep you updated right away with any new information!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-09 21:13",
+          "time": "21:13",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Έκανα οτι μου είπες δεν έφτιαξε δυστυχώς...\n Mesaj tradus: I did what you told me. Unfortunately, it...",
+          "text": "Hello George! I am so sorry to hear that it still didn't work. I have immediately notified our property manager right now about this urgent update, and he is pressing the building administration and technical team to rush over and fix it as quickly as possible. We will keep you updated right away!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-09 20:21",
+          "time": "20:21",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Δεν λειτουργεί το ασανσέρ μπορεί να γινει κατι ?\n Mesaj tradus: The elevator isn't working. Is there...",
+          "text": "Hello George! I am so sorry to hear that the elevator is not working and stuck on the 3rd floor, especially with your wife being pregnant. I have just notified the property manager right now about this urgent issue, and he is immediately checking with the building administration and technical team to get it resolved as quickly as possible. We will keep you updated!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 19:42",
+          "time": "19:42",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Καλό βράδυ\n Mesaj tradus: Good night...",
+          "text": "Good evening, George! Thank you, and have a wonderful and restful night! If you need anything else during your stay, please don't hesitate to let us know. 🌙✨",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 19:20",
+          "time": "19:20",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Η πίεση ειναι Εντάξει λιγο καλύτερα μην έρθει ο μάστορας\n Mesaj tradus: The pressure is okay. A lit...",
+          "text": "Thank you for the update, George! I'm glad to hear the water pressure is better. We have canceled the handyman's visit for tomorrow as you requested. If you need anything else during your stay, please let us know. Have a wonderful evening!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 15:33",
+          "time": "15:33",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Οκ θα δω την πίεση το βραδυ όμως και θα σου πω εαν ειναι μα έρθει η οχι οκ ?\n Mesaj tradus: Okay, I'...",
+          "text": "Thank you for the update, George! Please check the water pressure tonight and let us know. If you still need the handyman to come tomorrow, just give us the word and we will have him coordinate with you. Have a great evening!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 15:23",
+          "time": "15:23",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Το βραδυ θα γυρίσω αργά σας ειπα\n Mesaj tradus: I told you I'll be back late tonight. | Ναι θα το αφ...",
+          "text": "Hello George! Thank you for the update. I have just notified our property manager and the handyman right now about this, and they will coordinate with you and call you before coming over tomorrow. Regarding the lockbox, please do not worry—our manager will provide you with the exact instructions on how to use it when leaving the key. Thank you for your patience and cooperation!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 11:23",
+          "time": "11:23",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Όταν γυρίσουμε θα σου στειλω μυνημα\n Mesaj tradus: When we get back, I'll send you a message....",
+          "text": "Sounds good, George! Take your time and just drop us a message when you're back. Have a lovely afternoon out of town! 🌟",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 11:12",
+          "time": "11:12",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Είμαστε εκτός πόλης μόλις φυγαμε\n Mesaj tradus: We're out of town. We just left. | Θα γυρίσουμε το α...",
+          "text": "Thank you for letting us know, George! Have a wonderful time out of the city, and just let us know when you are back or if you need anything else. Safe travels! 🌟",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 10:41",
+          "time": "10:41",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Σας ευχαριστώ\n Mesaj tradus: Thank you...",
+          "text": "You are very welcome, George! Our property manager and technical team are looking into the water pressure and internet issue right away, and we will update you as soon as we have news. Thank you for your continued patience!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 10:31",
+          "time": "10:31",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Το ίδιο μονο το κρύο νερό εχει πίεση το ζεστό το ίδιο\n Mesaj tradus: Only the cold water has pressu...",
+          "text": "George, I am so sorry that the hot water pressure is still low. I am escalating this exact detail right now to our property manager and the building technical team urgently so they can check the boiler and hot water line immediately. Thank you for your continued patience while we get this sorted out for you!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 10:10",
+          "time": "10:10",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Καλημερα εχουμε κάποια εξέλιξη με το νερό ακόμα η πίεση ειναι η ίδια δεν μπορω να κανω μπάνιο με το ...",
+          "text": "Good morning, George! I am terribly sorry that you are still facing this water pressure issue and the internet drops, and I completely understand your frustration about not being able to take a proper shower. I am escalating this immediately and following up urgently with our property manager and the building technical team right now to get this resolved as quickly as possible. I will update you the very second I have news from them. Thank you so much for your continued patience!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-07 20:35",
+          "time": "20:35",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Τελεια όταν εχεις απάντηση πες μου πάντως το σπιτι ειναι τέλειο σε σχέση με αλλα που εχουμε μείνει\n ...",
+          "text": "Thank you so much for your kind words, George! We truly appreciate it. I am still following up closely with our property manager and the building technical team regarding the water pressure, and I will let you know as soon as I have an update. Thank you for your continued patience!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-07 18:19",
+          "time": "18:19",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Οκ διότι πρέπει να κάνουμε μπάνιο και η πίεση είναι ελάχιστη\n Mesaj tradus: Okay, because we need to...",
+          "text": "Thank you for the update, George. I completely understand how frustrating this is, especially when you need to take a shower. I have followed up with our property manager right away to emphasize the urgency regarding the low water pressure. He is actively checking with the technical team and building administration and will provide an update as soon as possible. Thank you so much for your patience!",
+          "source": "Agent AI"
+        }
+      ],
+      "mesaje_trimise_azi": 0
+    },
+    {
+      "name": "Old Town Victoriei 25",
+      "tasks_today": 0,
+      "tasks_total": 0,
+      "manual_minutes": 0,
+      "last_action": "Monitorizează rezervările și mesajele noi",
+      "last_time": "Azi",
+      "status": "standby",
+      "guest": "Fără urgențe",
+      "urgenta_azi": false,
+      "urgente_mesaje": [],
+      "mesaje_trimise": [
+        {
+          "date": "2026-12-08 01:55",
+          "time": "01:55",
+          "is_today": false,
+          "guest": "Lucrezia Caliccia",
+          "guest_msg": "I'd like to request check-in at 10:00 - 11:00. Is this ok?...",
+          "text": "Hello Lucrezia! ☀️ Standard check-in starts at 3:00 PM (15:00), but if you arrive between 10:00 and 11:00 AM, you are welcome to drop off your luggage inside the apartment once the previous guests check out at 11:00 AM, provided you leave the key back in the lockbox for our cleaning team. We will do our absolute best to have the apartment ready for you as early as possible, and we'll let you know the moment cleaning is finished! Let me know if you need anything else! 😊",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 00:43",
+          "time": "00:43",
+          "is_today": false,
+          "guest": "Hugo Lahoz Tejero",
+          "guest_msg": "I'd like to request check-in at 15:00 - 16:00. Is this ok?...",
+          "text": "Hello Hugo! 👋 Yes, that is totally fine. Standard check-in starts at 15:00, so you can easily arrive anytime between 15:00 and 16:00 (or later) via self check-in. All the exact access instructions and key details will be sent to you automatically 1 day before your arrival. Let me know if you need anything else! 🏙️",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-07 13:56",
+          "time": "13:56",
+          "is_today": false,
+          "guest": "Lucrezia Caliccia",
+          "guest_msg": "mi arriveranno per mail o qui tramite app booking? poi c'è la possibilita di lasciare i bagagli all'...",
+          "text": "Hello Lucrezia! ☀️ All check-in instructions and access details are sent automatically via the Booking.com messaging app 1 day before your arrival. Regarding your luggage, since your check-in is on December 11, you are welcome to drop off your bags inside the apartment after 11:00 AM once the previous guests check out, on the strict condition that you place the key back inside the lockbox immediately after leaving them so our cleaning team can access the apartment. We will also let you know as soon as the cleaning is finished and the apartment is ready for you! Let me know if you need anything else! 😊",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-07 13:46",
+          "time": "13:46",
+          "is_today": false,
+          "guest": "Lucrezia Caliccia",
+          "guest_msg": "buongiorno! per il check in come funziona?...",
+          "text": "Hello Lucrezia! ☀️ Standard check-in starts at 15:00 (3:00 PM) and you can check in easily anytime after that using our self check-in system. Please note that all exact check-in instructions and access details are sent automatically via a dedicated message 1 day before your arrival. Let me know if you have any other questions! 😊",
+          "source": "Agent AI"
+        },
+        {
+          "date": "05 Dec 2026 04:0",
+          "time": "04:05",
+          "is_today": false,
+          "guest": "Gabriel Pasitoniu",
+          "guest_msg": "",
+          "text": "Thank you very much, Gabriel! We have noted your payment. If you have any questions or need further assistance before your arrival, please don't hesitate to reach out!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "05 Dec 2026 03:4",
+          "time": "03:45",
+          "is_today": false,
+          "guest": "Gabriel Pasitoniu",
+          "guest_msg": "",
+          "text": "Hello Gabriel! Here are the Wise details for the city tax payment:\n\n• Wise tag: @alexandrup80\n• Payment link: https://wise.com/pay/me/alexandrup80\n\nPlease let us know once completed. Thank you!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "05 Dec 2026 03:3",
+          "time": "03:35",
+          "is_today": false,
+          "guest": "Gabriel Pasitoniu",
+          "guest_msg": "",
+          "text": "Hello Gabriel! For the city tax, unfortunately we cannot accept cash payments inside the apartment as our payments are handled digitally. Since your reservation is on Booking.com, you can easily pay via bank transfer in EUR, Revolut, Wise, or PayPal. Would you prefer us to send you the details for one of these payment methods?",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "04 Dec 2026 11:1",
+          "time": "11:14",
+          "is_today": false,
+          "guest": "Katharina Grin",
+          "guest_msg": "",
+          "text": "Hello Katharina! 😊 That's no problem at all. You can easily check in anytime after 15:00 using our self check-in system. All the exact access instructions and key details will be sent to you automatically 1 day before your arrival. Have a wonderful trip, and we look forward to hosting you!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "03 Dec 2026 18:3",
+          "time": "18:34",
+          "is_today": false,
+          "guest": "Amalia Andreea Barcan",
+          "guest_msg": "",
+          "text": "Good evening, Amalia! Thank you for letting us know. Safe travels! As you leave, please kindly remember to place the keys back inside the lockbox and scramble the code. Regarding the city tax, since your reservation is through Airbnb, we will send you the payment request directly via the Airbnb Resolution Center. Have a wonderful rest of your evening!",
+          "source": "5StarDesk"
+        }
+      ],
+      "mesaje_trimise_azi": 0
     },
     {
       "name": "Rigas29 2BR",
-      "tasks_today": 2,
-      "tasks_total": 2,
-      "manual_minutes": 6,
-      "last_action": "Check-out înregistrat la ora 11:00 + Sync Tabel",
-      "last_time": "19:18",
-      "status": "working",
-      "guest": "Olha Unhurian (Check-in azi)",
+      "tasks_today": 0,
+      "tasks_total": 0,
+      "manual_minutes": 0,
+      "last_action": "Monitorizează rezervările și mesajele noi",
+      "last_time": "Azi",
+      "status": "standby",
+      "guest": "Sergio Rodriguez Rubio (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
         {
           "date": "2026-12-09 19:18",
           "time": "19:18",
-          "is_today": true,
+          "is_today": false,
           "guest": "Angelo Calcagno",
           "guest_msg": "Buonasera allora domani lasceremo l'appartamento alle ore 11 e metterò i soldi nella cucina...",
           "text": "Good evening Angelo! Thank you for letting us know. Have a wonderful departure tomorrow by 11:00 AM, and please remember to place the keys back inside the lockbox and scramble the code when you leave. Safe travels home, and we hope to host you again soon! ✈️",
@@ -1205,147 +1688,24 @@
           "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 1
-    },
-    {
-      "name": "Campineanu22 A",
-      "tasks_today": 1,
-      "tasks_total": 1,
-      "manual_minutes": 3,
-      "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "19:28",
-      "status": "working",
-      "guest": "Jenny Neville (Check-in azi)",
-      "urgenta_azi": false,
-      "urgente_mesaje": [],
-      "mesaje_trimise": [
-        {
-          "date": "2026-12-09 19:29",
-          "time": "19:29",
-          "is_today": true,
-          "guest": "Elly Gulu",
-          "guest_msg": "Bună seara îmi puteți da vă rog numărul de telefon căci nu mă descurc\n Mesaj tradus: Good evening. ...",
-          "text": "Hello Elly! 😊 I am so sorry you are having trouble! For any urgent assistance, you can call our manager Alexandru Pricop directly at +40 746 977 387 right now, and he will guide you immediately. I have also alerted him right now!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 18:19",
-          "time": "18:19",
-          "is_today": false,
-          "guest": "Fransiskus Asisi Bagus",
-          "guest_msg": "Thank you :)...",
-          "text": "You are very welcome, Fransiskus! We are so glad you enjoyed your stay with us. Safe travels back home, and we hope to welcome you again to Bucharest soon! 🌟✈️",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 18:08",
-          "time": "18:08",
-          "is_today": false,
-          "guest": "Fransiskus Asisi Bagus",
-          "guest_msg": "Hi,\nI think we’re gonna leave short before 11 am.  We have a pleasant stay, thank you :)\n\nFor the e...",
-          "text": "Hi Fransiskus! 🌟 Thank you so much for your kind words; we are thrilled you had a pleasant stay with us! Yes, exactly, the extra payment refers to the city tax. Thank you for taking care of it! Safe travels, and we hope to welcome you back to Bucharest soon! ✈️",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 10:20",
-          "time": "10:20",
-          "is_today": false,
-          "guest": "Elly Gulu",
-          "guest_msg": "Și unde pot vedea direct din aplicație linkul\n Mesaj tradus: And where can I see the link directly ...",
-          "text": "Hello Elly! 😊 For Airbnb reservations, the payment link will appear directly in the Airbnb Resolution Center. You can check your messages and notifications inside the Airbnb app where the payment request is sent. Thank you! 💳",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 10:10",
-          "time": "10:10",
-          "is_today": false,
-          "guest": "Elly Gulu",
-          "guest_msg": "Dați-mi vă rog frumos un link ca nu mă descurc sau dați-mi un cont un iban să vă trimit bănuți\n Mes...",
-          "text": "Hello Elly! 😊 For Airbnb reservations, we send the payment link directly through the Airbnb platform (Resolution Center) so you can easily complete the payment right inside the app. I have just sent it to you there. Thank you! 💳",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-07 21:26",
-          "time": "21:26",
-          "is_today": false,
-          "guest": "Elly Gulu",
-          "guest_msg": "Trimiteți-mi vă rog linkul\n Mesaj tradus: Please send me the link...",
-          "text": "Hello Elly! 😊 For Airbnb reservations, we will send you the payment link directly through the Airbnb platform (Resolution Center) so you can easily complete the payment right inside the app. Thank you! 💳",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-07 20:55",
-          "time": "20:55",
-          "is_today": false,
-          "guest": "Elly Gulu",
-          "guest_msg": "Okey și pe ce trimit ?\n Mesaj tradus: Okay, and what should I send it through?...",
-          "text": "For Airbnb reservations, we will send you the payment link directly through the Airbnb platform (Resolution Center) so you can easily complete the payment right inside the app. Thank you! 😊",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-07 18:40",
-          "time": "18:40",
-          "is_today": false,
-          "guest": "Elly Gulu",
-          "guest_msg": "Dar de ce să mai plătesc 10 Ron dacă eu deja am plătit pentru ședere\n Mesaj tradus: But why should ...",
-          "text": "Good evening, Elly! 😊 No problem at all, thank you for asking!\n\nThe 10 RON per person per night is the official city tourist tax required by local municipality regulations in Bucharest. The room rate paid on Airbnb covers only the accommodation cost and does not include local municipal taxes.\n\nThat is why hosts are required by law to collect this local tax separately through the Airbnb platform (Resolution Center).\n\nIf you have any other questions, please feel free to ask. We look forward to hosting you!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "02 Dec 2026 18:4",
-          "time": "18:42",
-          "is_today": false,
-          "guest": "Virgil Virgil-Andrei",
-          "guest_msg": "",
-          "text": "Thank you for letting us know, Virgil! Have a safe and pleasant trip ahead! 🌟 Please remember to leave the keys back inside the lockbox and scramble the code when you leave. We hope to host you again soon!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "02 Dec 2026 15:1",
-          "time": "15:10",
-          "is_today": false,
-          "guest": "Virgil Virgil-Andrei",
-          "guest_msg": "",
-          "text": "Hello Virgil! 😊 I am so sorry for the trouble! I have just notified our property manager right now, who is immediately checking the access details and will contact you in the shortest time possible to get you settled in quickly!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "02 Dec 2026 15:0",
-          "time": "15:00",
-          "is_today": false,
-          "guest": "Virgil Virgil-Andrei",
-          "guest_msg": "",
-          "text": "Hello Virgil! 😊 Standard check-in starts at 3:00 PM (15:00), but we are doing our best to have the apartment ready for you sooner. We will let you know as soon as the cleaning team finishes! If you arrive earlier after 11:00 AM, you are welcome to drop off your luggage inside the apartment, provided you leave the key back in the lockbox for the cleaners. Exact access instructions will be sent automatically today before check-in time. We look forward to welcoming you!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "02 Dec 2026 13:5",
-          "time": "13:59",
-          "is_today": false,
-          "guest": "Virgil Virgil-Andrei",
-          "guest_msg": "",
-          "text": "Hello Virgil! 😊 Standard check-in starts at 3:00 PM (15:00), but we will do our best to have the apartment ready for you sooner. We will let you know as soon as the cleaning team finishes! If you arrive earlier, you are welcome to drop off your luggage inside the apartment after 11:00 AM, provided you leave the key back in the lockbox for the cleaners. We look forward to welcoming you!",
-          "source": "5StarDesk"
-        }
-      ],
-      "mesaje_trimise_azi": 1
+      "mesaje_trimise_azi": 0
     },
     {
       "name": "Tonitza 11 A with terrace",
-      "tasks_today": 1,
-      "tasks_total": 1,
-      "manual_minutes": 3,
-      "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "12:43",
-      "status": "working",
-      "guest": "Bradley Cooper (Check-in azi)",
+      "tasks_today": 0,
+      "tasks_total": 0,
+      "manual_minutes": 0,
+      "last_action": "Monitorizează rezervările și mesajele noi",
+      "last_time": "Azi",
+      "status": "standby",
+      "guest": "Fără urgențe",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
         {
           "date": "2026-12-09 12:43",
           "time": "12:43",
-          "is_today": true,
+          "is_today": false,
           "guest": "Alex Brook",
           "guest_msg": "It wasn’t working when we left this morning at around 10am...",
           "text": "I am so sorry for the continued frustration and inconvenience with both the Wi-Fi and the oven, Alex! I have immediately notified our property manager right now with high priority, and he is checking on this urgently to get everything sorted out for you as quickly as possible. Thank you so much for your patience!",
@@ -1478,258 +1838,6 @@
           "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 1
-    },
-    {
-      "name": "Biserica Amzei 27",
-      "tasks_today": 0,
-      "tasks_total": 0,
-      "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
-      "guest": "Angelos Bekris (Check-in azi)",
-      "urgenta_azi": false,
-      "urgente_mesaje": [],
-      "mesaje_trimise": [
-        {
-          "date": "2026-12-06 19:57",
-          "time": "19:57",
-          "is_today": false,
-          "guest": "Stefan Stefanov",
-          "guest_msg": "Hi, is there something that i should do before my arrival?...",
-          "text": "Hi Stefan! 👋 No action is needed on your part right now. All exact check-in instructions, including self check-in details and access codes, will be sent to you automatically 1 day before your arrival. If you have any questions in the meantime, feel free to ask!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-06 17:25",
-          "time": "17:25",
-          "is_today": false,
-          "guest": "Calin Eremia",
-          "guest_msg": "Salut, nu am primit nimic pe mail.\nIar plata pentru city tax a fost facuta in ziua in care am parasi...",
-          "text": "Hi Calin! 👋 Thank you for letting us know and for confirming the city tax payment on Airbnb. There is no need to send the receipt via WhatsApp, as we can check the payment directly on our platform. Have a wonderful day, and safe travels! 🌟",
-          "source": "Agent AI"
-        },
-        {
-          "date": "03 Dec 2026 20:0",
-          "time": "20:05",
-          "is_today": false,
-          "guest": "Irina Purice",
-          "guest_msg": "",
-          "text": "Hello Irina! Yes, everything is all set and confirmed for your stay from December 17 to December 19 at Biserica Amzei 27. 😊\n\nIf you have any questions or need any assistance before your arrival, please feel free to let us know. We look forward to hosting you!",
-          "source": "5StarDesk"
-        }
-      ],
-      "mesaje_trimise_azi": 0
-    },
-    {
-      "name": "Campineanu22 B",
-      "tasks_today": 0,
-      "tasks_total": 0,
-      "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
-      "guest": "nelia boucheboura (Check-in azi)",
-      "urgenta_azi": false,
-      "urgente_mesaje": [],
-      "mesaje_trimise": [
-        {
-          "date": "2026-12-08 09:28",
-          "time": "09:28",
-          "is_today": false,
-          "guest": "Chloe Anderson",
-          "guest_msg": "Thankyou for the update. I wasn't quite prepared for Ronanian winter 😂....",
-          "text": "Hello Chloe! Haha, Romanian winters can definitely be quite chilly! ❄️ Our property manager is on top of the heating issue and will get back to you as soon as possible to make sure you are warm and comfortable. Let us know if you need anything else in the meantime!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 08:26",
-          "time": "08:26",
-          "is_today": false,
-          "guest": "Chloe Anderson",
-          "guest_msg": "Hi, I was wondering if the radiators work at all please? I have used the air con unit but its still ...",
-          "text": "Hello Chloe! I am very sorry to hear that the apartment is cold and the radiators are not working properly. I have just notified our property manager right now about this heating issue, and he is checking it immediately and will get back to you as quickly as possible to resolve it. Thank you for your patience!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-07 01:29",
-          "time": "01:29",
-          "is_today": false,
-          "guest": "Antonia Salvemini",
-          "guest_msg": "I'd like to request check-in at 18:00 - 19:00. Is this ok?...",
-          "text": "Hello Antonia! Yes, that is completely fine. You can check in anytime after 15:00 using our self check-in system. Exact access instructions will be sent to you automatically 1 day before your arrival. Have a wonderful trip!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "06 Dec 2026 11:1",
-          "time": "11:11",
-          "is_today": false,
-          "guest": "Flavio Capriati",
-          "guest_msg": "",
-          "text": "Good morning Flavio! Thank you for the update. Safe travels and we hope to host you again soon! Please remember to leave the keys back inside the keybox upon your departure. Have a wonderful trip back!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "05 Dec 2026 00:4",
-          "time": "00:43",
-          "is_today": false,
-          "guest": "nelia boucheboura",
-          "guest_msg": "",
-          "text": "Hello Nelia! 😊 Standard check-in starts at 3:00 PM (15:00). We will do our best to have the apartment ready before 3:00 PM and will let you know as soon as the cleaning team finishes! Also, if you arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment as long as you leave the key back in the lockbox for the cleaning team. Let us know if you have any other questions!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "04 Dec 2026 12:2",
-          "time": "12:26",
-          "is_today": false,
-          "guest": "Chloe Anderson",
-          "guest_msg": "",
-          "text": "Hello Chloe! For luggage storage on your check-out day, we recommend using Bounce Luggage Storage Bucharest, as they have secure locations across the city where you can store your bags comfortably until your evening flight! 🧳 Let us know if you need any other recommendations for your stay.",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "04 Dec 2026 12:0",
-          "time": "12:06",
-          "is_today": false,
-          "guest": "Chloe Anderson",
-          "guest_msg": "",
-          "text": "Hello Chloe! Thank you for following up. As standard check-out is at 11:00 AM to allow our cleaning team time to prepare the apartment, late check-out availability depends on the booking schedule for incoming guests on December 10th. I have bumped your request with our property manager and noted that you are willing to pay for a late check-out. We will get back to you with a confirmation as soon as the schedule for that day is finalized. Thank you for your patience!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "02 Dec 2026 22:5",
-          "time": "22:54",
-          "is_today": false,
-          "guest": "Giovanni Altieri",
-          "guest_msg": "",
-          "text": "You're very welcome, Giovanni! 😊 If you need anything else before your arrival, just let us know. Have a wonderful day!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "02 Dec 2026 22:4",
-          "time": "22:44",
-          "is_today": false,
-          "guest": "Giovanni Altieri",
-          "guest_msg": "",
-          "text": "Hello Giovanni! 👋 Regarding the city tax (tourist tax), according to local regulations it is 10 RON per person per night. Since your reservation is on Booking.com, you can pay this easily via bank transfer, Revolut, Wise, or PayPal. Would you prefer a bank transfer or another payment method, and I will gladly provide you with the exact details? Let us know!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "02 Dec 2026 22:3",
-          "time": "22:34",
-          "is_today": false,
-          "guest": "Giovanni Altieri",
-          "guest_msg": "",
-          "text": "Hello Giovanni! 👋 Standard check-in starts at 3:00 PM (15:00). However, since your check-in date is coming up, we will do our best to have the apartment ready before 3:00 PM and will notify you as soon as the cleaning team finishes! If you arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment while cleaning is in progress, provided you leave the key back in the lockbox for the cleaning team. Let us know if you need anything else! 🧳✨",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "02 Dec 2026 20:5",
-          "time": "20:53",
-          "is_today": false,
-          "guest": "Vascauteanu Nicoleta",
-          "guest_msg": "",
-          "text": "Hello Vascauteanu! 👋 Yes, checking in between 18:00 and 19:00 is completely fine. Our self check-in allows you to arrive anytime after 15:00 at your convenience. All exact access instructions and details will be sent to you automatically 1 day before your arrival. Let us know if you need anything else!",
-          "source": "5StarDesk"
-        }
-      ],
-      "mesaje_trimise_azi": 0
-    },
-    {
-      "name": "Old Town Victoriei 25",
-      "tasks_today": 0,
-      "tasks_total": 0,
-      "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
-      "guest": "Metaxia Kirpitzi (Check-out azi)",
-      "urgenta_azi": false,
-      "urgente_mesaje": [],
-      "mesaje_trimise": [
-        {
-          "date": "2026-12-08 01:55",
-          "time": "01:55",
-          "is_today": false,
-          "guest": "Lucrezia Caliccia",
-          "guest_msg": "I'd like to request check-in at 10:00 - 11:00. Is this ok?...",
-          "text": "Hello Lucrezia! ☀️ Standard check-in starts at 3:00 PM (15:00), but if you arrive between 10:00 and 11:00 AM, you are welcome to drop off your luggage inside the apartment once the previous guests check out at 11:00 AM, provided you leave the key back in the lockbox for our cleaning team. We will do our absolute best to have the apartment ready for you as early as possible, and we'll let you know the moment cleaning is finished! Let me know if you need anything else! 😊",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 00:43",
-          "time": "00:43",
-          "is_today": false,
-          "guest": "Hugo Lahoz Tejero",
-          "guest_msg": "I'd like to request check-in at 15:00 - 16:00. Is this ok?...",
-          "text": "Hello Hugo! 👋 Yes, that is totally fine. Standard check-in starts at 15:00, so you can easily arrive anytime between 15:00 and 16:00 (or later) via self check-in. All the exact access instructions and key details will be sent to you automatically 1 day before your arrival. Let me know if you need anything else! 🏙️",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-07 13:56",
-          "time": "13:56",
-          "is_today": false,
-          "guest": "Lucrezia Caliccia",
-          "guest_msg": "mi arriveranno per mail o qui tramite app booking? poi c'è la possibilita di lasciare i bagagli all'...",
-          "text": "Hello Lucrezia! ☀️ All check-in instructions and access details are sent automatically via the Booking.com messaging app 1 day before your arrival. Regarding your luggage, since your check-in is on December 11, you are welcome to drop off your bags inside the apartment after 11:00 AM once the previous guests check out, on the strict condition that you place the key back inside the lockbox immediately after leaving them so our cleaning team can access the apartment. We will also let you know as soon as the cleaning is finished and the apartment is ready for you! Let me know if you need anything else! 😊",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-07 13:46",
-          "time": "13:46",
-          "is_today": false,
-          "guest": "Lucrezia Caliccia",
-          "guest_msg": "buongiorno! per il check in come funziona?...",
-          "text": "Hello Lucrezia! ☀️ Standard check-in starts at 15:00 (3:00 PM) and you can check in easily anytime after that using our self check-in system. Please note that all exact check-in instructions and access details are sent automatically via a dedicated message 1 day before your arrival. Let me know if you have any other questions! 😊",
-          "source": "Agent AI"
-        },
-        {
-          "date": "05 Dec 2026 04:0",
-          "time": "04:05",
-          "is_today": false,
-          "guest": "Gabriel Pasitoniu",
-          "guest_msg": "",
-          "text": "Thank you very much, Gabriel! We have noted your payment. If you have any questions or need further assistance before your arrival, please don't hesitate to reach out!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "05 Dec 2026 03:4",
-          "time": "03:45",
-          "is_today": false,
-          "guest": "Gabriel Pasitoniu",
-          "guest_msg": "",
-          "text": "Hello Gabriel! Here are the Wise details for the city tax payment:\n\n• Wise tag: @alexandrup80\n• Payment link: https://wise.com/pay/me/alexandrup80\n\nPlease let us know once completed. Thank you!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "05 Dec 2026 03:3",
-          "time": "03:35",
-          "is_today": false,
-          "guest": "Gabriel Pasitoniu",
-          "guest_msg": "",
-          "text": "Hello Gabriel! For the city tax, unfortunately we cannot accept cash payments inside the apartment as our payments are handled digitally. Since your reservation is on Booking.com, you can easily pay via bank transfer in EUR, Revolut, Wise, or PayPal. Would you prefer us to send you the details for one of these payment methods?",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "04 Dec 2026 11:1",
-          "time": "11:14",
-          "is_today": false,
-          "guest": "Katharina Grin",
-          "guest_msg": "",
-          "text": "Hello Katharina! 😊 That's no problem at all. You can easily check in anytime after 15:00 using our self check-in system. All the exact access instructions and key details will be sent to you automatically 1 day before your arrival. Have a wonderful trip, and we look forward to hosting you!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "03 Dec 2026 18:3",
-          "time": "18:34",
-          "is_today": false,
-          "guest": "Amalia Andreea Barcan",
-          "guest_msg": "",
-          "text": "Good evening, Amalia! Thank you for letting us know. Safe travels! As you leave, please kindly remember to place the keys back inside the lockbox and scramble the code. Regarding the city tax, since your reservation is through Airbnb, we will send you the payment request directly via the Airbnb Resolution Center. Have a wonderful rest of your evening!",
-          "source": "5StarDesk"
-        }
-      ],
       "mesaje_trimise_azi": 0
     }
   ],
@@ -1755,7 +1863,7 @@
     {
       "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1836073849775787649",
       "guest": "Laura",
-      "apartment": "Magheru 29C -2BR",
+      "apartment": "Kogalniceanu 9 -1BR",
       "keyword": "no water",
       "reason": "Cuvânt de risc 'no water' detectat în conversația cu Laura.",
       "date": "2026-12-09 20:02",
@@ -1782,7 +1890,7 @@
     {
       "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1831772631591108700",
       "guest": "Alexia-Maria",
-      "apartment": "",
+      "apartment": "Biserica Amzei 27",
       "keyword": "problem",
       "reason": "Cuvânt de risc 'problem' detectat în conversația cu Alexia-Maria.",
       "date": "2026-12-07 20:07",
@@ -1791,7 +1899,7 @@
     {
       "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1831729433135060428",
       "guest": "Andrea",
-      "apartment": "Magheru 29B -2BR",
+      "apartment": "Campineanu22 B",
       "keyword": "mess",
       "reason": "Cuvânt de risc 'mess' detectat în conversația cu Andrea.",
       "date": "2026-12-04 20:05",
@@ -1800,23 +1908,21 @@
     {
       "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1829589047961620869",
       "guest": "Matthew",
-      "apartment": "",
+      "apartment": "Campineanu22 A",
       "keyword": "problem",
       "reason": "Cuvânt de risc 'problem' detectat în conversația cu Matthew.",
       "date": "2026-12-02 20:05",
       "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1829589047961620869"
-    },
-    {
-      "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1823078686513699595",
-      "guest": "Michelina",
-      "apartment": "",
-      "keyword": "smoking",
-      "reason": "Cuvânt de risc 'smoking' detectat în conversația cu Michelina.",
-      "date": "2026-11-24 20:09",
-      "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1823078686513699595"
     }
   ],
   "feed": [
+    {
+      "time": "23:59",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-09 23:59:07,374 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
     {
       "time": "23:48",
       "icon": "🔄",
@@ -1865,17 +1971,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-09 22:46:38,742 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "22:36",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-09 22:36:17,838 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
-      "type": "success"
     }
   ],
-  "raw_logs": "- **Revolut tag:** @alexpricop\n- **Wise tag:** @alexandrup80 (or payment link: https://wise.com/pay/me/alexandrup80)\n- **Bank account (EUR IBAN):** RO40REVO0000107967693391 (Account holder: Alexandru-Mihai Pricop)\nPlease let us know which option you prefer or have used, and kindly include your name or reservation dates in the payment reference. Thank you so much! 🌟\"\n2026-12-09 22:15:21,992 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-09 22:25:41,422 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 22:25:41,640 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-09 22:25:41,672 [INFO] 🧠 Mesaj NOU #27425 (2 lipite) de la Oaspete #106962 (Apartament UrbanNest): \"PayPal will work just fine Alex, thank you. How much do I owe you? | 10 Ron per person, per night. I...\"\n2026-12-09 22:25:41,673 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 22:25:41,673 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 22:25:42,830 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 22:25:43,372 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #106962 (Apartament UrbanNest)]: \"Hello Oaspete! Thank you for letting us know. Yes, exactly—it is for 1 night. The city tax is 10 RON per person per night. You can send the payment directly via our PayPal link: https://www.paypal.me/pricopalexandrumihai. Please make sure to include your name or reservation dates in the payment reference. Thank you so much! 🌟\"\n2026-12-09 22:25:43,374 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-09 22:36:03,042 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 22:36:03,248 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-09 22:36:03,281 [INFO] 🧠 Mesaj NOU #27427 (1 lipite) de la Oaspete #106962 (Apartament UrbanNest): \"All done through Revolut. PayPal was giving me issues. We should be all set. Thank you again for hos...\"\n2026-12-09 22:36:03,281 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 22:36:03,281 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 22:36:17,260 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 22:36:17,835 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #106962 (Apartament UrbanNest)]: \"Thank you so much, Oaspete! We have received your payment confirmation via Revolut. It was a pleasure hosting you, and we hope you enjoyed your stay with UrbanNest Bucharest. We look forward to welcoming you back soon! 🌟\"\n2026-12-09 22:36:17,838 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-09 22:46:38,536 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 22:46:38,742 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 22:56:58,666 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 22:56:58,877 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 23:07:19,173 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 23:07:19,395 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 23:17:42,418 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 23:17:42,882 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 23:28:06,307 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 23:28:06,537 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 23:38:26,057 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 23:38:27,146 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 23:48:47,253 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 23:48:47,467 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-09 23:58:49",
+  "raw_logs": "- **Bank account (EUR IBAN):** RO40REVO0000107967693391 (Account holder: Alexandru-Mihai Pricop)\nPlease let us know which option you prefer or have used, and kindly include your name or reservation dates in the payment reference. Thank you so much! 🌟\"\n2026-12-09 22:15:21,992 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-09 22:25:41,422 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 22:25:41,640 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-09 22:25:41,672 [INFO] 🧠 Mesaj NOU #27425 (2 lipite) de la Oaspete #106962 (Apartament UrbanNest): \"PayPal will work just fine Alex, thank you. How much do I owe you? | 10 Ron per person, per night. I...\"\n2026-12-09 22:25:41,673 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 22:25:41,673 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 22:25:42,830 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 22:25:43,372 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #106962 (Apartament UrbanNest)]: \"Hello Oaspete! Thank you for letting us know. Yes, exactly—it is for 1 night. The city tax is 10 RON per person per night. You can send the payment directly via our PayPal link: https://www.paypal.me/pricopalexandrumihai. Please make sure to include your name or reservation dates in the payment reference. Thank you so much! 🌟\"\n2026-12-09 22:25:43,374 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-09 22:36:03,042 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 22:36:03,248 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-09 22:36:03,281 [INFO] 🧠 Mesaj NOU #27427 (1 lipite) de la Oaspete #106962 (Apartament UrbanNest): \"All done through Revolut. PayPal was giving me issues. We should be all set. Thank you again for hos...\"\n2026-12-09 22:36:03,281 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 22:36:03,281 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 22:36:17,260 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 22:36:17,835 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #106962 (Apartament UrbanNest)]: \"Thank you so much, Oaspete! We have received your payment confirmation via Revolut. It was a pleasure hosting you, and we hope you enjoyed your stay with UrbanNest Bucharest. We look forward to welcoming you back soon! 🌟\"\n2026-12-09 22:36:17,838 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-09 22:46:38,536 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 22:46:38,742 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 22:56:58,666 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 22:56:58,877 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 23:07:19,173 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 23:07:19,395 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 23:17:42,418 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 23:17:42,882 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 23:28:06,307 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 23:28:06,537 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 23:38:26,057 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 23:38:27,146 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 23:48:47,253 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 23:48:47,467 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 23:59:07,151 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 23:59:07,374 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0",
+  "last_cloud_sync": "2026-12-10 00:09:09",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
