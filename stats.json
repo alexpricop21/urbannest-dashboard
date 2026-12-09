@@ -1,11 +1,11 @@
 {
-  "updated_at": "19:28:41",
+  "updated_at": "19:39:03",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 20,
-    "time_saved_str": "57 min",
-    "actions_today": 19,
-    "last_check": "19:28"
+    "time_saved_str": "1h 0m",
+    "actions_today": 20,
+    "last_check": "19:39"
   },
   "core_agents": [
     {
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "16 răspunsuri azi",
+      "worked_today": "17 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "20 mesaje"
+      "metric_value": "22 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "5 alerte azi",
+      "worked_today": "6 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -963,9 +963,9 @@
     },
     {
       "name": "Rigas29 2BR",
-      "tasks_today": 1,
-      "tasks_total": 1,
-      "manual_minutes": 3,
+      "tasks_today": 2,
+      "tasks_total": 2,
+      "manual_minutes": 6,
       "last_action": "Check-out înregistrat la ora 11:00 + Sync Tabel",
       "last_time": "19:18",
       "status": "working",
@@ -1335,13 +1335,22 @@
       "tasks_today": 0,
       "tasks_total": 0,
       "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
+      "last_action": "A analizat mesajul oaspetelui",
+      "last_time": "19:25",
+      "status": "working",
       "guest": "Jenny Neville (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-09 19:29",
+          "time": "19:29",
+          "is_today": true,
+          "guest": "Elly Gulu",
+          "guest_msg": "Bună seara îmi puteți da vă rog numărul de telefon căci nu mă descurc\n Mesaj tradus: Good evening. ...",
+          "text": "Hello Elly! 😊 I am so sorry you are having trouble! For any urgent assistance, you can call our manager Alexandru Pricop directly at +40 746 977 387 right now, and he will guide you immediately. I have also alerted him right now!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-08 18:19",
           "time": "18:19",
@@ -1469,7 +1478,7 @@
           "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 0
+      "mesaje_trimise_azi": 1
     },
     {
       "name": "Campineanu22 B",
@@ -1917,6 +1926,27 @@
   ],
   "feed": [
     {
+      "time": "19:29",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-09 19:29:01,980 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "19:29",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-09 19:29:01,719 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Elly Gulu (Campineanu22 A)]: \"Hello Elly! 😊 I am so sorr",
+      "type": "success"
+    },
+    {
+      "time": "19:28",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-09 19:28:59,820 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "19:18",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1950,31 +1980,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-09 18:57:55,207 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
       "type": "success"
-    },
-    {
-      "time": "18:57",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-09 18:57:55,204 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Aybike Hazan Gur (Kogalniceanu 9 -1BR)]: \"I am so sorry ",
-      "type": "success"
-    },
-    {
-      "time": "18:57",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-09 18:57:53,016 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "18:47",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-09 18:47:32,889 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-09 18:26:51,190 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-09 18:26:51,190 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #27383: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}\n2026-12-09 18:37:10,642 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 18:37:10,880 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-09 18:37:10,911 [INFO] 🧠 Mesaj NOU #27383 (1 lipite) de la Charbel Turk (Kogalniceanu 9 -1BR): \"Helloo\nHow are you ?\nThank you for all your beautiful messages!\nI have already paid the taxes\nAnd to...\"\n2026-12-09 18:37:10,912 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 18:37:10,912 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:37:11,987 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 18:37:12,778 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Charbel Turk (Kogalniceanu 9 -1BR)]: \"Hello Charbel! 👋 Thank you so much for the kind words! We are glad to hear the city taxes are settled. We have noted that you will be checking out tomorrow at 11:00 AM. When leaving, please don't forget to place the keys back inside the lockbox and scramble the code. We hope you had a wonderful stay with us at UrbanNest Bucharest, and we wish you a safe and pleasant journey home! ✈️\"\n2026-12-09 18:37:13,439 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-09 18:47:32,721 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 18:47:32,889 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0\n2026-12-09 18:57:52,838 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 18:57:53,016 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-09 18:57:53,048 [INFO] 🧠 Mesaj NOU #27390 (1 lipite) de la Aybike Hazan Gur (Kogalniceanu 9 -1BR): \"Ödemeyi yapmaya calısıyorum fakat onaylanmıyor hata oluştu diyor\nMesaj tradus: I'm trying to make ...\"\n2026-12-09 18:57:53,048 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 18:57:53,049 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:57:54,592 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 18:57:55,204 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Aybike Hazan Gur (Kogalniceanu 9 -1BR)]: \"I am so sorry to hear that you are experiencing an issue with the payment on Airbnb, Aybike! Since your booking is through Airbnb, could you please try using a different card or refreshing the page? If the error persists, we kindly recommend reaching out directly to Airbnb Support, as all payments and resolution center transactions for your reservation are processed securely on their platform. Let us know if you need any further assistance!\"\n2026-12-09 18:57:55,207 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-09 19:08:18,413 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 19:08:18,608 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0\n2026-12-09 19:18:37,839 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 19:18:38,064 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-09 19:18:38,102 [INFO] 🧠 Mesaj NOU #27394 (1 lipite) de la Angelo Calcagno (Rigas29 -2BR): \"Buonasera allora domani lasceremo l'appartamento alle ore 11 e metterò i soldi nella cucina...\"\n2026-12-09 19:18:38,103 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 19:18:38,103 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 19:18:39,078 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 19:18:39,670 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angelo Calcagno (Rigas29 -2BR)]: \"Good evening Angelo! Thank you for letting us know. Have a wonderful departure tomorrow by 11:00 AM, and please remember to place the keys back inside the lockbox and scramble the code when you leave. Safe travels home, and we hope to host you again soon! ✈️\"\n2026-12-09 19:18:40,228 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
-  "last_cloud_sync": "2026-12-09 19:28:41",
+  "raw_logs": "2026-12-09 18:37:10,912 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 18:37:10,912 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:37:11,987 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 18:37:12,778 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Charbel Turk (Kogalniceanu 9 -1BR)]: \"Hello Charbel! 👋 Thank you so much for the kind words! We are glad to hear the city taxes are settled. We have noted that you will be checking out tomorrow at 11:00 AM. When leaving, please don't forget to place the keys back inside the lockbox and scramble the code. We hope you had a wonderful stay with us at UrbanNest Bucharest, and we wish you a safe and pleasant journey home! ✈️\"\n2026-12-09 18:37:13,439 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-09 18:47:32,721 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 18:47:32,889 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0\n2026-12-09 18:57:52,838 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 18:57:53,016 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-09 18:57:53,048 [INFO] 🧠 Mesaj NOU #27390 (1 lipite) de la Aybike Hazan Gur (Kogalniceanu 9 -1BR): \"Ödemeyi yapmaya calısıyorum fakat onaylanmıyor hata oluştu diyor\nMesaj tradus: I'm trying to make ...\"\n2026-12-09 18:57:53,048 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 18:57:53,049 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:57:54,592 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 18:57:55,204 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Aybike Hazan Gur (Kogalniceanu 9 -1BR)]: \"I am so sorry to hear that you are experiencing an issue with the payment on Airbnb, Aybike! Since your booking is through Airbnb, could you please try using a different card or refreshing the page? If the error persists, we kindly recommend reaching out directly to Airbnb Support, as all payments and resolution center transactions for your reservation are processed securely on their platform. Let us know if you need any further assistance!\"\n2026-12-09 18:57:55,207 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-09 19:08:18,413 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 19:08:18,608 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0\n2026-12-09 19:18:37,839 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 19:18:38,064 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-09 19:18:38,102 [INFO] 🧠 Mesaj NOU #27394 (1 lipite) de la Angelo Calcagno (Rigas29 -2BR): \"Buonasera allora domani lasceremo l'appartamento alle ore 11 e metterò i soldi nella cucina...\"\n2026-12-09 19:18:38,103 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 19:18:38,103 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 19:18:39,078 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 19:18:39,670 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angelo Calcagno (Rigas29 -2BR)]: \"Good evening Angelo! Thank you for letting us know. Have a wonderful departure tomorrow by 11:00 AM, and please remember to place the keys back inside the lockbox and scramble the code when you leave. Safe travels home, and we hope to host you again soon! ✈️\"\n2026-12-09 19:18:40,228 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-09 19:28:59,655 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 19:28:59,820 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-09 19:28:59,853 [INFO] 🧠 Mesaj NOU #27397 (2 lipite) de la Elly Gulu (Campineanu22 A): \"Bună seara îmi puteți da vă rog numărul de telefon căci nu mă descurc\nMesaj tradus: Good evening. ...\"\n2026-12-09 19:28:59,854 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 19:28:59,854 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 19:29:00,934 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 19:29:01,719 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Elly Gulu (Campineanu22 A)]: \"Hello Elly! 😊 I am so sorry you are having trouble! For any urgent assistance, you can call our manager Alexandru Pricop directly at +40 746 977 387 right now, and he will guide you immediately. I have also alerted him right now!\"\n2026-12-09 19:29:01,980 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+  "last_cloud_sync": "2026-12-09 19:39:03",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
