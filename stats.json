@@ -1,11 +1,11 @@
 {
-  "updated_at": "22:25:23",
+  "updated_at": "22:35:44",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 20,
-    "time_saved_str": "1h 24m",
-    "actions_today": 28,
-    "last_check": "22:25"
+    "time_saved_str": "1h 27m",
+    "actions_today": 29,
+    "last_check": "22:35"
   },
   "core_agents": [
     {
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "23 răspunsuri azi",
+      "worked_today": "24 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "35 mesaje"
+      "metric_value": "37 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "11 alerte azi",
+      "worked_today": "12 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -513,11 +513,11 @@
     },
     {
       "name": "Magheru 29A 2BR",
-      "tasks_today": 2,
-      "tasks_total": 2,
-      "manual_minutes": 6,
+      "tasks_today": 3,
+      "tasks_total": 3,
+      "manual_minutes": 9,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "22:13",
+      "last_time": "22:25",
       "status": "working",
       "guest": "Mert Can",
       "urgenta_azi": false,
@@ -540,6 +540,15 @@
           "guest_msg": "Hallo eine kleine Info,\n\nWir sind nur noch  zwei Personen\n Mesaj tradus: Hi, just a quick update:\n...",
           "text": "Hi Mert! Thank you for the update. I have noted that there will be 2 guests staying in the apartment. Please let me know if you need anything else before your arrival!",
           "source": "Agent AI"
+        },
+        {
+          "date": "09 Dec 2026 22:1",
+          "time": "22:15",
+          "is_today": true,
+          "guest": "Andrei Vornicu",
+          "guest_msg": "",
+          "text": "Hello Oaspete! Thank you for letting us know. Since this is a Booking.com reservation, you can easily pay using one of the following methods:\n\n- **PayPal:** https://www.paypal.me/pricopalexandrumihai\n- **Revolut tag:** @alexpricop\n- **Wise tag:** @alexandrup80 (or payment link: https://wise.com/pay/me/alexandrup80)\n- **Bank account (EUR IBAN):** RO40REVO0000107967693391 (Account holder: Alexandru-Mihai Pricop)\n\nPlease let us know which option you prefer or have used, and kindly include your name or reservation dates in the payment reference. Thank you so much! 🌟",
+          "source": "5StarDesk"
         },
         {
           "date": "2026-12-08 10:52",
@@ -614,15 +623,6 @@
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-06 13:13",
-          "time": "13:13",
-          "is_today": false,
-          "guest": "Elena Roxana",
-          "guest_msg": "Bună, imediat mă ocup\n Mesaj tradus: Hi, I'll take care of it right away....",
-          "text": "Thank you, Elena! Have a great day ahead! 😊",
-          "source": "Agent AI"
-        },
-        {
           "date": "07 Dec 2026 22:4",
           "time": "22:49",
           "is_today": false,
@@ -653,13 +653,13 @@
           "date": "06 Dec 2026 13:1",
           "time": "13:13",
           "is_today": false,
-          "guest": "Michele Salvatori",
+          "guest": "Elena Roxana",
           "guest_msg": "",
-          "text": "Dear Oaspete, I am so sorry to hear that you experienced issues with the hot water during your stay. Thank you for letting us know, and I have immediately informed the manager about this. He will review this and get back to you as soon as possible. Thank you for your patience and understanding.",
+          "text": "Thank you, Elena! Have a great day ahead! 😊",
           "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 2
+      "mesaje_trimise_azi": 3
     },
     {
       "name": "Magheru 29B 2BR",
@@ -1926,6 +1926,27 @@
   ],
   "feed": [
     {
+      "time": "22:25",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-09 22:25:43,374 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "22:25",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-09 22:25:43,372 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #106962 (Apartament UrbanNest)]: \"Hello Oaspete!",
+      "type": "success"
+    },
+    {
+      "time": "22:25",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-09 22:25:41,640 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "22:15",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1959,31 +1980,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-09 21:54:36,955 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "21:44",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-09 21:44:17,066 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"You ar",
-      "type": "success"
-    },
-    {
-      "time": "21:44",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-09 21:44:15,278 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "21:33",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-09 21:33:55,622 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-09 21:23:23,840 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 21:23:24,031 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 21:33:43,459 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 21:33:43,682 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-09 21:33:43,715 [INFO] 🧠 Mesaj NOU #27413 (1 lipite) de la George Tsabikos Makris (Old Town Tonitza 11 B): \"Σας ευχαριστώ συγνώμη κιόλας που σου στέλνω συνέχεια αλλα αυτό με το ασανσέρ αν ειναι και αυριονολη ...\"\n2026-12-09 21:33:43,716 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 21:33:43,716 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 21:33:54,684 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 21:33:55,363 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Hello George! Please do not apologize at all, you are completely right to be concerned, especially with your wife being pregnant. I fully understand how difficult this is for you. I have just alerted our property manager right now with this urgent follow-up, and he is pushing the building administration and technical team as hard as possible to get the elevator fixed immediately. We will keep you updated right away with any new information!\"\n2026-12-09 21:33:55,622 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-09 21:44:15,076 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 21:44:15,278 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-09 21:44:15,310 [INFO] 🧠 Mesaj NOU #27415 (1 lipite) de la George Tsabikos Makris (Old Town Tonitza 11 B): \"Σας ευχαριστώ\nMesaj tradus: Thank you...\"\n2026-12-09 21:44:15,311 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 21:44:15,311 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 21:44:16,505 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 21:44:17,066 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"You are very welcome, George! Please rest assured that our property manager is closely following up with the building administration and technical team regarding the elevator, and we will update you as soon as we have any news. Wishing your wife all the best, and please let us know if you need anything else in the meantime! 🙏\"\n2026-12-09 21:54:36,701 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 21:54:36,955 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 22:04:56,215 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 22:04:56,424 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 22:15:17,078 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 22:15:17,322 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-09 22:15:17,356 [INFO] 🧠 Mesaj NOU #27422 (1 lipite) de la Oaspete #106962 (Apartament UrbanNest): \"Hi Alexandru, I didn’t get the payment request yet. Is there another way I can pay you?...\"\n2026-12-09 22:15:17,356 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 22:15:17,357 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 22:15:21,171 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 22:15:21,988 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #106962 (Apartament UrbanNest)]: \"Hello Oaspete! Thank you for letting us know. Since this is a Booking.com reservation, you can easily pay using one of the following methods:\n- **PayPal:** https://www.paypal.me/pricopalexandrumihai\n- **Revolut tag:** @alexpricop\n- **Wise tag:** @alexandrup80 (or payment link: https://wise.com/pay/me/alexandrup80)\n- **Bank account (EUR IBAN):** RO40REVO0000107967693391 (Account holder: Alexandru-Mihai Pricop)\nPlease let us know which option you prefer or have used, and kindly include your name or reservation dates in the payment reference. Thank you so much! 🌟\"\n2026-12-09 22:15:21,992 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
-  "last_cloud_sync": "2026-12-09 22:25:23",
+  "raw_logs": "2026-12-09 21:33:55,363 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Hello George! Please do not apologize at all, you are completely right to be concerned, especially with your wife being pregnant. I fully understand how difficult this is for you. I have just alerted our property manager right now with this urgent follow-up, and he is pushing the building administration and technical team as hard as possible to get the elevator fixed immediately. We will keep you updated right away with any new information!\"\n2026-12-09 21:33:55,622 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-09 21:44:15,076 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 21:44:15,278 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-09 21:44:15,310 [INFO] 🧠 Mesaj NOU #27415 (1 lipite) de la George Tsabikos Makris (Old Town Tonitza 11 B): \"Σας ευχαριστώ\nMesaj tradus: Thank you...\"\n2026-12-09 21:44:15,311 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 21:44:15,311 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 21:44:16,505 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 21:44:17,066 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"You are very welcome, George! Please rest assured that our property manager is closely following up with the building administration and technical team regarding the elevator, and we will update you as soon as we have any news. Wishing your wife all the best, and please let us know if you need anything else in the meantime! 🙏\"\n2026-12-09 21:54:36,701 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 21:54:36,955 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 22:04:56,215 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 22:04:56,424 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-09 22:15:17,078 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 22:15:17,322 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-09 22:15:17,356 [INFO] 🧠 Mesaj NOU #27422 (1 lipite) de la Oaspete #106962 (Apartament UrbanNest): \"Hi Alexandru, I didn’t get the payment request yet. Is there another way I can pay you?...\"\n2026-12-09 22:15:17,356 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 22:15:17,357 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 22:15:21,171 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 22:15:21,988 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #106962 (Apartament UrbanNest)]: \"Hello Oaspete! Thank you for letting us know. Since this is a Booking.com reservation, you can easily pay using one of the following methods:\n- **PayPal:** https://www.paypal.me/pricopalexandrumihai\n- **Revolut tag:** @alexpricop\n- **Wise tag:** @alexandrup80 (or payment link: https://wise.com/pay/me/alexandrup80)\n- **Bank account (EUR IBAN):** RO40REVO0000107967693391 (Account holder: Alexandru-Mihai Pricop)\nPlease let us know which option you prefer or have used, and kindly include your name or reservation dates in the payment reference. Thank you so much! 🌟\"\n2026-12-09 22:15:21,992 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-09 22:25:41,422 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 22:25:41,640 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-09 22:25:41,672 [INFO] 🧠 Mesaj NOU #27425 (2 lipite) de la Oaspete #106962 (Apartament UrbanNest): \"PayPal will work just fine Alex, thank you. How much do I owe you? | 10 Ron per person, per night. I...\"\n2026-12-09 22:25:41,673 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 22:25:41,673 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 22:25:42,830 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 22:25:43,372 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #106962 (Apartament UrbanNest)]: \"Hello Oaspete! Thank you for letting us know. Yes, exactly—it is for 1 night. The city tax is 10 RON per person per night. You can send the payment directly via our PayPal link: https://www.paypal.me/pricopalexandrumihai. Please make sure to include your name or reservation dates in the payment reference. Thank you so much! 🌟\"\n2026-12-09 22:25:43,374 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+  "last_cloud_sync": "2026-12-09 22:35:45",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
