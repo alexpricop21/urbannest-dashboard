@@ -1,11 +1,11 @@
 {
-  "updated_at": "19:07:57",
+  "updated_at": "19:18:20",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 20,
-    "time_saved_str": "51 min",
-    "actions_today": 17,
-    "last_check": "19:07"
+    "time_saved_str": "54 min",
+    "actions_today": 18,
+    "last_check": "19:18"
   },
   "core_agents": [
     {
@@ -24,7 +24,7 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "15 răspunsuri azi",
+      "worked_today": "16 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
       "metric_value": "19 mesaje"
     },
@@ -213,9 +213,9 @@
     },
     {
       "name": "Kogalniceanu 9 1BR",
-      "tasks_today": 2,
-      "tasks_total": 2,
-      "manual_minutes": 6,
+      "tasks_today": 3,
+      "tasks_total": 3,
+      "manual_minutes": 9,
       "last_action": "Check-out înregistrat la ora 11:00 + Sync Tabel",
       "last_time": "18:37",
       "status": "working",
@@ -1917,6 +1917,13 @@
   ],
   "feed": [
     {
+      "time": "19:08",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-09 19:08:18,608 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
+    {
       "time": "18:57",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1964,17 +1971,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-09 18:37:10,880 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1",
       "type": "info"
-    },
-    {
-      "time": "18:26",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-09 18:26:51,190 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': ",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-09 18:26:31,830 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:26:31,923 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-09 18:26:31,924 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-09 18:26:31,924 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-09 18:26:31,925 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:26:32,022 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-09 18:26:32,023 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-09 18:26:32,023 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-09 18:26:32,023 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:26:51,189 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-09 18:26:51,190 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-09 18:26:51,190 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #27383: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}\n2026-12-09 18:37:10,642 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 18:37:10,880 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-09 18:37:10,911 [INFO] 🧠 Mesaj NOU #27383 (1 lipite) de la Charbel Turk (Kogalniceanu 9 -1BR): \"Helloo\nHow are you ?\nThank you for all your beautiful messages!\nI have already paid the taxes\nAnd to...\"\n2026-12-09 18:37:10,912 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 18:37:10,912 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:37:11,987 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 18:37:12,778 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Charbel Turk (Kogalniceanu 9 -1BR)]: \"Hello Charbel! 👋 Thank you so much for the kind words! We are glad to hear the city taxes are settled. We have noted that you will be checking out tomorrow at 11:00 AM. When leaving, please don't forget to place the keys back inside the lockbox and scramble the code. We hope you had a wonderful stay with us at UrbanNest Bucharest, and we wish you a safe and pleasant journey home! ✈️\"\n2026-12-09 18:37:13,439 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-09 18:47:32,721 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 18:47:32,889 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0\n2026-12-09 18:57:52,838 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 18:57:53,016 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-09 18:57:53,048 [INFO] 🧠 Mesaj NOU #27390 (1 lipite) de la Aybike Hazan Gur (Kogalniceanu 9 -1BR): \"Ödemeyi yapmaya calısıyorum fakat onaylanmıyor hata oluştu diyor\nMesaj tradus: I'm trying to make ...\"\n2026-12-09 18:57:53,048 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 18:57:53,049 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:57:54,592 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 18:57:55,204 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Aybike Hazan Gur (Kogalniceanu 9 -1BR)]: \"I am so sorry to hear that you are experiencing an issue with the payment on Airbnb, Aybike! Since your booking is through Airbnb, could you please try using a different card or refreshing the page? If the error persists, we kindly recommend reaching out directly to Airbnb Support, as all payments and resolution center transactions for your reservation are processed securely on their platform. Let us know if you need any further assistance!\"\n2026-12-09 18:57:55,207 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
-  "last_cloud_sync": "2026-12-09 19:07:57",
+  "raw_logs": "2026-12-09 18:26:31,924 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-09 18:26:31,924 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-09 18:26:31,925 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:26:32,022 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-09 18:26:32,023 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-09 18:26:32,023 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-09 18:26:32,023 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:26:51,189 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-09 18:26:51,190 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-09 18:26:51,190 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #27383: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}\n2026-12-09 18:37:10,642 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 18:37:10,880 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-09 18:37:10,911 [INFO] 🧠 Mesaj NOU #27383 (1 lipite) de la Charbel Turk (Kogalniceanu 9 -1BR): \"Helloo\nHow are you ?\nThank you for all your beautiful messages!\nI have already paid the taxes\nAnd to...\"\n2026-12-09 18:37:10,912 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 18:37:10,912 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:37:11,987 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 18:37:12,778 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Charbel Turk (Kogalniceanu 9 -1BR)]: \"Hello Charbel! 👋 Thank you so much for the kind words! We are glad to hear the city taxes are settled. We have noted that you will be checking out tomorrow at 11:00 AM. When leaving, please don't forget to place the keys back inside the lockbox and scramble the code. We hope you had a wonderful stay with us at UrbanNest Bucharest, and we wish you a safe and pleasant journey home! ✈️\"\n2026-12-09 18:37:13,439 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-09 18:47:32,721 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 18:47:32,889 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0\n2026-12-09 18:57:52,838 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 18:57:53,016 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-09 18:57:53,048 [INFO] 🧠 Mesaj NOU #27390 (1 lipite) de la Aybike Hazan Gur (Kogalniceanu 9 -1BR): \"Ödemeyi yapmaya calısıyorum fakat onaylanmıyor hata oluştu diyor\nMesaj tradus: I'm trying to make ...\"\n2026-12-09 18:57:53,048 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-09 18:57:53,049 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-09 18:57:54,592 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-09 18:57:55,204 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Aybike Hazan Gur (Kogalniceanu 9 -1BR)]: \"I am so sorry to hear that you are experiencing an issue with the payment on Airbnb, Aybike! Since your booking is through Airbnb, could you please try using a different card or refreshing the page? If the error persists, we kindly recommend reaching out directly to Airbnb Support, as all payments and resolution center transactions for your reservation are processed securely on their platform. Let us know if you need any further assistance!\"\n2026-12-09 18:57:55,207 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-09 19:08:18,413 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-09 19:08:18,608 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0",
+  "last_cloud_sync": "2026-12-09 19:18:20",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
