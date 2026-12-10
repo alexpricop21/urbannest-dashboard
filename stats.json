@@ -1,11 +1,11 @@
 {
-  "updated_at": "23:19:06",
+  "updated_at": "23:29:36",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 13,
     "time_saved_str": "1h 51m",
     "actions_today": 37,
-    "last_check": "23:19"
+    "last_check": "23:29"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "32 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "53 mesaje"
+      "metric_value": "54 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "10 alerte azi",
+      "worked_today": "9 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -1278,18 +1278,18 @@
           "time": "10:34",
           "is_today": false,
           "guest": "Laura Williams",
-          "guest_msg": "Thank you...",
+          "guest_msg": "",
           "text": "You are very welcome, Laura! Our property manager is actively investigating the water issue with the building administration right now, and we will update you as soon as we have a solution. Thank you for your continued patience.",
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-07 10:24",
+          "date": "07 Dec 2026 10:2",
           "time": "10:24",
           "is_today": false,
           "guest": "Laura Williams",
           "guest_msg": "",
           "text": "Dear Laura, I am so sorry to hear that you have no water and no hot water this morning! Please rest assured that I have just notified the property manager right now, who is immediately checking the issue with the building administration and technical team, and we will get back to you and resolve this as quickly as possible. Thank you for your patience and for letting us know right away.",
-          "source": "Agent AI"
+          "source": "5StarDesk"
         },
         {
           "date": "06 Dec 2026 14:1",
@@ -1309,12 +1309,21 @@
       "tasks_total": 1,
       "manual_minutes": 3,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "22:58",
+      "last_time": "23:09",
       "status": "working",
       "guest": "Anna Zanini",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-10 23:19",
+          "time": "23:19",
+          "is_today": true,
+          "guest": "Anna Zanini",
+          "guest_msg": "Hi Alexandra! Okey thank you for the information! Have a nice evening!...",
+          "text": "You're very welcome, Anna! 😊 If you need anything else before your arrival, please don't hesitate to reach out. Have a wonderful evening!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-10 22:58",
           "time": "22:58",
@@ -1440,18 +1449,9 @@
           "guest_msg": "All paid...",
           "text": "Thank you very much, Alex! We have received the payment confirmation. We wish you a wonderful stay and look forward to welcoming you soon! 🌟",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-07 11:14",
-          "time": "11:14",
-          "is_today": false,
-          "guest": "Katie Rowlands",
-          "guest_msg": "Checked out thanks for a lovely stay!!...",
-          "text": "Thank you so much for staying with us, Katie! ☺️ We are thrilled you had a lovely stay. Safe travels, and we hope to welcome you back to Bucharest again soon!",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 1
+      "mesaje_trimise_azi": 2
     },
     {
       "name": "Campineanu22 A",
@@ -1872,6 +1872,20 @@
   ],
   "feed": [
     {
+      "time": "23:19",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-10 23:19:34,399 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Anna Zanini (Tonitza 11 A with terrace)]: \"You're very w",
+      "type": "success"
+    },
+    {
+      "time": "23:19",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-10 23:19:31,980 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "23:09",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1912,24 +1926,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-10 22:58:30,920 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 3",
       "type": "info"
-    },
-    {
-      "time": "22:48",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-10 22:48:08,880 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"Hi Sila! 🌟 We are so",
-      "type": "success"
-    },
-    {
-      "time": "22:48",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-10 22:48:07,273 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
     }
   ],
-  "raw_logs": "Mesaj tradus: In this case, can a refun...\"\n2026-12-10 22:37:42,673 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 22:37:42,673 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 22:37:43,674 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 22:37:44,231 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Chiriac Monica (Kogalniceanu 9 -1BR)]: \"Good evening, Chiriac. I am so sorry that you are experiencing this situation. I have immediately informed the property manager about your request for cancellation and a refund, and he will look into this and get back to you as quickly as possible.\"\n2026-12-10 22:37:44,470 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-10 22:48:07,039 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 22:48:07,273 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-10 22:48:07,304 [INFO] 🧠 Mesaj NOU #27613 (1 lipite) de la Sila Duman (Kogalniceanu 9 -1BR): \"Merhaba iyi akşamlar, biz yolculuk için valiz topluyoruz. Gelmek için çok heyecanlıyız 😊 acaba odada...\"\n2026-12-10 22:48:07,305 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 22:48:07,305 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 22:48:08,280 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 22:48:08,880 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"Hi Sila! 🌟 We are so excited to welcome you too! 😊 To answer your question, yes, fresh towels are provided in the apartment for your stay. However, please note that we do not provide slippers, so we kindly recommend bringing your own for your comfort (and remember we have a no-shoes rule inside the apartment). Let me know if you need anything else before your arrival!\"\n2026-12-10 22:58:30,698 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 22:58:30,920 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 3\n2026-12-10 22:58:30,957 [INFO] 🧠 Mesaj NOU #27618 (2 lipite) de la Anna Zanini (Tonitza 11 A with terrace): \"Thank you for your availability. Now that I think about it I have another questions, I have read the...\"\n2026-12-10 22:58:30,958 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 22:58:30,958 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 22:58:33,914 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 22:58:34,409 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Anna Zanini (Tonitza 11 A with terrace)]: \"Hi Anna! 😊 You're very welcome! Regarding the coffee machine, yes, 2 Nespresso capsules are included for free. Additional capsules are available for 1 EUR per capsule if you'd like more during your stay. Let me know if you need anything else! Have a wonderful evening! ☕\"\n2026-12-10 22:58:34,412 [INFO] 🧠 Mesaj NOU #27615 (1 lipite) de la Sila Duman (Kogalniceanu 9 -1BR): \"Tamamdır teşekkür ederiz 😊\nMesaj tradus: Got it, thank you 😊...\"\n2026-12-10 22:58:34,413 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 22:58:34,413 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 22:58:38,169 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 22:58:38,856 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"You're very welcome, Sila! 😊 Let me know if you need anything else before your arrival. Have a wonderful day!\"\n2026-12-10 22:58:38,859 [INFO] 🧠 Mesaj NOU #27616 (1 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Hola, hemos llegado al apartamento y no estaba el secador en la puerta\nMesaj tradus: Hi, we have ar...\"\n2026-12-10 22:58:38,860 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 22:58:38,861 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 22:58:42,477 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 22:58:42,989 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! I am so sorry for this ongoing trouble with the hairdryer. I have immediately notified the property manager right away about this, and he is checking on it right now to coordinate the best solution for you. Thank you so much for your patience!\"\n2026-12-10 22:58:43,242 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-10 23:09:04,809 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 23:09:05,026 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-10 23:19:07",
+  "raw_logs": "2026-12-10 22:48:07,273 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-10 22:48:07,304 [INFO] 🧠 Mesaj NOU #27613 (1 lipite) de la Sila Duman (Kogalniceanu 9 -1BR): \"Merhaba iyi akşamlar, biz yolculuk için valiz topluyoruz. Gelmek için çok heyecanlıyız 😊 acaba odada...\"\n2026-12-10 22:48:07,305 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 22:48:07,305 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 22:48:08,280 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 22:48:08,880 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"Hi Sila! 🌟 We are so excited to welcome you too! 😊 To answer your question, yes, fresh towels are provided in the apartment for your stay. However, please note that we do not provide slippers, so we kindly recommend bringing your own for your comfort (and remember we have a no-shoes rule inside the apartment). Let me know if you need anything else before your arrival!\"\n2026-12-10 22:58:30,698 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 22:58:30,920 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 3\n2026-12-10 22:58:30,957 [INFO] 🧠 Mesaj NOU #27618 (2 lipite) de la Anna Zanini (Tonitza 11 A with terrace): \"Thank you for your availability. Now that I think about it I have another questions, I have read the...\"\n2026-12-10 22:58:30,958 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 22:58:30,958 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 22:58:33,914 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 22:58:34,409 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Anna Zanini (Tonitza 11 A with terrace)]: \"Hi Anna! 😊 You're very welcome! Regarding the coffee machine, yes, 2 Nespresso capsules are included for free. Additional capsules are available for 1 EUR per capsule if you'd like more during your stay. Let me know if you need anything else! Have a wonderful evening! ☕\"\n2026-12-10 22:58:34,412 [INFO] 🧠 Mesaj NOU #27615 (1 lipite) de la Sila Duman (Kogalniceanu 9 -1BR): \"Tamamdır teşekkür ederiz 😊\nMesaj tradus: Got it, thank you 😊...\"\n2026-12-10 22:58:34,413 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 22:58:34,413 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 22:58:38,169 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 22:58:38,856 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"You're very welcome, Sila! 😊 Let me know if you need anything else before your arrival. Have a wonderful day!\"\n2026-12-10 22:58:38,859 [INFO] 🧠 Mesaj NOU #27616 (1 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Hola, hemos llegado al apartamento y no estaba el secador en la puerta\nMesaj tradus: Hi, we have ar...\"\n2026-12-10 22:58:38,860 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 22:58:38,861 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 22:58:42,477 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 22:58:42,989 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! I am so sorry for this ongoing trouble with the hairdryer. I have immediately notified the property manager right away about this, and he is checking on it right now to coordinate the best solution for you. Thank you so much for your patience!\"\n2026-12-10 22:58:43,242 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-10 23:09:04,809 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 23:09:05,026 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 23:19:31,795 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 23:19:31,980 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-10 23:19:32,019 [INFO] 🧠 Mesaj NOU #27622 (1 lipite) de la Anna Zanini (Tonitza 11 A with terrace): \"Hi Alexandra! Okey thank you for the information! Have a nice evening!...\"\n2026-12-10 23:19:32,020 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 23:19:32,020 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 23:19:33,714 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 23:19:34,399 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Anna Zanini (Tonitza 11 A with terrace)]: \"You're very welcome, Anna! 😊 If you need anything else before your arrival, please don't hesitate to reach out. Have a wonderful evening!\"",
+  "last_cloud_sync": "2026-12-10 23:29:36",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
