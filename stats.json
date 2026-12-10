@@ -1,11 +1,11 @@
 {
-  "updated_at": "20:01:10",
+  "updated_at": "20:11:34",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 13,
-    "time_saved_str": "1h 9m",
-    "actions_today": 23,
-    "last_check": "20:01"
+    "time_saved_str": "1h 12m",
+    "actions_today": 24,
+    "last_check": "20:11"
   },
   "core_agents": [
     {
@@ -44,10 +44,10 @@
       "role": "Acordă automat 5 stele oaspeților fără probleme la ora 20:00",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "0 recenzii azi",
+      "worked_today": "1 recenzii azi",
       "metric_label": "Total auto-review",
-      "metric_value": "96 acordate",
-      "skipped_count": 8
+      "metric_value": "97 acordate",
+      "skipped_count": 9
     },
     {
       "id": "wa",
@@ -141,7 +141,7 @@
           "time": "03:51",
           "is_today": false,
           "guest": "Angela De Luca",
-          "guest_msg": "grazie mille ❤️\n Mesaj tradus: thank you so much ❤️...",
+          "guest_msg": "",
           "text": "You are very welcome, Angela! 😊 We are so glad we could host you and we hope you had a wonderful time in Bucharest. Have a safe and pleasant journey home! ❤️",
           "source": "Agent AI"
         },
@@ -1794,7 +1794,7 @@
       "apartment": "Magheru 29A -2BR",
       "keyword": "hot water",
       "reason": "Cuvânt de risc 'hot water' detectat în conversația cu Adam.",
-      "date": "2026-12-09 20:02",
+      "date": "2026-12-10 20:03",
       "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1834677276631507205"
     },
     {
@@ -1803,7 +1803,7 @@
       "apartment": "Old Town Tonitza 11 B",
       "keyword": "mess",
       "reason": "Cuvânt de risc 'mess' detectat în conversația cu Genny.",
-      "date": "2026-12-09 20:02",
+      "date": "2026-12-10 20:03",
       "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1835403225019327912"
     },
     {
@@ -1812,7 +1812,7 @@
       "apartment": "Kogalniceanu 9 -1BR",
       "keyword": "no water",
       "reason": "Cuvânt de risc 'no water' detectat în conversația cu Laura.",
-      "date": "2026-12-09 20:02",
+      "date": "2026-12-10 20:03",
       "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1836073849775787649"
     },
     {
@@ -1821,8 +1821,17 @@
       "apartment": "Old Town Carada 5",
       "keyword": "mess",
       "reason": "Cuvânt de risc 'mess' detectat în conversația cu Benedikt.",
-      "date": "2026-12-09 20:01",
+      "date": "2026-12-10 20:02",
       "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1833903013318637231"
+    },
+    {
+      "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1837537570764365140",
+      "guest": "Elly",
+      "apartment": "Campineanu22 A",
+      "keyword": "problem",
+      "reason": "Cuvânt de risc 'problem' detectat în conversația cu Elly.",
+      "date": "2026-12-10 20:02",
+      "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1837537570764365140"
     },
     {
       "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1835375004373615274",
@@ -1830,7 +1839,7 @@
       "apartment": "Tonitza 11 A with terrace",
       "keyword": "mess",
       "reason": "Cuvânt de risc 'mess' detectat în conversația cu Katie.",
-      "date": "2026-12-09 20:01",
+      "date": "2026-12-10 20:01",
       "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1835375004373615274"
     },
     {
@@ -1862,6 +1871,13 @@
     }
   ],
   "feed": [
+    {
+      "time": "20:01",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-10 20:01:32,921 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
     {
       "time": "19:51",
       "icon": "🔄",
@@ -1910,17 +1926,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-10 18:48:58,230 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "18:38",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-10 18:38:36,731 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-10 18:07:25,344 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 18:07:25,914 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Hello George! Thank you for letting us know. We have noted that you will check out on Saturday morning at 07:30 for your early flight. When you leave, please remember to place the keys back inside the lockbox and scramble the code. We wish you a safe and pleasant journey back! 🙏\"\n2026-12-10 18:07:26,522 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-10 18:17:48,322 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 18:17:48,541 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-10 18:17:48,578 [INFO] 🧠 Mesaj NOU #27577 (1 lipite) de la Oaspete #64762 (Apartament UrbanNest): \"Ich wäre ca. 10.30uhr auf dem Weg Richtung Flughafen. Möglicherweise würden paar Dinge da bleiben di...\"\n2026-12-10 18:17:48,578 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 18:17:48,579 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 18:17:50,395 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 18:17:50,912 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #64762 (Apartament UrbanNest)]: \"Thank you so much for your kind feedback and for staying with us! We wish you a safe and pleasant flight to the airport at 10:30. Regarding the items, feel free to leave the unopened things if you like. Most importantly, I sincerely apologize for the issues you encountered with the clogged bathroom drain and the mold under the fridge. I have immediately notified our property manager and maintenance team right now to check and resolve these urgent matters immediately. Thank you again for letting us know, and we hope to welcome you back soon! 🌟\"\n2026-12-10 18:17:51,181 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-10 18:28:12,539 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 18:28:12,787 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-10 18:28:12,823 [INFO] 🧠 Mesaj NOU #27580 (1 lipite) de la Oaspete #64762 (Apartament UrbanNest): \"Ich danke auch für alles!\nMesaj tradus: I also thank you for everything!...\"\n2026-12-10 18:28:12,823 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 18:28:12,823 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 18:28:14,261 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 18:28:14,918 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #64762 (Apartament UrbanNest)]: \"You are very welcome! Thank you once again for staying with us, and we wish you a safe and pleasant journey back. We hope to welcome you again soon! 🌟\"\n2026-12-10 18:38:36,552 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 18:38:36,731 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 18:48:58,020 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 18:48:58,230 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 18:59:19,950 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 18:59:20,220 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 19:09:41,356 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 19:09:41,549 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 19:20:03,072 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 19:20:03,267 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 19:30:24,577 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 19:30:24,778 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 19:40:46,028 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 19:40:46,245 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 19:51:07,737 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 19:51:07,934 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-10 20:01:10",
+  "raw_logs": "2026-12-10 18:17:48,322 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 18:17:48,541 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-10 18:17:48,578 [INFO] 🧠 Mesaj NOU #27577 (1 lipite) de la Oaspete #64762 (Apartament UrbanNest): \"Ich wäre ca. 10.30uhr auf dem Weg Richtung Flughafen. Möglicherweise würden paar Dinge da bleiben di...\"\n2026-12-10 18:17:48,578 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 18:17:48,579 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 18:17:50,395 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 18:17:50,912 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #64762 (Apartament UrbanNest)]: \"Thank you so much for your kind feedback and for staying with us! We wish you a safe and pleasant flight to the airport at 10:30. Regarding the items, feel free to leave the unopened things if you like. Most importantly, I sincerely apologize for the issues you encountered with the clogged bathroom drain and the mold under the fridge. I have immediately notified our property manager and maintenance team right now to check and resolve these urgent matters immediately. Thank you again for letting us know, and we hope to welcome you back soon! 🌟\"\n2026-12-10 18:17:51,181 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-10 18:28:12,539 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 18:28:12,787 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-10 18:28:12,823 [INFO] 🧠 Mesaj NOU #27580 (1 lipite) de la Oaspete #64762 (Apartament UrbanNest): \"Ich danke auch für alles!\nMesaj tradus: I also thank you for everything!...\"\n2026-12-10 18:28:12,823 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 18:28:12,823 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 18:28:14,261 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 18:28:14,918 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #64762 (Apartament UrbanNest)]: \"You are very welcome! Thank you once again for staying with us, and we wish you a safe and pleasant journey back. We hope to welcome you again soon! 🌟\"\n2026-12-10 18:38:36,552 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 18:38:36,731 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 18:48:58,020 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 18:48:58,230 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 18:59:19,950 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 18:59:20,220 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 19:09:41,356 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 19:09:41,549 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 19:20:03,072 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 19:20:03,267 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 19:30:24,577 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 19:30:24,778 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 19:40:46,028 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 19:40:46,245 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 19:51:07,737 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 19:51:07,934 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 20:01:32,716 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 20:01:32,921 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 20:01:32,922 [INFO] ⭐ [AUTO-REVIEWS] Pornesc sesiunea zilnică de acordare recenzii Airbnb 5★...",
+  "last_cloud_sync": "2026-12-10 20:11:34",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
