@@ -1,11 +1,11 @@
 {
-  "updated_at": "13:26:35",
+  "updated_at": "13:36:58",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 13,
     "time_saved_str": "12 min",
     "actions_today": 4,
-    "last_check": "13:26"
+    "last_check": "13:36"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "3 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "10 mesaje"
+      "metric_value": "11 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "7 alerte azi",
+      "worked_today": "8 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -217,12 +217,21 @@
       "tasks_total": 1,
       "manual_minutes": 3,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "13:06",
+      "last_time": "13:23",
       "status": "working",
       "guest": "Andrea Gonzalez",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-10 13:26",
+          "time": "13:26",
+          "is_today": true,
+          "guest": "Andrea Gonzalez",
+          "guest_msg": "Puedes dejarlo si quieres pero estás seguro de que no se lo llevará nadie?\n Mesaj tradus: You can le...",
+          "text": "Hello Andrea! I have just informed the property manager right away about your concern regarding this. The manager is coordinating the solution for the electrical issue and hairdryer right now and will make sure everything is completely secure before you return at 10:00 PM. Thank you for your patience!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-10 13:06",
           "time": "13:06",
@@ -348,18 +357,9 @@
           "guest_msg": "",
           "text": "You're very welcome, Chiara! 🌟 Our manager is looking into the hot water issue right now and will get back to you as quickly as possible. Please let us know if you need anything else in the meantime. Have a lovely stay! 😊",
           "source": "5StarDesk"
-        },
-        {
-          "date": "05 Dec 2026 11:0",
-          "time": "11:09",
-          "is_today": false,
-          "guest": "Chiara Biazzo",
-          "guest_msg": "",
-          "text": "Dear Chiara, I am so sorry to hear that the water is only lukewarm! I have immediately notified the property manager about this urgent issue right now, and he is checking it and will get back to you as quickly as possible to fix it. Thank you for your patience!",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 1
+      "mesaje_trimise_azi": 2
     },
     {
       "name": "Biserica Amzei 27",
@@ -1836,6 +1836,27 @@
   ],
   "feed": [
     {
+      "time": "13:26",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-10 13:26:57,149 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "13:26",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-10 13:26:56,875 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! I ha",
+      "type": "success"
+    },
+    {
+      "time": "13:26",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-10 13:26:55,225 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "13:16",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1869,31 +1890,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-10 12:55:47,850 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "12:45",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-10 12:45:26,658 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "12:35",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-10 12:35:05,828 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "12:24",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-10 12:24:44,474 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-10 10:51:32,449 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 11:01:53,012 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 11:01:53,215 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 11:12:13,929 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 11:12:14,157 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 11:22:34,756 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 11:22:35,104 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 11:32:55,649 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 11:32:55,902 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 11:43:19,581 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 11:43:19,833 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 11:53:40,592 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 11:53:40,804 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 12:04:01,386 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 12:04:01,616 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 12:14:22,374 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 12:14:22,762 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 12:24:44,266 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 12:24:44,474 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 12:35:05,522 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 12:35:05,828 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 12:45:26,443 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 12:45:26,658 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 12:55:47,593 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 12:55:47,850 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 13:06:08,620 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 13:06:08,875 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 1\n2026-12-10 13:06:08,927 [INFO] 🧠 Mesaj NOU #27497 (7 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Hola, los enchufes siguen sin funcionar aún y el secador tampoco funciona. Podríais darnos otro? Nos...\"\n2026-12-10 13:06:08,928 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 13:06:08,928 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 13:06:11,624 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 13:06:12,219 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! I am so sorry for this ongoing trouble with the outlets and the hairdryer. I have immediately notified the property manager right now about this urgent electrical issue and the hairdryer. The manager is checking it right away and will coordinate the best solution for you regarding the power and the hairdryer before you return at 10:00 PM. Thank you so much for your patience!\"\n2026-12-10 13:06:12,515 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-10 13:16:33,854 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 13:16:34,101 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-10 13:26:35",
+  "raw_logs": "2026-12-10 11:43:19,581 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 11:43:19,833 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 11:53:40,592 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 11:53:40,804 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 12:04:01,386 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 12:04:01,616 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 12:14:22,374 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 12:14:22,762 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 12:24:44,266 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 12:24:44,474 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 12:35:05,522 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 12:35:05,828 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 12:45:26,443 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 12:45:26,658 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 12:55:47,593 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 12:55:47,850 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 13:06:08,620 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 13:06:08,875 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 1\n2026-12-10 13:06:08,927 [INFO] 🧠 Mesaj NOU #27497 (7 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Hola, los enchufes siguen sin funcionar aún y el secador tampoco funciona. Podríais darnos otro? Nos...\"\n2026-12-10 13:06:08,928 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 13:06:08,928 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 13:06:11,624 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 13:06:12,219 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! I am so sorry for this ongoing trouble with the outlets and the hairdryer. I have immediately notified the property manager right now about this urgent electrical issue and the hairdryer. The manager is checking it right away and will coordinate the best solution for you regarding the power and the hairdryer before you return at 10:00 PM. Thank you so much for your patience!\"\n2026-12-10 13:06:12,515 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-10 13:16:33,854 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 13:16:34,101 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-10 13:26:55,041 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 13:26:55,225 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 1\n2026-12-10 13:26:55,280 [INFO] 🧠 Mesaj NOU #27499 (1 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Puedes dejarlo si quieres pero estás seguro de que no se lo llevará nadie?\nMesaj tradus: You can le...\"\n2026-12-10 13:26:55,282 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 13:26:55,282 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 13:26:56,269 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 13:26:56,875 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! I have just informed the property manager right away about your concern regarding this. The manager is coordinating the solution for the electrical issue and hairdryer right now and will make sure everything is completely secure before you return at 10:00 PM. Thank you for your patience!\"\n2026-12-10 13:26:57,149 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+  "last_cloud_sync": "2026-12-10 13:36:58",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
