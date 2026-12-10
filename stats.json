@@ -1,11 +1,11 @@
 {
-  "updated_at": "21:03:43",
+  "updated_at": "21:14:06",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 13,
-    "time_saved_str": "1h 24m",
-    "actions_today": 28,
-    "last_check": "21:03"
+    "time_saved_str": "1h 27m",
+    "actions_today": 29,
+    "last_check": "21:14"
   },
   "core_agents": [
     {
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "23 răspunsuri azi",
+      "worked_today": "24 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "44 mesaje"
+      "metric_value": "45 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "11 alerte azi",
+      "worked_today": "10 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -63,9 +63,9 @@
   "apartments": [
     {
       "name": "Magheru 29A 2BR",
-      "tasks_today": 6,
-      "tasks_total": 6,
-      "manual_minutes": 18,
+      "tasks_today": 7,
+      "tasks_total": 7,
+      "manual_minutes": 21,
       "last_action": "Check-out înregistrat la ora 11:00 + Sync Tabel",
       "last_time": "20:32",
       "status": "working",
@@ -73,6 +73,15 @@
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-10 21:04",
+          "time": "21:04",
+          "is_today": true,
+          "guest": "Gustavo Guillermo Scalvini Imazio",
+          "guest_msg": "Ok. Muchas gracias\n Mesaj tradus: Okay, thank you very much...",
+          "text": "You're very welcome, Gustavo! Thank you once again for staying with us at UrbanNest Bucharest, and wishing you safe and pleasant travels! 🌟",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-10 20:53",
           "time": "20:53",
@@ -198,18 +207,9 @@
           "guest_msg": "Hola Alexandru. No he tenido noticias y acabamos de llegar al piso y sigue sin haber agua caliente. ...",
           "text": "Hi Gustavo, I am so sorry for this ongoing issue and that it wasn't resolved before your arrival! I have immediately notified the property manager right now with high priority, and he is following up with the technical team immediately to get this sorted out for you as quickly as possible. Thank you for your continued patience!",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-07 13:05",
-          "time": "13:05",
-          "is_today": false,
-          "guest": "Gustavo Guillermo Scalvini Imazio",
-          "guest_msg": "Perfect!...",
-          "text": "That's wonderful, Gustavo! If you need anything else before your arrival or during your stay, please don't hesitate to reach out. Have a fantastic day! 😊",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 6
+      "mesaje_trimise_azi": 7
     },
     {
       "name": "Kogalniceanu 9 1BR",
@@ -1872,6 +1872,20 @@
   ],
   "feed": [
     {
+      "time": "21:04",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-10 21:04:04,859 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR)]: \"",
+      "type": "success"
+    },
+    {
+      "time": "21:04",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-10 21:04:03,301 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "20:53",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1912,24 +1926,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-10 20:32:47,878 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
       "type": "success"
-    },
-    {
-      "time": "20:32",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-10 20:32:47,317 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR)]: \"",
-      "type": "success"
-    },
-    {
-      "time": "20:32",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-10 20:32:37,775 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-10 20:11:54,664 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 20:22:16,072 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 20:22:16,273 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-10 20:32:37,565 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 20:32:37,775 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-10 20:32:37,814 [INFO] 🧠 Mesaj NOU #27589 (1 lipite) de la Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR): \"Hola. Dejaremos el piso a las 11 horas. Otra tasa? Ya envié 18,69€ antes de entrar.\nMesaj tradus: ...\"\n2026-12-10 20:32:37,814 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 20:32:37,815 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 20:32:46,673 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 20:32:47,317 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR)]: \"Hi Gustavo! Thank you for letting us know, and safe travels! Regarding the city tax, please don't worry about any extra fee—since you already sent the 18.69€, that covers it completely! When leaving, please just make sure to place the keys back inside the lockbox and scramble the code. Thank you so much for staying with us at UrbanNest Bucharest!\"\n2026-12-10 20:32:47,878 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-10 20:43:09,149 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 20:43:09,387 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 2\n2026-12-10 20:43:09,420 [INFO] 🧠 Mesaj NOU #27591 (1 lipite) de la Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR): \"Ok. Dejaremos la llave en la caja de seguridad. Gracias a ti. Mucha suerte\nMesaj tradus: Okay. We'l...\"\n2026-12-10 20:43:09,420 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 20:43:09,421 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 20:43:12,484 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 20:43:13,069 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR)]: \"Thank you so much, Gustavo! Safe travels and hope to host you again soon at UrbanNest Bucharest! 🌟\"\n2026-12-10 20:43:13,072 [INFO] 🧠 Mesaj NOU #27592 (1 lipite) de la Chiriac Monica (Kogalniceanu 9 -1BR): \"Bună seara. Noi suntem la 30 de min distanță de cazare\nEste totul în  regulă?🤗\nMesaj tradus: Good e...\"\n2026-12-10 20:43:13,074 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 20:43:13,074 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 20:43:13,764 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 20:43:14,314 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Chiriac Monica (Kogalniceanu 9 -1BR)]: \"Good evening, Monica! We are so excited to welcome you! Everything is completely ready and waiting for you. Have a safe and smooth remainder of your drive, and just let us know when you arrive! 🚗✨\"\n2026-12-10 20:53:35,780 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 20:53:35,968 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-10 20:53:35,997 [INFO] 🧠 Mesaj NOU #27595 (1 lipite) de la Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR): \"Disculpa, quería consultarte donde dejamos la bolsa de basura\nMesaj tradus: Excuse me, I wanted to...\"\n2026-12-10 20:53:35,998 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 20:53:35,998 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 20:53:40,870 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 20:53:41,537 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR)]: \"Hi Gustavo! You can leave the trash bag in the designated garbage bins located just outside the building in the courtyard or designated waste area. Thank you so much for staying with us, and safe travels! 🌟\"",
-  "last_cloud_sync": "2026-12-10 21:03:43",
+  "raw_logs": "2026-12-10 20:32:37,815 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 20:32:46,673 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 20:32:47,317 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR)]: \"Hi Gustavo! Thank you for letting us know, and safe travels! Regarding the city tax, please don't worry about any extra fee—since you already sent the 18.69€, that covers it completely! When leaving, please just make sure to place the keys back inside the lockbox and scramble the code. Thank you so much for staying with us at UrbanNest Bucharest!\"\n2026-12-10 20:32:47,878 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-10 20:43:09,149 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 20:43:09,387 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 2\n2026-12-10 20:43:09,420 [INFO] 🧠 Mesaj NOU #27591 (1 lipite) de la Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR): \"Ok. Dejaremos la llave en la caja de seguridad. Gracias a ti. Mucha suerte\nMesaj tradus: Okay. We'l...\"\n2026-12-10 20:43:09,420 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 20:43:09,421 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 20:43:12,484 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 20:43:13,069 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR)]: \"Thank you so much, Gustavo! Safe travels and hope to host you again soon at UrbanNest Bucharest! 🌟\"\n2026-12-10 20:43:13,072 [INFO] 🧠 Mesaj NOU #27592 (1 lipite) de la Chiriac Monica (Kogalniceanu 9 -1BR): \"Bună seara. Noi suntem la 30 de min distanță de cazare\nEste totul în  regulă?🤗\nMesaj tradus: Good e...\"\n2026-12-10 20:43:13,074 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 20:43:13,074 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 20:43:13,764 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 20:43:14,314 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Chiriac Monica (Kogalniceanu 9 -1BR)]: \"Good evening, Monica! We are so excited to welcome you! Everything is completely ready and waiting for you. Have a safe and smooth remainder of your drive, and just let us know when you arrive! 🚗✨\"\n2026-12-10 20:53:35,780 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 20:53:35,968 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-10 20:53:35,997 [INFO] 🧠 Mesaj NOU #27595 (1 lipite) de la Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR): \"Disculpa, quería consultarte donde dejamos la bolsa de basura\nMesaj tradus: Excuse me, I wanted to...\"\n2026-12-10 20:53:35,998 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 20:53:35,998 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 20:53:40,870 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 20:53:41,537 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR)]: \"Hi Gustavo! You can leave the trash bag in the designated garbage bins located just outside the building in the courtyard or designated waste area. Thank you so much for staying with us, and safe travels! 🌟\"\n2026-12-10 21:04:02,883 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-10 21:04:03,301 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-10 21:04:03,334 [INFO] 🧠 Mesaj NOU #27597 (1 lipite) de la Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR): \"Ok. Muchas gracias\nMesaj tradus: Okay, thank you very much...\"\n2026-12-10 21:04:03,335 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-10 21:04:03,335 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-10 21:04:04,318 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-10 21:04:04,859 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gustavo Guillermo Scalvini Imazio (Magheru 29A -2BR)]: \"You're very welcome, Gustavo! Thank you once again for staying with us at UrbanNest Bucharest, and wishing you safe and pleasant travels! 🌟\"",
+  "last_cloud_sync": "2026-12-10 21:14:06",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
