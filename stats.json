@@ -1,11 +1,11 @@
 {
-  "updated_at": "09:52:17",
+  "updated_at": "10:02:42",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 13,
-    "time_saved_str": "15 min",
-    "actions_today": 5,
-    "last_check": "09:52"
+    "time_saved_str": "18 min",
+    "actions_today": 6,
+    "last_check": "10:02"
   },
   "core_agents": [
     {
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "4 răspunsuri azi",
+      "worked_today": "5 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "5 mesaje"
+      "metric_value": "6 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "8 alerte azi",
+      "worked_today": "9 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -213,16 +213,25 @@
     },
     {
       "name": "Magheru 29B 2BR",
-      "tasks_today": 1,
-      "tasks_total": 1,
-      "manual_minutes": 3,
+      "tasks_today": 2,
+      "tasks_total": 2,
+      "manual_minutes": 6,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "09:32",
+      "last_time": "09:49",
       "status": "working",
       "guest": "Andrea Gonzalez",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-11 09:52",
+          "time": "09:52",
+          "is_today": true,
+          "guest": "Andrea Gonzalez",
+          "guest_msg": "Cuando tengáis una solución coordinada házmelo saber\n Mesaj tradus: When you have a coordinated sol...",
+          "text": "Hello Andrea! I completely understand your frustration and I am very sorry for the wait. I have immediately notified the property manager once again about your offer and the hairdryer, and he is actively coordinating right now to sort this out for you as quickly as possible. Thank you for your continued patience!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-11 09:42",
           "time": "09:42",
@@ -348,18 +357,9 @@
           "guest_msg": "",
           "text": "Hello Florian! 👋 For Airbnb reservations, we request and handle the city tax payment link directly through the Airbnb platform (Resolution Center) so you can pay easily and securely right inside the app. You will receive the payment request via Airbnb messages shortly. If you need any assistance with it, just let me know! 😊",
           "source": "5StarDesk"
-        },
-        {
-          "date": "07 Dec 2026 10:3",
-          "time": "10:34",
-          "is_today": false,
-          "guest": "Florian Craciun",
-          "guest_msg": "",
-          "text": "Hello Florian! 👋 Don't worry at all. All the exact access instructions and the keybox details are sent automatically 1 day before your check-in date (07 Dec 2026). You will receive all the necessary information right here on Airbnb in due time. If you have any other questions in the meantime, please feel free to ask! 😊",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 2
+      "mesaje_trimise_azi": 3
     },
     {
       "name": "Biserica Amzei 27",
@@ -1845,6 +1845,27 @@
   ],
   "feed": [
     {
+      "time": "09:52",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-11 09:52:40,555 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "09:52",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-11 09:52:40,319 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! I co",
+      "type": "success"
+    },
+    {
+      "time": "09:52",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-11 09:52:38,675 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "09:42",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1878,31 +1899,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-11 09:31:51,172 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! I co",
       "type": "success"
-    },
-    {
-      "time": "09:31",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-11 09:31:49,423 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "09:21",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-11 09:21:21,699 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "09:10",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-11 09:10:58,745 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-11 08:39:48,898 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 08:39:49,120 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-11 08:50:11,462 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 08:50:11,647 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-11 09:00:33,841 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 09:00:34,041 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1\n2026-12-11 09:00:34,084 [INFO] 🧠 Mesaj NOU #27652 (1 lipite) de la Erna Cseh (Magheru 29C -2BR): \"Hello Alex, we are just leaving. Thank you very much for hosting us. Everything was perfect ☺️\nWishi...\"\n2026-12-11 09:00:34,085 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 09:00:34,085 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 09:00:34,920 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 09:00:35,598 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Erna Cseh (Magheru 29C -2BR)]: \"Hello Erna! 😊 Thank you so much for your kind words and for staying with us! We are thrilled to hear that everything was perfect. Wishing you a wonderful day and happy holidays as well! Safe travels home! ✨\"\n2026-12-11 09:00:36,209 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-11 09:10:58,540 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 09:10:58,745 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-11 09:21:21,496 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 09:21:21,699 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-11 09:31:49,242 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 09:31:49,423 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1\n2026-12-11 09:31:49,460 [INFO] 🧠 Mesaj NOU #27657 (1 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Cuál es la solución entonces?\nMesaj tradus: What's the solution then?...\"\n2026-12-11 09:31:49,461 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 09:31:49,461 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 09:31:50,380 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 09:31:51,172 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! I completely understand your frustration. I have immediately notified the property manager once again about this, and he is actively coordinating with the team right now to get this resolved for you as quickly as possible. Thank you for your continued patience!\"\n2026-12-11 09:31:51,484 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-11 09:42:14,254 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 09:42:14,467 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1\n2026-12-11 09:42:14,500 [INFO] 🧠 Mesaj NOU #27659 (1 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Hoy si que puedo dejarte la llave en el cajetín si quieres traerlo\nMesaj tradus: Today, I can leave...\"\n2026-12-11 09:42:14,501 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 09:42:14,501 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 09:42:15,523 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 09:42:16,038 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! Thank you so much for offering that. I have immediately notified the property manager about this so he can coordinate getting the hairdryer to you as soon as possible. Thank you for your kindness and patience!\"\n2026-12-11 09:42:16,300 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
-  "last_cloud_sync": "2026-12-11 09:52:18",
+  "raw_logs": "2026-12-11 09:00:34,085 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 09:00:34,920 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 09:00:35,598 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Erna Cseh (Magheru 29C -2BR)]: \"Hello Erna! 😊 Thank you so much for your kind words and for staying with us! We are thrilled to hear that everything was perfect. Wishing you a wonderful day and happy holidays as well! Safe travels home! ✨\"\n2026-12-11 09:00:36,209 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-11 09:10:58,540 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 09:10:58,745 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-11 09:21:21,496 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 09:21:21,699 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-11 09:31:49,242 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 09:31:49,423 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1\n2026-12-11 09:31:49,460 [INFO] 🧠 Mesaj NOU #27657 (1 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Cuál es la solución entonces?\nMesaj tradus: What's the solution then?...\"\n2026-12-11 09:31:49,461 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 09:31:49,461 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 09:31:50,380 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 09:31:51,172 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! I completely understand your frustration. I have immediately notified the property manager once again about this, and he is actively coordinating with the team right now to get this resolved for you as quickly as possible. Thank you for your continued patience!\"\n2026-12-11 09:31:51,484 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-11 09:42:14,254 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 09:42:14,467 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1\n2026-12-11 09:42:14,500 [INFO] 🧠 Mesaj NOU #27659 (1 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Hoy si que puedo dejarte la llave en el cajetín si quieres traerlo\nMesaj tradus: Today, I can leave...\"\n2026-12-11 09:42:14,501 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 09:42:14,501 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 09:42:15,523 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 09:42:16,038 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! Thank you so much for offering that. I have immediately notified the property manager about this so he can coordinate getting the hairdryer to you as soon as possible. Thank you for your kindness and patience!\"\n2026-12-11 09:42:16,300 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-11 09:52:38,489 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 09:52:38,675 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1\n2026-12-11 09:52:38,708 [INFO] 🧠 Mesaj NOU #27663 (1 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Cuando tengáis una solución coordinada házmelo saber\nMesaj tradus: When you have a coordinated sol...\"\n2026-12-11 09:52:38,709 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 09:52:38,709 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 09:52:39,713 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 09:52:40,319 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! I completely understand your frustration and I am very sorry for the wait. I have immediately notified the property manager once again about your offer and the hairdryer, and he is actively coordinating right now to sort this out for you as quickly as possible. Thank you for your continued patience!\"\n2026-12-11 09:52:40,555 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+  "last_cloud_sync": "2026-12-11 10:02:42",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
