@@ -1,11 +1,11 @@
 {
-  "updated_at": "19:25:15",
+  "updated_at": "19:35:40",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 13,
-    "time_saved_str": "1h 27m",
-    "actions_today": 29,
-    "last_check": "19:25"
+    "time_saved_str": "1h 30m",
+    "actions_today": 30,
+    "last_check": "19:35"
   },
   "core_agents": [
     {
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "26 răspunsuri azi",
+      "worked_today": "27 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "32 mesaje"
+      "metric_value": "33 mesaje"
     },
     {
       "id": "clean",
@@ -213,9 +213,9 @@
     },
     {
       "name": "Magheru 29B 2BR",
-      "tasks_today": 6,
-      "tasks_total": 6,
-      "manual_minutes": 18,
+      "tasks_today": 7,
+      "tasks_total": 7,
+      "manual_minutes": 21,
       "last_action": "Check-out înregistrat la ora 11:37 + Sync Tabel",
       "last_time": "11:37",
       "status": "working",
@@ -223,6 +223,15 @@
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-11 19:25",
+          "time": "19:25",
+          "is_today": true,
+          "guest": "Andrea Gonzalez",
+          "guest_msg": "Tú me has dicho que las dejara ahí precisamente para dejarme el secador dentro del apartamento. Para...",
+          "text": "Hello Andrea! I completely understand your frustration, and I sincerely apologize for the confusion and the inconvenience regarding the hair dryer. I have notified the manager directly about your message so he can review what happened and reach out to you personally right away. Thank you for your patience.",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-11 19:15",
           "time": "19:15",
@@ -348,18 +357,9 @@
           "guest_msg": "Buna ziua, am eliberat apartamentul. Multumesc de gazduire, o zi buna!\n Mesaj tradus: Hello, I have ...",
           "text": "Thank you so much, Florian! 😊 We are glad you enjoyed your stay with us at UrbanNest Bucharest. Safe travels and we hope to host you again in the future! 🌟",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-07 19:12",
-          "time": "19:12",
-          "is_today": false,
-          "guest": "Florian Craciun",
-          "guest_msg": "O sa fac checkout pana in ora 10:30, poate chiar mai devreme.\n Mesaj tradus: I will check out by 10:...",
-          "text": "Thank you for letting us know, Florian! Safe travels! When you leave, please remember to place the keys back inside the lockbox and scramble the code. We hope you enjoyed your stay with us at UrbanNest Bucharest and look forward to hosting you again! 😊",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 6
+      "mesaje_trimise_azi": 7
     },
     {
       "name": "Magheru 29C 2BR",
@@ -504,7 +504,7 @@
           "time": "18:19",
           "is_today": false,
           "guest": "Laura Williams",
-          "guest_msg": "Hi, we will be checking out tonight. We have found a hotel for our remaining night that will provide...",
+          "guest_msg": "",
           "text": "Dear Laura, I am truly sorry and completely understand your frustration regarding the hot water issue. We apologize for the major inconvenience this caused during your stay. I have immediately notified our property manager about your decision to check out early. Thank you for your patience today, and I wish you a very pleasant evening.",
           "source": "Agent AI"
         }
@@ -1908,6 +1908,27 @@
   ],
   "feed": [
     {
+      "time": "19:25",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-11 19:25:38,437 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "19:25",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-11 19:25:38,150 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! I co",
+      "type": "success"
+    },
+    {
+      "time": "19:25",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-11 19:25:36,341 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "19:15",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1941,31 +1962,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-11 19:04:37,998 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 2",
       "type": "info"
-    },
-    {
-      "time": "18:54",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-11 18:54:14,355 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "18:43",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-11 18:43:47,127 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "18:33",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-11 18:33:23,739 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 All exact chec",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-11 18:22:58,410 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-11 18:22:58,411 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #27810: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}\n2026-12-11 18:33:21,925 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 18:33:22,161 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 1\n2026-12-11 18:33:22,194 [INFO] 🧠 Mesaj NOU #27811 (4 lipite) de la Mert Can (Magheru 29A -2BR): \"Hallo | Haben sie ein Bild von außen? Wie finden wir das von außen\nMesaj tradus: Do you have a pic...\"\n2026-12-11 18:33:22,195 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 18:33:22,195 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 18:33:23,162 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 18:33:23,739 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 All exact check-in and building access instructions, including details on how to find the building from the outside, are sent automatically via a dedicated message 1 day before your arrival. Let us know if you need anything else in the meantime!\"\n2026-12-11 18:43:46,937 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 18:43:47,127 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-11 18:54:14,163 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 18:54:14,355 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-11 19:04:37,812 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 19:04:37,998 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 2\n2026-12-11 19:04:38,029 [INFO] 🧠 Mesaj NOU #27814 (1 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Ya me dejasteis en el apartamento el secador?\nMesaj tradus: Did you already leave the hair dryer in...\"\n2026-12-11 19:04:38,030 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 19:04:38,030 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 19:04:46,214 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 19:04:46,721 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! Since you checked out earlier today and placed the keys in the lockbox, the hair dryer was unfortunately no longer delivered to the apartment as per your previous message. We hope you have a safe and wonderful rest of your trip! 🌟\"\n2026-12-11 19:04:46,723 [INFO] 🧠 Mesaj NOU #27813 (1 lipite) de la Francesco Regina (Tonitza 11 A with terrace): \"ciao tutto bene?quanto dista l’appartamento dall’aeroporto?\nMesaj tradus: Hi. How are you? How far ...\"\n2026-12-11 19:04:46,724 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 19:04:46,724 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 19:04:47,687 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 19:04:48,148 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Francesco Regina (Tonitza 11 A with terrace)]: \"Hello Francesco! We are doing great, thank you for asking! 🌟 Regarding your question, the apartment (Tonitza 11 A with terrace, located right in the city center at Str. Nicolae Tonitza nr. 11) is about 15-20 km away from Henri Coandă International Airport (OTP). Depending on traffic, the taxi or Uber ride usually takes around 30 to 45 minutes. Please let me know if you need any other information or tips for your stay!\"\n2026-12-11 19:15:11,113 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 19:15:11,333 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 1\n2026-12-11 19:15:11,367 [INFO] 🧠 Mesaj NOU #27817 (1 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Lo entregasteis o no?...\"\n2026-12-11 19:15:11,368 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 19:15:11,368 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 19:15:12,282 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 19:15:13,201 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! As we mentioned, since you checked out earlier today and placed the keys in the lockbox, the hair dryer was unfortunately no longer delivered to the apartment. We hope you have a safe and wonderful rest of your trip! 🌟\"",
-  "last_cloud_sync": "2026-12-11 19:25:15",
+  "raw_logs": "2026-12-11 18:33:23,162 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 18:33:23,739 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 All exact check-in and building access instructions, including details on how to find the building from the outside, are sent automatically via a dedicated message 1 day before your arrival. Let us know if you need anything else in the meantime!\"\n2026-12-11 18:43:46,937 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 18:43:47,127 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-11 18:54:14,163 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 18:54:14,355 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-11 19:04:37,812 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 19:04:37,998 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 2\n2026-12-11 19:04:38,029 [INFO] 🧠 Mesaj NOU #27814 (1 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Ya me dejasteis en el apartamento el secador?\nMesaj tradus: Did you already leave the hair dryer in...\"\n2026-12-11 19:04:38,030 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 19:04:38,030 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 19:04:46,214 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 19:04:46,721 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! Since you checked out earlier today and placed the keys in the lockbox, the hair dryer was unfortunately no longer delivered to the apartment as per your previous message. We hope you have a safe and wonderful rest of your trip! 🌟\"\n2026-12-11 19:04:46,723 [INFO] 🧠 Mesaj NOU #27813 (1 lipite) de la Francesco Regina (Tonitza 11 A with terrace): \"ciao tutto bene?quanto dista l’appartamento dall’aeroporto?\nMesaj tradus: Hi. How are you? How far ...\"\n2026-12-11 19:04:46,724 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 19:04:46,724 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 19:04:47,687 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 19:04:48,148 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Francesco Regina (Tonitza 11 A with terrace)]: \"Hello Francesco! We are doing great, thank you for asking! 🌟 Regarding your question, the apartment (Tonitza 11 A with terrace, located right in the city center at Str. Nicolae Tonitza nr. 11) is about 15-20 km away from Henri Coandă International Airport (OTP). Depending on traffic, the taxi or Uber ride usually takes around 30 to 45 minutes. Please let me know if you need any other information or tips for your stay!\"\n2026-12-11 19:15:11,113 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 19:15:11,333 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 1\n2026-12-11 19:15:11,367 [INFO] 🧠 Mesaj NOU #27817 (1 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Lo entregasteis o no?...\"\n2026-12-11 19:15:11,368 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 19:15:11,368 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 19:15:12,282 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 19:15:13,201 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! As we mentioned, since you checked out earlier today and placed the keys in the lockbox, the hair dryer was unfortunately no longer delivered to the apartment. We hope you have a safe and wonderful rest of your trip! 🌟\"\n2026-12-11 19:25:36,149 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 19:25:36,341 [INFO] 📊 Conversatii verificate: 71 | Rezervari cu mesaje NOI: 1\n2026-12-11 19:25:36,374 [INFO] 🧠 Mesaj NOU #27820 (1 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Tú me has dicho que las dejara ahí precisamente para dejarme el secador dentro del apartamento. Para...\"\n2026-12-11 19:25:36,375 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 19:25:36,375 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 19:25:37,638 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 19:25:38,150 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! I completely understand your frustration, and I sincerely apologize for the confusion and the inconvenience regarding the hair dryer. I have notified the manager directly about your message so he can review what happened and reach out to you personally right away. Thank you for your patience.\"\n2026-12-11 19:25:38,437 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
+  "last_cloud_sync": "2026-12-11 19:35:40",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
