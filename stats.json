@@ -1,11 +1,11 @@
 {
-  "updated_at": "11:36:43",
+  "updated_at": "11:47:09",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 13,
-    "time_saved_str": "57 min",
-    "actions_today": 19,
-    "last_check": "11:36"
+    "time_saved_str": "1h 3m",
+    "actions_today": 21,
+    "last_check": "11:47"
   },
   "core_agents": [
     {
@@ -24,7 +24,7 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "18 răspunsuri azi",
+      "worked_today": "19 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
       "metric_value": "22 mesaje"
     },
@@ -34,7 +34,7 @@
       "role": "Actualizează Google Sheets și anunță echipa la check-out / bagaje",
       "status": "Activ (Sync 15m)",
       "state": "working",
-      "worked_today": "1 update-uri azi",
+      "worked_today": "2 update-uri azi",
       "metric_label": "Google Sheets",
       "metric_value": "Live Dark UI"
     },
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "11 alerte azi",
+      "worked_today": "12 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -63,11 +63,11 @@
   "apartments": [
     {
       "name": "Old Town Victoriei 25",
-      "tasks_today": 8,
-      "tasks_total": 8,
-      "manual_minutes": 24,
+      "tasks_today": 9,
+      "tasks_total": 9,
+      "manual_minutes": 27,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "11:19",
+      "last_time": "11:26",
       "status": "working",
       "guest": "bucic anna (Check-in azi)",
       "urgenta_azi": false,
@@ -210,6 +210,156 @@
         }
       ],
       "mesaje_trimise_azi": 9
+    },
+    {
+      "name": "Magheru 29B 2BR",
+      "tasks_today": 4,
+      "tasks_total": 4,
+      "manual_minutes": 12,
+      "last_action": "Check-out înregistrat la ora 11:37 + Sync Tabel",
+      "last_time": "11:37",
+      "status": "working",
+      "guest": "Andrea Gonzalez",
+      "urgenta_azi": false,
+      "urgente_mesaje": [],
+      "mesaje_trimise": [
+        {
+          "date": "2026-12-11 11:37",
+          "time": "11:37",
+          "is_today": true,
+          "guest": "Andrea Gonzalez",
+          "guest_msg": "Después lo miro que ya nos fuimos del apartamento\n Mesaj tradus: I'll check it out later. We've alr...",
+          "text": "Hello Andrea! Thank you so much for letting us know, and safe travels! We have noted that you have checked out and placed the keys back in the lockbox. Have a wonderful rest of your trip!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-11 09:52",
+          "time": "09:52",
+          "is_today": true,
+          "guest": "Andrea Gonzalez",
+          "guest_msg": "Cuando tengáis una solución coordinada házmelo saber\n Mesaj tradus: When you have a coordinated sol...",
+          "text": "Hello Andrea! I completely understand your frustration and I am very sorry for the wait. I have immediately notified the property manager once again about your offer and the hairdryer, and he is actively coordinating right now to sort this out for you as quickly as possible. Thank you for your continued patience!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-11 09:42",
+          "time": "09:42",
+          "is_today": true,
+          "guest": "Andrea Gonzalez",
+          "guest_msg": "Hoy si que puedo dejarte la llave en el cajetín si quieres traerlo\n Mesaj tradus: Today, I can leave...",
+          "text": "Hello Andrea! Thank you so much for offering that. I have immediately notified the property manager about this so he can coordinate getting the hairdryer to you as soon as possible. Thank you for your kindness and patience!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-11 09:31",
+          "time": "09:31",
+          "is_today": true,
+          "guest": "Andrea Gonzalez",
+          "guest_msg": "Cuál es la solución entonces?\n Mesaj tradus: What's the solution then?...",
+          "text": "Hello Andrea! I completely understand your frustration. I have immediately notified the property manager once again about this, and he is actively coordinating with the team right now to get this resolved for you as quickly as possible. Thank you for your continued patience!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-10 22:58",
+          "time": "22:58",
+          "is_today": false,
+          "guest": "Andrea Gonzalez",
+          "guest_msg": "Hola, hemos llegado al apartamento y no estaba el secador en la puerta\n Mesaj tradus: Hi, we have ar...",
+          "text": "Hello Andrea! I am so sorry for this ongoing trouble with the hairdryer. I have immediately notified the property manager right away about this, and he is checking on it right now to coordinate the best solution for you. Thank you so much for your patience!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-10 13:37",
+          "time": "13:37",
+          "is_today": false,
+          "guest": "Andrea Gonzalez",
+          "guest_msg": "Vale gracias!!!\n Mesaj tradus: Okay, thanks!!!...",
+          "text": "You are very welcome, Andrea! Have a wonderful day, and please feel free to reach out if you need anything else before your return at 10:00 PM. 😊",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-10 13:26",
+          "time": "13:26",
+          "is_today": false,
+          "guest": "Andrea Gonzalez",
+          "guest_msg": "Puedes dejarlo si quieres pero estás seguro de que no se lo llevará nadie?\n Mesaj tradus: You can le...",
+          "text": "Hello Andrea! I have just informed the property manager right away about your concern regarding this. The manager is coordinating the solution for the electrical issue and hairdryer right now and will make sure everything is completely secure before you return at 10:00 PM. Thank you for your patience!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-10 13:06",
+          "time": "13:06",
+          "is_today": false,
+          "guest": "Andrea Gonzalez",
+          "guest_msg": "Hola, los enchufes siguen sin funcionar aún y el secador tampoco funciona. Podríais darnos otro? Nos...",
+          "text": "Hello Andrea! I am so sorry for this ongoing trouble with the outlets and the hairdryer. I have immediately notified the property manager right now about this urgent electrical issue and the hairdryer. The manager is checking it right away and will coordinate the best solution for you regarding the power and the hairdryer before you return at 10:00 PM. Thank you so much for your patience!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-09 00:51",
+          "time": "00:51",
+          "is_today": false,
+          "guest": "Andrea Gonzalez",
+          "guest_msg": "Gracias\n Mesaj tradus: Thank you...",
+          "text": "You're very welcome, Andrea! 😊 If you need anything else during your stay, please let us know. Have a wonderful time!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-09 00:41",
+          "time": "00:41",
+          "is_today": false,
+          "guest": "Andrea Gonzalez",
+          "guest_msg": "Hola! No funcionan ni los enchufes del baño ni los de la habitación\n Mesaj tradus: Hi! Neither the ...",
+          "text": "Hello Andrea! I am so sorry for this inconvenience! I have just notified the property manager right now, who is immediately checking the issue with the electrical system and will get back to you as quickly as possible to resolve it. Thank you for your patience!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 18:08",
+          "time": "18:08",
+          "is_today": false,
+          "guest": "Andrea Gonzalez",
+          "guest_msg": "Muchas gracias!!!\n Mesaj tradus: Thank you so much!!!...",
+          "text": "You're very welcome, Andrea! 😊 If you need anything at all before or during your stay, please don't hesitate to reach out. Have a wonderful day!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 10:00",
+          "time": "10:00",
+          "is_today": false,
+          "guest": "Florian Craciun",
+          "guest_msg": "Buna ziua, am eliberat apartamentul. Multumesc de gazduire, o zi buna!\n Mesaj tradus: Hello, I have ...",
+          "text": "Thank you so much, Florian! 😊 We are glad you enjoyed your stay with us at UrbanNest Bucharest. Safe travels and we hope to host you again in the future! 🌟",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-07 19:12",
+          "time": "19:12",
+          "is_today": false,
+          "guest": "Florian Craciun",
+          "guest_msg": "O sa fac checkout pana in ora 10:30, poate chiar mai devreme.\n Mesaj tradus: I will check out by 10:...",
+          "text": "Thank you for letting us know, Florian! Safe travels! When you leave, please remember to place the keys back inside the lockbox and scramble the code. We hope you enjoyed your stay with us at UrbanNest Bucharest and look forward to hosting you again! 😊",
+          "source": "Agent AI"
+        },
+        {
+          "date": "07 Dec 2026 15:5",
+          "time": "15:52",
+          "is_today": false,
+          "guest": "Florian Craciun",
+          "guest_msg": "",
+          "text": "That's wonderful to hear, Florian! 😊 Thank you so much for letting us know. If you need anything else during your stay, please don't hesitate to reach out. Have a fantastic stay and a wonderful day! 🌟",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "07 Dec 2026 10:5",
+          "time": "10:54",
+          "is_today": false,
+          "guest": "Florian Craciun",
+          "guest_msg": "",
+          "text": "You're very welcome, Florian! 😊 If you need anything else before your arrival, please don't hesitate to reach out. Have a wonderful day!",
+          "source": "5StarDesk"
+        }
+      ],
+      "mesaje_trimise_azi": 4
     },
     {
       "name": "Magheru 29C 2BR",
@@ -507,156 +657,6 @@
           "guest_msg": "Helloo\nHow are you ?\nThank you for all your beautiful messages!\nI have already paid the taxes\nAnd to...",
           "text": "Hello Charbel! 👋 Thank you so much for the kind words! We are glad to hear the city taxes are settled. We have noted that you will be checking out tomorrow at 11:00 AM. When leaving, please don't forget to place the keys back inside the lockbox and scramble the code. We hope you had a wonderful stay with us at UrbanNest Bucharest, and we wish you a safe and pleasant journey home! ✈️",
           "source": "Agent AI"
-        }
-      ],
-      "mesaje_trimise_azi": 3
-    },
-    {
-      "name": "Magheru 29B 2BR",
-      "tasks_today": 3,
-      "tasks_total": 3,
-      "manual_minutes": 9,
-      "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "11:18",
-      "status": "working",
-      "guest": "Andrea Gonzalez",
-      "urgenta_azi": false,
-      "urgente_mesaje": [],
-      "mesaje_trimise": [
-        {
-          "date": "2026-12-11 09:52",
-          "time": "09:52",
-          "is_today": true,
-          "guest": "Andrea Gonzalez",
-          "guest_msg": "Cuando tengáis una solución coordinada házmelo saber\n Mesaj tradus: When you have a coordinated sol...",
-          "text": "Hello Andrea! I completely understand your frustration and I am very sorry for the wait. I have immediately notified the property manager once again about your offer and the hairdryer, and he is actively coordinating right now to sort this out for you as quickly as possible. Thank you for your continued patience!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-11 09:42",
-          "time": "09:42",
-          "is_today": true,
-          "guest": "Andrea Gonzalez",
-          "guest_msg": "Hoy si que puedo dejarte la llave en el cajetín si quieres traerlo\n Mesaj tradus: Today, I can leave...",
-          "text": "Hello Andrea! Thank you so much for offering that. I have immediately notified the property manager about this so he can coordinate getting the hairdryer to you as soon as possible. Thank you for your kindness and patience!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-11 09:31",
-          "time": "09:31",
-          "is_today": true,
-          "guest": "Andrea Gonzalez",
-          "guest_msg": "Cuál es la solución entonces?\n Mesaj tradus: What's the solution then?...",
-          "text": "Hello Andrea! I completely understand your frustration. I have immediately notified the property manager once again about this, and he is actively coordinating with the team right now to get this resolved for you as quickly as possible. Thank you for your continued patience!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-10 22:58",
-          "time": "22:58",
-          "is_today": false,
-          "guest": "Andrea Gonzalez",
-          "guest_msg": "Hola, hemos llegado al apartamento y no estaba el secador en la puerta\n Mesaj tradus: Hi, we have ar...",
-          "text": "Hello Andrea! I am so sorry for this ongoing trouble with the hairdryer. I have immediately notified the property manager right away about this, and he is checking on it right now to coordinate the best solution for you. Thank you so much for your patience!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-10 13:37",
-          "time": "13:37",
-          "is_today": false,
-          "guest": "Andrea Gonzalez",
-          "guest_msg": "Vale gracias!!!\n Mesaj tradus: Okay, thanks!!!...",
-          "text": "You are very welcome, Andrea! Have a wonderful day, and please feel free to reach out if you need anything else before your return at 10:00 PM. 😊",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-10 13:26",
-          "time": "13:26",
-          "is_today": false,
-          "guest": "Andrea Gonzalez",
-          "guest_msg": "Puedes dejarlo si quieres pero estás seguro de que no se lo llevará nadie?\n Mesaj tradus: You can le...",
-          "text": "Hello Andrea! I have just informed the property manager right away about your concern regarding this. The manager is coordinating the solution for the electrical issue and hairdryer right now and will make sure everything is completely secure before you return at 10:00 PM. Thank you for your patience!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-10 13:06",
-          "time": "13:06",
-          "is_today": false,
-          "guest": "Andrea Gonzalez",
-          "guest_msg": "Hola, los enchufes siguen sin funcionar aún y el secador tampoco funciona. Podríais darnos otro? Nos...",
-          "text": "Hello Andrea! I am so sorry for this ongoing trouble with the outlets and the hairdryer. I have immediately notified the property manager right now about this urgent electrical issue and the hairdryer. The manager is checking it right away and will coordinate the best solution for you regarding the power and the hairdryer before you return at 10:00 PM. Thank you so much for your patience!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-09 00:51",
-          "time": "00:51",
-          "is_today": false,
-          "guest": "Andrea Gonzalez",
-          "guest_msg": "Gracias\n Mesaj tradus: Thank you...",
-          "text": "You're very welcome, Andrea! 😊 If you need anything else during your stay, please let us know. Have a wonderful time!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-09 00:41",
-          "time": "00:41",
-          "is_today": false,
-          "guest": "Andrea Gonzalez",
-          "guest_msg": "Hola! No funcionan ni los enchufes del baño ni los de la habitación\n Mesaj tradus: Hi! Neither the ...",
-          "text": "Hello Andrea! I am so sorry for this inconvenience! I have just notified the property manager right now, who is immediately checking the issue with the electrical system and will get back to you as quickly as possible to resolve it. Thank you for your patience!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 18:08",
-          "time": "18:08",
-          "is_today": false,
-          "guest": "Andrea Gonzalez",
-          "guest_msg": "Muchas gracias!!!\n Mesaj tradus: Thank you so much!!!...",
-          "text": "You're very welcome, Andrea! 😊 If you need anything at all before or during your stay, please don't hesitate to reach out. Have a wonderful day!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 10:00",
-          "time": "10:00",
-          "is_today": false,
-          "guest": "Florian Craciun",
-          "guest_msg": "Buna ziua, am eliberat apartamentul. Multumesc de gazduire, o zi buna!\n Mesaj tradus: Hello, I have ...",
-          "text": "Thank you so much, Florian! 😊 We are glad you enjoyed your stay with us at UrbanNest Bucharest. Safe travels and we hope to host you again in the future! 🌟",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-07 19:12",
-          "time": "19:12",
-          "is_today": false,
-          "guest": "Florian Craciun",
-          "guest_msg": "O sa fac checkout pana in ora 10:30, poate chiar mai devreme.\n Mesaj tradus: I will check out by 10:...",
-          "text": "Thank you for letting us know, Florian! Safe travels! When you leave, please remember to place the keys back inside the lockbox and scramble the code. We hope you enjoyed your stay with us at UrbanNest Bucharest and look forward to hosting you again! 😊",
-          "source": "Agent AI"
-        },
-        {
-          "date": "07 Dec 2026 15:5",
-          "time": "15:52",
-          "is_today": false,
-          "guest": "Florian Craciun",
-          "guest_msg": "",
-          "text": "That's wonderful to hear, Florian! 😊 Thank you so much for letting us know. If you need anything else during your stay, please don't hesitate to reach out. Have a fantastic stay and a wonderful day! 🌟",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "07 Dec 2026 10:5",
-          "time": "10:54",
-          "is_today": false,
-          "guest": "Florian Craciun",
-          "guest_msg": "",
-          "text": "You're very welcome, Florian! 😊 If you need anything else before your arrival, please don't hesitate to reach out. Have a wonderful day!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "07 Dec 2026 10:4",
-          "time": "10:44",
-          "is_today": false,
-          "guest": "Florian Craciun",
-          "guest_msg": "",
-          "text": "Hello Florian! 👋 For Airbnb reservations, we request and handle the city tax payment link directly through the Airbnb platform (Resolution Center) so you can pay easily and securely right inside the app. You will receive the payment request via Airbnb messages shortly. If you need any assistance with it, just let me know! 😊",
-          "source": "5StarDesk"
         }
       ],
       "mesaje_trimise_azi": 3
@@ -1908,6 +1908,27 @@
   ],
   "feed": [
     {
+      "time": "11:37",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-11 11:37:07,962 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "11:37",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-11 11:37:07,682 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! Than",
+      "type": "success"
+    },
+    {
+      "time": "11:37",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-11 11:37:04,921 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "11:26",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1941,31 +1962,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-11 11:26:33,311 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404",
       "type": "success"
-    },
-    {
-      "time": "11:26",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-11 11:26:33,210 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 5",
-      "type": "success"
-    },
-    {
-      "time": "11:26",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-11 11:26:32,216 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 2",
-      "type": "info"
-    },
-    {
-      "time": "11:16",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-11 11:16:08,003 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-11 10:55:20,963 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 10:55:20,963 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 10:55:22,116 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 10:55:22,650 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Chiriac Monica (Kogalniceanu 9 -1BR)]: \"You are very welcome, Chiriac! If you need anything else or have any other questions, please feel free to reach out. Have a wonderful day! 😊\"\n2026-12-11 11:05:44,986 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 11:05:45,193 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-11 11:16:07,830 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 11:16:08,003 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-11 11:26:31,984 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 11:26:32,216 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 2\n2026-12-11 11:26:32,251 [INFO] 🧠 Mesaj NOU #27753 (2 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Después lo miro que ya nos fuimos del apartamento\nMesaj tradus: I'll check it out later. We've alr...\"\n2026-12-11 11:26:32,252 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 11:26:32,252 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 11:26:33,209 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-11 11:26:33,210 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-11 11:26:33,210 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-11 11:26:33,210 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 11:26:33,310 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-11 11:26:33,311 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-11 11:26:33,311 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-11 11:26:33,311 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 11:26:33,405 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-11 11:26:33,406 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-11 11:26:33,406 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-11 11:26:33,407 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 11:26:40,228 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-11 11:26:40,229 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-11 11:26:40,230 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #27753: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}\n2026-12-11 11:26:40,232 [INFO] 🧠 Mesaj NOU #27755 (1 lipite) de la Rosantonella Graziano (Old Town Victoriei 25): \"i’ll explain everything from the beginning, we did a shower the first day and we realised that the w...\"\n2026-12-11 11:26:40,233 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 11:26:40,234 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 11:26:41,407 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 11:26:41,971 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Rosantonella Graziano (Old Town Victoriei 25)]: \"Dear Rosantonella, thank you for sharing your feedback with us. I am very sorry for the inconvenience and frustration you experienced regarding the water and the overall condition of the apartment. I have immediately escalated this entire matter to the property manager right now, and he will look into it promptly.\"\n2026-12-11 11:26:42,238 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
-  "last_cloud_sync": "2026-12-11 11:36:44",
+  "raw_logs": "2026-12-11 11:26:32,216 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 2\n2026-12-11 11:26:32,251 [INFO] 🧠 Mesaj NOU #27753 (2 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Después lo miro que ya nos fuimos del apartamento\nMesaj tradus: I'll check it out later. We've alr...\"\n2026-12-11 11:26:32,252 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 11:26:32,252 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 11:26:33,209 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-11 11:26:33,210 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-11 11:26:33,210 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-11 11:26:33,210 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 11:26:33,310 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-11 11:26:33,311 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-11 11:26:33,311 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-11 11:26:33,311 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 11:26:33,405 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-11 11:26:33,406 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-11 11:26:33,406 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-11 11:26:33,407 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 11:26:40,228 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-11 11:26:40,229 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-11 11:26:40,230 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #27753: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}\n2026-12-11 11:26:40,232 [INFO] 🧠 Mesaj NOU #27755 (1 lipite) de la Rosantonella Graziano (Old Town Victoriei 25): \"i’ll explain everything from the beginning, we did a shower the first day and we realised that the w...\"\n2026-12-11 11:26:40,233 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 11:26:40,234 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 11:26:41,407 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 11:26:41,971 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Rosantonella Graziano (Old Town Victoriei 25)]: \"Dear Rosantonella, thank you for sharing your feedback with us. I am very sorry for the inconvenience and frustration you experienced regarding the water and the overall condition of the apartment. I have immediately escalated this entire matter to the property manager right now, and he will look into it promptly.\"\n2026-12-11 11:26:42,238 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-11 11:37:04,717 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 11:37:04,921 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1\n2026-12-11 11:37:04,953 [INFO] 🧠 Mesaj NOU #27753 (2 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Después lo miro que ya nos fuimos del apartamento\nMesaj tradus: I'll check it out later. We've alr...\"\n2026-12-11 11:37:04,954 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 11:37:04,954 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 11:37:07,061 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 11:37:07,682 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! Thank you so much for letting us know, and safe travels! We have noted that you have checked out and placed the keys back in the lockbox. Have a wonderful rest of your trip!\"\n2026-12-11 11:37:07,962 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+  "last_cloud_sync": "2026-12-11 11:47:09",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
