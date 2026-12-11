@@ -1,11 +1,11 @@
 {
-  "updated_at": "10:33:53",
+  "updated_at": "10:44:33",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 13,
-    "time_saved_str": "30 min",
-    "actions_today": 10,
-    "last_check": "10:33"
+    "time_saved_str": "39 min",
+    "actions_today": 13,
+    "last_check": "10:44"
   },
   "core_agents": [
     {
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "9 răspunsuri azi",
+      "worked_today": "12 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "7 mesaje"
+      "metric_value": "15 mesaje"
     },
     {
       "id": "clean",
@@ -55,12 +55,162 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "10 alerte azi",
+      "worked_today": "11 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
   ],
   "apartments": [
+    {
+      "name": "Old Town Victoriei 25",
+      "tasks_today": 5,
+      "tasks_total": 5,
+      "manual_minutes": 15,
+      "last_action": "A trimis răspuns automat oaspetelui",
+      "last_time": "10:33",
+      "status": "working",
+      "guest": "bucic anna (Check-in azi)",
+      "urgenta_azi": false,
+      "urgente_mesaje": [],
+      "mesaje_trimise": [
+        {
+          "date": "2026-12-11 10:34",
+          "time": "10:34",
+          "is_today": true,
+          "guest": "Rosantonella Graziano",
+          "guest_msg": "Non era allagato | I ragazzi salivamo sopra in un altro appartamento a farsi la doccia | Hanno fatto...",
+          "text": "Dear Rosantonella, thank you for your clarification. I have immediately informed the manager about this entire situation, and he will look into the matter and get back to you shortly. Thank you for your patience.",
+          "source": "Agent AI"
+        },
+        {
+          "date": "11 Dec 2026 10:2",
+          "time": "10:22",
+          "is_today": true,
+          "guest": "Rosantonella Graziano",
+          "guest_msg": "",
+          "text": "You flooded the apartment, how was this possible?",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "11 Dec 2026 10:2",
+          "time": "10:23",
+          "is_today": true,
+          "guest": "Rosantonella Graziano",
+          "guest_msg": "",
+          "text": "You asked for extra towels, water, I told you this is not standard and you have to pay the cleaning company. They did as you asked but there was no moment left for them",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "11 Dec 2026 10:2",
+          "time": "10:24",
+          "is_today": true,
+          "guest": "Rosantonella Graziano",
+          "guest_msg": "",
+          "text": "How did you flood the apartment?",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "11 Dec 2026 10:2",
+          "time": "10:25",
+          "is_today": true,
+          "guest": "Rosantonella Graziano",
+          "guest_msg": "",
+          "text": "This is unacceptable",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "11 Dec 2026 10:2",
+          "time": "10:27",
+          "is_today": true,
+          "guest": "Rosantonella Graziano",
+          "guest_msg": "",
+          "text": "Seriously? How convenient it is to say this. Why you didn't tell us immediately? Why you didn't stop and wait for a solution we could offer immediately. You preferred to flood an apartment? Is this normal?!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "2026-12-10 17:46",
+          "time": "17:46",
+          "is_today": false,
+          "guest": "Rosantonella Graziano",
+          "guest_msg": "Buonasera Alle 10...",
+          "text": "Good evening, Rosantonella! Thank you for letting us know. Safe travels! Please remember to leave the keys inside the lockbox and scramble the code when you depart. We hope to host you again!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 01:55",
+          "time": "01:55",
+          "is_today": false,
+          "guest": "Lucrezia Caliccia",
+          "guest_msg": "I'd like to request check-in at 10:00 - 11:00. Is this ok?...",
+          "text": "Hello Lucrezia! ☀️ Standard check-in starts at 3:00 PM (15:00), but if you arrive between 10:00 and 11:00 AM, you are welcome to drop off your luggage inside the apartment once the previous guests check out at 11:00 AM, provided you leave the key back in the lockbox for our cleaning team. We will do our absolute best to have the apartment ready for you as early as possible, and we'll let you know the moment cleaning is finished! Let me know if you need anything else! 😊",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 00:43",
+          "time": "00:43",
+          "is_today": false,
+          "guest": "Hugo Lahoz Tejero",
+          "guest_msg": "I'd like to request check-in at 15:00 - 16:00. Is this ok?...",
+          "text": "Hello Hugo! 👋 Yes, that is totally fine. Standard check-in starts at 15:00, so you can easily arrive anytime between 15:00 and 16:00 (or later) via self check-in. All the exact access instructions and key details will be sent to you automatically 1 day before your arrival. Let me know if you need anything else! 🏙️",
+          "source": "Agent AI"
+        },
+        {
+          "date": "07 Dec 2026 13:5",
+          "time": "13:56",
+          "is_today": false,
+          "guest": "Lucrezia Caliccia",
+          "guest_msg": "",
+          "text": "Hello Lucrezia! ☀️ All check-in instructions and access details are sent automatically via the Booking.com messaging app 1 day before your arrival. Regarding your luggage, since your check-in is on December 11, you are welcome to drop off your bags inside the apartment after 11:00 AM once the previous guests check out, on the strict condition that you place the key back inside the lockbox immediately after leaving them so our cleaning team can access the apartment. We will also let you know as soon as the cleaning is finished and the apartment is ready for you! Let me know if you need anything else! 😊",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "07 Dec 2026 13:4",
+          "time": "13:46",
+          "is_today": false,
+          "guest": "Lucrezia Caliccia",
+          "guest_msg": "",
+          "text": "Hello Lucrezia! ☀️ Standard check-in starts at 15:00 (3:00 PM) and you can check in easily anytime after that using our self check-in system. Please note that all exact check-in instructions and access details are sent automatically via a dedicated message 1 day before your arrival. Let me know if you have any other questions! 😊",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "05 Dec 2026 04:0",
+          "time": "04:05",
+          "is_today": false,
+          "guest": "Gabriel Pasitoniu",
+          "guest_msg": "",
+          "text": "Thank you very much, Gabriel! We have noted your payment. If you have any questions or need further assistance before your arrival, please don't hesitate to reach out!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "05 Dec 2026 03:4",
+          "time": "03:45",
+          "is_today": false,
+          "guest": "Gabriel Pasitoniu",
+          "guest_msg": "",
+          "text": "Hello Gabriel! Here are the Wise details for the city tax payment:\n\n• Wise tag: @alexandrup80\n• Payment link: https://wise.com/pay/me/alexandrup80\n\nPlease let us know once completed. Thank you!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "05 Dec 2026 03:3",
+          "time": "03:35",
+          "is_today": false,
+          "guest": "Gabriel Pasitoniu",
+          "guest_msg": "",
+          "text": "Hello Gabriel! For the city tax, unfortunately we cannot accept cash payments inside the apartment as our payments are handled digitally. Since your reservation is on Booking.com, you can easily pay via bank transfer in EUR, Revolut, Wise, or PayPal. Would you prefer us to send you the details for one of these payment methods?",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "04 Dec 2026 11:1",
+          "time": "11:14",
+          "is_today": false,
+          "guest": "Katharina Grin",
+          "guest_msg": "",
+          "text": "Hello Katharina! 😊 That's no problem at all. You can easily check in anytime after 15:00 using our self check-in system. All the exact access instructions and key details will be sent to you automatically 1 day before your arrival. Have a wonderful trip, and we look forward to hosting you!",
+          "source": "5StarDesk"
+        }
+      ],
+      "mesaje_trimise_azi": 6
+    },
     {
       "name": "Magheru 29C 2BR",
       "tasks_today": 4,
@@ -362,120 +512,6 @@
       "mesaje_trimise_azi": 3
     },
     {
-      "name": "Old Town Victoriei 25",
-      "tasks_today": 2,
-      "tasks_total": 2,
-      "manual_minutes": 6,
-      "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "10:23",
-      "status": "working",
-      "guest": "bucic anna (Check-in azi)",
-      "urgenta_azi": false,
-      "urgente_mesaje": [],
-      "mesaje_trimise": [
-        {
-          "date": "11 Dec 2026 10:2",
-          "time": "10:22",
-          "is_today": true,
-          "guest": "Rosantonella Graziano",
-          "guest_msg": "",
-          "text": "You flooded the apartment, how was this possible?",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "11 Dec 2026 10:2",
-          "time": "10:23",
-          "is_today": true,
-          "guest": "Rosantonella Graziano",
-          "guest_msg": "",
-          "text": "You asked for extra towels, water, I told you this is not standard and you have to pay the cleaning company. They did as you asked but there was no moment left for them",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "2026-12-10 17:46",
-          "time": "17:46",
-          "is_today": false,
-          "guest": "Rosantonella Graziano",
-          "guest_msg": "Buonasera Alle 10...",
-          "text": "Good evening, Rosantonella! Thank you for letting us know. Safe travels! Please remember to leave the keys inside the lockbox and scramble the code when you depart. We hope to host you again!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 01:55",
-          "time": "01:55",
-          "is_today": false,
-          "guest": "Lucrezia Caliccia",
-          "guest_msg": "I'd like to request check-in at 10:00 - 11:00. Is this ok?...",
-          "text": "Hello Lucrezia! ☀️ Standard check-in starts at 3:00 PM (15:00), but if you arrive between 10:00 and 11:00 AM, you are welcome to drop off your luggage inside the apartment once the previous guests check out at 11:00 AM, provided you leave the key back in the lockbox for our cleaning team. We will do our absolute best to have the apartment ready for you as early as possible, and we'll let you know the moment cleaning is finished! Let me know if you need anything else! 😊",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 00:43",
-          "time": "00:43",
-          "is_today": false,
-          "guest": "Hugo Lahoz Tejero",
-          "guest_msg": "I'd like to request check-in at 15:00 - 16:00. Is this ok?...",
-          "text": "Hello Hugo! 👋 Yes, that is totally fine. Standard check-in starts at 15:00, so you can easily arrive anytime between 15:00 and 16:00 (or later) via self check-in. All the exact access instructions and key details will be sent to you automatically 1 day before your arrival. Let me know if you need anything else! 🏙️",
-          "source": "Agent AI"
-        },
-        {
-          "date": "07 Dec 2026 13:5",
-          "time": "13:56",
-          "is_today": false,
-          "guest": "Lucrezia Caliccia",
-          "guest_msg": "",
-          "text": "Hello Lucrezia! ☀️ All check-in instructions and access details are sent automatically via the Booking.com messaging app 1 day before your arrival. Regarding your luggage, since your check-in is on December 11, you are welcome to drop off your bags inside the apartment after 11:00 AM once the previous guests check out, on the strict condition that you place the key back inside the lockbox immediately after leaving them so our cleaning team can access the apartment. We will also let you know as soon as the cleaning is finished and the apartment is ready for you! Let me know if you need anything else! 😊",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "07 Dec 2026 13:4",
-          "time": "13:46",
-          "is_today": false,
-          "guest": "Lucrezia Caliccia",
-          "guest_msg": "",
-          "text": "Hello Lucrezia! ☀️ Standard check-in starts at 15:00 (3:00 PM) and you can check in easily anytime after that using our self check-in system. Please note that all exact check-in instructions and access details are sent automatically via a dedicated message 1 day before your arrival. Let me know if you have any other questions! 😊",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "05 Dec 2026 04:0",
-          "time": "04:05",
-          "is_today": false,
-          "guest": "Gabriel Pasitoniu",
-          "guest_msg": "",
-          "text": "Thank you very much, Gabriel! We have noted your payment. If you have any questions or need further assistance before your arrival, please don't hesitate to reach out!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "05 Dec 2026 03:4",
-          "time": "03:45",
-          "is_today": false,
-          "guest": "Gabriel Pasitoniu",
-          "guest_msg": "",
-          "text": "Hello Gabriel! Here are the Wise details for the city tax payment:\n\n• Wise tag: @alexandrup80\n• Payment link: https://wise.com/pay/me/alexandrup80\n\nPlease let us know once completed. Thank you!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "05 Dec 2026 03:3",
-          "time": "03:35",
-          "is_today": false,
-          "guest": "Gabriel Pasitoniu",
-          "guest_msg": "",
-          "text": "Hello Gabriel! For the city tax, unfortunately we cannot accept cash payments inside the apartment as our payments are handled digitally. Since your reservation is on Booking.com, you can easily pay via bank transfer in EUR, Revolut, Wise, or PayPal. Would you prefer us to send you the details for one of these payment methods?",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "04 Dec 2026 11:1",
-          "time": "11:14",
-          "is_today": false,
-          "guest": "Katharina Grin",
-          "guest_msg": "",
-          "text": "Hello Katharina! 😊 That's no problem at all. You can easily check in anytime after 15:00 using our self check-in system. All the exact access instructions and key details will be sent to you automatically 1 day before your arrival. Have a wonderful trip, and we look forward to hosting you!",
-          "source": "5StarDesk"
-        }
-      ],
-      "mesaje_trimise_azi": 2
-    },
-    {
       "name": "Kogalniceanu 9 1BR",
       "tasks_today": 1,
       "tasks_total": 1,
@@ -605,13 +641,13 @@
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-07 15:11",
+          "date": "07 Dec 2026 15:1",
           "time": "15:11",
           "is_today": false,
           "guest": "Charbel Turk",
-          "guest_msg": "Hello\nHow are you?\nOkay thank you I’ll be arriving at 9pm...",
+          "guest_msg": "",
           "text": "Hello Charbel! 👋 We are doing great, thank you! There is no problem at all with arriving at 9 PM—you can easily check in anytime after 3:00 PM using our self check-in system. Please note that exact access instructions and key details will be sent to you automatically 1 day before your arrival. Let us know if you need anything else before then! Have a wonderful trip! ✈️",
-          "source": "Agent AI"
+          "source": "5StarDesk"
         },
         {
           "date": "07 Dec 2026 03:5",
@@ -630,9 +666,9 @@
       "tasks_today": 0,
       "tasks_total": 0,
       "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
+      "last_action": "A analizat mesajul oaspetelui",
+      "last_time": "10:24",
+      "status": "working",
       "guest": "Denisa Ghib (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
@@ -1863,64 +1899,64 @@
   ],
   "feed": [
     {
-      "time": "10:23",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-11 10:23:51,224 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "10:13",
+      "time": "10:34",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-11 10:13:28,494 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+      "desc": "2026-12-11 10:34:31,424 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
       "type": "success"
     },
     {
-      "time": "10:13",
+      "time": "10:34",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-11 10:13:28,178 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"Hi Sila! 😊 I complet",
+      "desc": "2026-12-11 10:34:30,785 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #64762 (Apartament UrbanNest)]: \"Thank you so mu",
       "type": "success"
     },
     {
-      "time": "10:13",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-11 10:13:26,428 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "10:03",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-11 10:03:03,716 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "09:52",
+      "time": "10:34",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-11 09:52:40,555 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+      "desc": "2026-12-11 10:34:27,091 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'me",
       "type": "success"
     },
     {
-      "time": "09:52",
+      "time": "10:34",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-11 09:52:40,319 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! I co",
+      "desc": "2026-12-11 10:34:27,007 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404",
       "type": "success"
     },
     {
-      "time": "09:52",
+      "time": "10:34",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-11 10:34:26,918 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 5",
+      "type": "success"
+    },
+    {
+      "time": "10:34",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-11 10:34:24,302 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "10:34",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-11 10:34:24,056 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Rosantonella Graziano (Old Town Victoriei 25)]: \"Dear Ro",
+      "type": "success"
+    },
+    {
+      "time": "10:34",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-11 09:52:38,675 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1",
+      "desc": "2026-12-11 10:34:17,584 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 2",
       "type": "info"
     }
   ],
-  "raw_logs": "2026-12-11 09:31:49,461 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 09:31:49,461 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 09:31:50,380 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 09:31:51,172 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! I completely understand your frustration. I have immediately notified the property manager once again about this, and he is actively coordinating with the team right now to get this resolved for you as quickly as possible. Thank you for your continued patience!\"\n2026-12-11 09:31:51,484 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-11 09:42:14,254 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 09:42:14,467 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1\n2026-12-11 09:42:14,500 [INFO] 🧠 Mesaj NOU #27659 (1 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Hoy si que puedo dejarte la llave en el cajetín si quieres traerlo\nMesaj tradus: Today, I can leave...\"\n2026-12-11 09:42:14,501 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 09:42:14,501 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 09:42:15,523 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 09:42:16,038 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! Thank you so much for offering that. I have immediately notified the property manager about this so he can coordinate getting the hairdryer to you as soon as possible. Thank you for your kindness and patience!\"\n2026-12-11 09:42:16,300 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-11 09:52:38,489 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 09:52:38,675 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1\n2026-12-11 09:52:38,708 [INFO] 🧠 Mesaj NOU #27663 (1 lipite) de la Andrea Gonzalez (Magheru 29B -2BR): \"Cuando tengáis una solución coordinada házmelo saber\nMesaj tradus: When you have a coordinated sol...\"\n2026-12-11 09:52:38,709 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 09:52:38,709 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 09:52:39,713 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 09:52:40,319 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! I completely understand your frustration and I am very sorry for the wait. I have immediately notified the property manager once again about your offer and the hairdryer, and he is actively coordinating right now to sort this out for you as quickly as possible. Thank you for your continued patience!\"\n2026-12-11 09:52:40,555 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-11 10:03:03,539 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 10:03:03,716 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-11 10:13:26,222 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 10:13:26,428 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1\n2026-12-11 10:13:26,459 [INFO] 🧠 Mesaj NOU #27675 (1 lipite) de la Sila Duman (Kogalniceanu 9 -1BR): \"Merhaba Alexandru. Bilgilendirme için teşekkür ederim. Daha önce size bahsetmiştim sabah 7de Bükreş’...\"\n2026-12-11 10:13:26,460 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 10:13:26,460 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 10:13:27,631 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 10:13:28,178 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"Hi Sila! 😊 I completely understand that after a 12-hour journey arriving at 7:00 AM will be quite tiring. Standard check-in starts at 3:00 PM (15:00), and we will do our best to have the apartment ready before then as soon as our cleaning team finishes! Please note that if you arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment while cleaning is in progress, on the condition that you leave the key back in the lockbox for the cleaners. We will notify you the moment the apartment is fully ready for you! 🌟\"\n2026-12-11 10:13:28,494 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-11 10:23:51,004 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 10:23:51,224 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-11 10:33:53",
+  "raw_logs": "2026-12-11 10:13:26,428 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1\n2026-12-11 10:13:26,459 [INFO] 🧠 Mesaj NOU #27675 (1 lipite) de la Sila Duman (Kogalniceanu 9 -1BR): \"Merhaba Alexandru. Bilgilendirme için teşekkür ederim. Daha önce size bahsetmiştim sabah 7de Bükreş’...\"\n2026-12-11 10:13:26,460 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 10:13:26,460 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 10:13:27,631 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 10:13:28,178 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"Hi Sila! 😊 I completely understand that after a 12-hour journey arriving at 7:00 AM will be quite tiring. Standard check-in starts at 3:00 PM (15:00), and we will do our best to have the apartment ready before then as soon as our cleaning team finishes! Please note that if you arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment while cleaning is in progress, on the condition that you leave the key back in the lockbox for the cleaners. We will notify you the moment the apartment is fully ready for you! 🌟\"\n2026-12-11 10:13:28,494 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-11 10:23:51,004 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 10:23:51,224 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-11 10:34:17,383 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-11 10:34:17,584 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 2\n2026-12-11 10:34:17,617 [INFO] 🧠 Mesaj NOU #27698 (5 lipite) de la Rosantonella Graziano (Old Town Victoriei 25): \"Non era allagato | I ragazzi salivamo sopra in un altro appartamento a farsi la doccia | Hanno fatto...\"\n2026-12-11 10:34:17,618 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 10:34:17,618 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 10:34:23,529 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 10:34:24,056 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Rosantonella Graziano (Old Town Victoriei 25)]: \"Dear Rosantonella, thank you for your clarification. I have immediately informed the manager about this entire situation, and he will look into the matter and get back to you shortly. Thank you for your patience.\"\n2026-12-11 10:34:24,302 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-11 10:34:24,302 [INFO] 🧠 Mesaj NOU #27686 (1 lipite) de la Oaspete #64762 (Apartament UrbanNest): \"Guten Tag, wir sind jetzt losgegangen der Schlüssel steckt. In der Box. Vielen Dank für alles. Ich w...\"\n2026-12-11 10:34:24,303 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-11 10:34:24,303 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 10:34:26,917 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-11 10:34:26,918 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-11 10:34:26,918 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-11 10:34:26,918 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 10:34:27,006 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-11 10:34:27,007 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-11 10:34:27,007 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-11 10:34:27,007 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 10:34:27,090 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-11 10:34:27,091 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-11 10:34:27,091 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-11 10:34:27,092 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-11 10:34:30,268 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-11 10:34:30,785 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #64762 (Apartament UrbanNest)]: \"Thank you so much, Oaspete! We truly appreciate your kind feedback and for taking good care of the apartment and placing the key back in the lockbox (please don't forget to scramble the code dial if you haven't already). We wish you a safe and pleasant journey back home, and we would be delighted to welcome you again in the future! All the best! 🌟\"\n2026-12-11 10:34:31,424 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+  "last_cloud_sync": "2026-12-11 10:44:33",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
