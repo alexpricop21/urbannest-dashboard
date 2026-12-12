@@ -1,11 +1,11 @@
 {
-  "updated_at": "12:05:30",
+  "updated_at": "12:15:56",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 12,
     "time_saved_str": "1h 21m",
     "actions_today": 27,
-    "last_check": "12:05"
+    "last_check": "12:15"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "24 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "20 mesaje"
+      "metric_value": "21 mesaje"
     },
     {
       "id": "clean",
@@ -895,12 +895,21 @@
       "tasks_total": 2,
       "manual_minutes": 6,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "11:34",
+      "last_time": "12:02",
       "status": "working",
       "guest": "Κωνσταντίνος Δέδες (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-12 12:05",
+          "time": "12:05",
+          "is_today": true,
+          "guest": "Κωνσταντίνος Δέδες",
+          "guest_msg": "All good thanks we are in !...",
+          "text": "Wonderful, Κωνσταντίνος! 🎉 So glad to hear you're inside safely. Enjoy your stay at Tonitza 11 A with terrace! If you need anything at all during your time here, please don't hesitate to reach out. Have a fantastic time in Bucharest! 🌆✨",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-12 11:34",
           "time": "11:34",
@@ -1026,18 +1035,9 @@
           "guest_msg": "",
           "text": "Hi Alex! Thank you for letting us know. I have immediately informed the manager about this, and he will get back to you in the shortest time possible! Let us know if you need anything else in the meantime.",
           "source": "5StarDesk"
-        },
-        {
-          "date": "08 Dec 2026 00:2",
-          "time": "00:22",
-          "is_today": false,
-          "guest": "Alex Brook",
-          "guest_msg": "",
-          "text": "Hi Alex! I am so sorry for the trouble with the Wi-Fi. I have just notified the property manager right now, who is immediately checking the issue and will get back to you as quickly as possible to get it sorted out! Thank you for your patience.",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 2
+      "mesaje_trimise_azi": 3
     },
     {
       "name": "Biserica Amzei 27",
@@ -1881,6 +1881,20 @@
   ],
   "feed": [
     {
+      "time": "12:05",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-12 12:05:54,911 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Κωνσταντίνος Δέδες (Tonitza 11 A with terrace)]: \"Wonder",
+      "type": "success"
+    },
+    {
+      "time": "12:05",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-12 12:05:53,246 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "11:55",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1921,24 +1935,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-12 11:24:12,357 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': ",
       "type": "success"
-    },
-    {
-      "time": "11:23",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-12 11:23:53,194 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'me",
-      "type": "success"
-    },
-    {
-      "time": "11:23",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-12 11:23:53,098 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-12 11:03:03,981 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-12 11:13:28,209 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 11:13:28,385 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-12 11:23:51,990 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 11:23:52,183 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-12 11:23:52,221 [INFO] 🧠 Mesaj NOU #27957 (1 lipite) de la Κωνσταντίνος Δέδες (Tonitza 11 A with terrace): \"Hello we are waiting outside of the entrance and we can’t get in . Is there is someone to open us an...\"\n2026-12-12 11:23:52,222 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 11:23:52,222 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 11:23:52,971 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-12 11:23:52,972 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-12 11:23:52,972 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-12 11:23:52,973 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 11:23:53,097 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-12 11:23:53,098 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-12 11:23:53,098 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-12 11:23:53,098 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 11:23:53,193 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-12 11:23:53,194 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-12 11:23:53,194 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-12 11:23:53,194 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 11:24:12,356 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-12 11:24:12,357 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-12 11:24:12,358 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #27957: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}\n2026-12-12 11:34:36,407 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 11:34:36,603 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-12 11:34:36,636 [INFO] 🧠 Mesaj NOU #27957 (1 lipite) de la Κωνσταντίνος Δέδες (Tonitza 11 A with terrace): \"Hello we are waiting outside of the entrance and we can’t get in . Is there is someone to open us an...\"\n2026-12-12 11:34:36,637 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 11:34:36,637 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 11:34:38,919 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 11:34:39,514 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Κωνσταντίνος Δέδες (Tonitza 11 A with terrace)]: \"Hello Κωνσταντίνος! 👋 I am so sorry for the trouble with entering the building! I have just notified the property manager right now, who is immediately checking the issue and will get back to you and assist you right away. Hang on just a moment!\"\n2026-12-12 11:34:39,779 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-12 11:45:03,828 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 11:45:04,058 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-12 11:55:28,722 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 11:55:28,926 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-12 12:05:30",
+  "raw_logs": "2026-12-12 11:23:52,222 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 11:23:52,971 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-12 11:23:52,972 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-12 11:23:52,972 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-12 11:23:52,973 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 11:23:53,097 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-12 11:23:53,098 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-12 11:23:53,098 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-12 11:23:53,098 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 11:23:53,193 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-12 11:23:53,194 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-12 11:23:53,194 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-12 11:23:53,194 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 11:24:12,356 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-12 11:24:12,357 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-12 11:24:12,358 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #27957: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}\n2026-12-12 11:34:36,407 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 11:34:36,603 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-12 11:34:36,636 [INFO] 🧠 Mesaj NOU #27957 (1 lipite) de la Κωνσταντίνος Δέδες (Tonitza 11 A with terrace): \"Hello we are waiting outside of the entrance and we can’t get in . Is there is someone to open us an...\"\n2026-12-12 11:34:36,637 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 11:34:36,637 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 11:34:38,919 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 11:34:39,514 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Κωνσταντίνος Δέδες (Tonitza 11 A with terrace)]: \"Hello Κωνσταντίνος! 👋 I am so sorry for the trouble with entering the building! I have just notified the property manager right now, who is immediately checking the issue and will get back to you and assist you right away. Hang on just a moment!\"\n2026-12-12 11:34:39,779 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-12 11:45:03,828 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 11:45:04,058 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-12 11:55:28,722 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 11:55:28,926 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-12 12:05:53,053 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 12:05:53,246 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-12 12:05:53,279 [INFO] 🧠 Mesaj NOU #27960 (1 lipite) de la Κωνσταντίνος Δέδες (Tonitza 11 A with terrace): \"All good thanks we are in !...\"\n2026-12-12 12:05:53,280 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 12:05:53,280 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 12:05:54,371 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 12:05:54,911 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Κωνσταντίνος Δέδες (Tonitza 11 A with terrace)]: \"Wonderful, Κωνσταντίνος! 🎉 So glad to hear you're inside safely. Enjoy your stay at Tonitza 11 A with terrace! If you need anything at all during your time here, please don't hesitate to reach out. Have a fantastic time in Bucharest! 🌆✨\"",
+  "last_cloud_sync": "2026-12-12 12:15:56",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
