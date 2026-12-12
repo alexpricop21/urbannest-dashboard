@@ -1,11 +1,11 @@
 {
-  "updated_at": "16:05:39",
+  "updated_at": "16:16:24",
   "summary": {
     "apartments_count": 13,
-    "conversations_monitored": 15,
-    "time_saved_str": "2h 6m",
-    "actions_today": 42,
-    "last_check": "16:05"
+    "conversations_monitored": 16,
+    "time_saved_str": "2h 9m",
+    "actions_today": 43,
+    "last_check": "16:16"
   },
   "core_agents": [
     {
@@ -14,7 +14,7 @@
       "role": "Verifică rezervările și mesajele noi din Airbnb & Booking",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "15 discuții azi",
+      "worked_today": "16 discuții azi",
       "metric_label": "Rezervări active azi",
       "metric_value": "8 check-in/out"
     },
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "39 răspunsuri azi",
+      "worked_today": "40 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "42 mesaje"
+      "metric_value": "43 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "14 alerte azi",
+      "worked_today": "11 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -923,21 +923,21 @@
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-08 11:23",
-          "time": "11:23",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Όταν γυρίσουμε θα σου στειλω μυνημα\n Mesaj tradus: When we get back, I'll send you a message....",
-          "text": "Sounds good, George! Take your time and just drop us a message when you're back. Have a lovely afternoon out of town! 🌟",
-          "source": "Agent AI"
-        },
-        {
           "date": "09 Dec 2026 19:3",
           "time": "19:39",
           "is_today": false,
           "guest": "Balaceanu Sebi",
           "guest_msg": "",
           "text": "Thank you very much for letting us know! We will verify the payment shortly and confirm everything. Have a wonderful day! 😊",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "08 Dec 2026 11:2",
+          "time": "11:23",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "",
+          "text": "Sounds good, George! Take your time and just drop us a message when you're back. Have a lovely afternoon out of town! 🌟",
           "source": "5StarDesk"
         },
         {
@@ -1041,11 +1041,11 @@
     },
     {
       "name": "Magheru 29A 2BR",
-      "tasks_today": 1,
-      "tasks_total": 1,
-      "manual_minutes": 3,
+      "tasks_today": 2,
+      "tasks_total": 2,
+      "manual_minutes": 6,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "15:50",
+      "last_time": "15:55",
       "status": "working",
       "guest": "Mert Can",
       "urgenta_azi": false,
@@ -1881,6 +1881,41 @@
   ],
   "feed": [
     {
+      "time": "16:06",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-12 16:06:22,934 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': ",
+      "type": "success"
+    },
+    {
+      "time": "16:06",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-12 16:06:03,523 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'me",
+      "type": "success"
+    },
+    {
+      "time": "16:06",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-12 16:06:03,428 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404",
+      "type": "success"
+    },
+    {
+      "time": "16:06",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-12 16:06:03,329 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 5",
+      "type": "success"
+    },
+    {
+      "time": "16:06",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-12 16:06:02,570 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "15:55",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1900,45 +1935,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-12 15:55:33,399 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1",
       "type": "info"
-    },
-    {
-      "time": "15:45",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-12 15:45:09,082 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "15:34",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-12 15:34:44,256 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "15:24",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-12 15:24:19,772 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Flavia Maggio (Rigas29 -2BR)]: \"Hello Flavia! ✈️ The mos",
-      "type": "success"
-    },
-    {
-      "time": "15:24",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-12 15:24:17,789 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "15:24",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-12 15:24:17,179 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 Standard check",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-12 15:03:24,501 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-12 15:13:48,679 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 15:13:48,876 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-12 15:13:48,919 [INFO] 🧠 Mesaj NOU #28022 (1 lipite) de la Flavia Maggio (Rigas29 -2BR): \"Ok grazie mille...\"\n2026-12-12 15:13:48,921 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 15:13:48,921 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 15:13:49,885 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 15:13:50,520 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Flavia Maggio (Rigas29 -2BR)]: \"You are very welcome, Flavia! 😊 Let us know if you need anything else before your arrival tomorrow. Have a wonderful day!\"\n2026-12-12 15:24:15,085 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 15:24:15,264 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 2\n2026-12-12 15:24:15,294 [INFO] 🧠 Mesaj NOU #28029 (4 lipite) de la Mert Can (Magheru 29A -2BR): \"Halo :) | Ist es möglich bitte morgen gegen 12-13 Uhr auszuchecken?\nMesaj tradus: Is it possible to...\"\n2026-12-12 15:24:15,295 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 15:24:15,295 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 15:24:16,616 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 15:24:17,179 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 Standard check-out is by 11:00 AM because our cleaning team is scheduled to prepare the apartment. I cannot confirm a late check-out right now, but I am checking immediately with the property manager and will get back to you shortly to let you know if it's possible. Upon departure, please remember to place the keys back inside the lockbox.\"\n2026-12-12 15:24:17,789 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-12 15:24:17,789 [INFO] 🧠 Mesaj NOU #28032 (1 lipite) de la Flavia Maggio (Rigas29 -2BR): \"Mi sai dire come arrivare dall'aeroporto all'appartamento...\"\n2026-12-12 15:24:17,790 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 15:24:17,790 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 15:24:19,069 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 15:24:19,772 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Flavia Maggio (Rigas29 -2BR)]: \"Hello Flavia! ✈️ The most convenient way to reach our apartment from Henri Coandă International Airport (OTP) is by taking an Uber, Bolt, or a regular taxi directly to \"Intrarea Rigas 29A\". Alternatively, you can take the Express Bus 783 from the airport to University Square (\"Piața Universității\"), which is very close to the apartment! Let us know if you need any other directions. Have a safe trip!\"\n2026-12-12 15:34:44,074 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 15:34:44,256 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-12 15:45:08,862 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 15:45:09,082 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-12 15:55:33,188 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 15:55:33,399 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-12 15:55:33,440 [INFO] 🧠 Mesaj NOU #28043 (1 lipite) de la Mert Can (Magheru 29A -2BR): \"12:30 perfekt 😊\nMesaj tradus: 12:30 p.m. Perfect 😊...\"\n2026-12-12 15:55:33,441 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 15:55:33,441 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 15:55:36,388 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 15:55:37,246 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 I am checking immediately with our property manager and cleaning team to see if a late check-out at 12:30 PM is possible, and I will let you know shortly! Please note that standard check-out is at 11:00 AM as our cleaning team is scheduled to prepare the apartment. Upon departure, please remember to place the keys back inside the lockbox. Thank you for your patience!\"\n2026-12-12 15:55:37,895 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!",
-  "last_cloud_sync": "2026-12-12 16:05:39",
+  "raw_logs": "2026-12-12 15:24:19,069 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 15:24:19,772 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Flavia Maggio (Rigas29 -2BR)]: \"Hello Flavia! ✈️ The most convenient way to reach our apartment from Henri Coandă International Airport (OTP) is by taking an Uber, Bolt, or a regular taxi directly to \"Intrarea Rigas 29A\". Alternatively, you can take the Express Bus 783 from the airport to University Square (\"Piața Universității\"), which is very close to the apartment! Let us know if you need any other directions. Have a safe trip!\"\n2026-12-12 15:34:44,074 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 15:34:44,256 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-12 15:45:08,862 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 15:45:09,082 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-12 15:55:33,188 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 15:55:33,399 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-12 15:55:33,440 [INFO] 🧠 Mesaj NOU #28043 (1 lipite) de la Mert Can (Magheru 29A -2BR): \"12:30 perfekt 😊\nMesaj tradus: 12:30 p.m. Perfect 😊...\"\n2026-12-12 15:55:33,441 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 15:55:33,441 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 15:55:36,388 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 15:55:37,246 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 I am checking immediately with our property manager and cleaning team to see if a late check-out at 12:30 PM is possible, and I will let you know shortly! Please note that standard check-out is at 11:00 AM as our cleaning team is scheduled to prepare the apartment. Upon departure, please remember to place the keys back inside the lockbox. Thank you for your patience!\"\n2026-12-12 15:55:37,895 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-12 16:06:02,376 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 16:06:02,570 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-12 16:06:02,608 [INFO] 🧠 Mesaj NOU #28046 (1 lipite) de la Mirela Radoi (Rigas29 -2BR): \"I'd like to request check-in at 11:00 - 12:00. Is this ok?...\"\n2026-12-12 16:06:02,609 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 16:06:02,610 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 16:06:03,327 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-12 16:06:03,329 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-12 16:06:03,329 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-12 16:06:03,329 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 16:06:03,427 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-12 16:06:03,428 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-12 16:06:03,428 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-12 16:06:03,428 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 16:06:03,522 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-12 16:06:03,523 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-12 16:06:03,523 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-12 16:06:03,524 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 16:06:22,933 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-12 16:06:22,934 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-12 16:06:22,934 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #28046: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+  "last_cloud_sync": "2026-12-12 16:16:24",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
