@@ -1,11 +1,11 @@
 {
-  "updated_at": "07:33:54",
+  "updated_at": "07:44:21",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 8,
-    "time_saved_str": "3 min",
-    "actions_today": 1,
-    "last_check": "07:33"
+    "time_saved_str": "6 min",
+    "actions_today": 2,
+    "last_check": "07:44"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "1 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "2 mesaje"
+      "metric_value": "3 mesaje"
     },
     {
       "id": "clean",
@@ -34,7 +34,7 @@
       "role": "Actualizează Google Sheets și anunță echipa la check-out / bagaje",
       "status": "Activ (Sync 15m)",
       "state": "working",
-      "worked_today": "0 update-uri azi",
+      "worked_today": "1 update-uri azi",
       "metric_label": "Google Sheets",
       "metric_value": "Live Dark UI"
     },
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "6 alerte azi",
+      "worked_today": "7 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -206,6 +206,156 @@
           "guest": "Chiriac Monica",
           "guest_msg": "Bună ziua\nNu\nAbia plecăm din Iași\n Mesaj tradus: Hello\nNo\nWe're just leaving Iasi. | Am înțeles\n...",
           "text": "You're very welcome, Monica! Have a safe and smooth drive to Bucharest. We look forward to welcoming you. If you need anything along the way, just let us know! 🚗✨",
+          "source": "Agent AI"
+        }
+      ],
+      "mesaje_trimise_azi": 1
+    },
+    {
+      "name": "Old Town Tonitza 11 B",
+      "tasks_today": 1,
+      "tasks_total": 1,
+      "manual_minutes": 3,
+      "last_action": "Check-out înregistrat la ora 08:00 + Sync Tabel",
+      "last_time": "07:34",
+      "status": "working",
+      "guest": "Georgios Alexandros Liagkos (Check-in azi)",
+      "urgenta_azi": false,
+      "urgente_mesaje": [],
+      "mesaje_trimise": [
+        {
+          "date": "2026-12-12 07:34",
+          "time": "07:34",
+          "is_today": true,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Μόλις φυγαμε\n Mesaj tradus: We just left...",
+          "text": "Thank you for letting us know, George! We have noted that you have checked out. When leaving, please remember to place the keys back inside the lockbox and scramble the code. We wish you a safe and pleasant journey back! 🙏",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-10 18:07",
+          "time": "18:07",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Οχι θα λειπω γινεταιβσαββατο πρωί φεύγω νωρίς δεν θέλω να μπει κάποιος μεσα διότι έχω πολλά ψωνια\n ...",
+          "text": "Hello George! Thank you for letting us know. We have noted that you will check out on Saturday morning at 07:30 for your early flight. When you leave, please remember to place the keys back inside the lockbox and scramble the code. We wish you a safe and pleasant journey back! 🙏",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-09 21:44",
+          "time": "21:44",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Σας ευχαριστώ\n Mesaj tradus: Thank you...",
+          "text": "You are very welcome, George! Please rest assured that our property manager is closely following up with the building administration and technical team regarding the elevator, and we will update you as soon as we have any news. Wishing your wife all the best, and please let us know if you need anything else in the meantime! 🙏",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-09 21:33",
+          "time": "21:33",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Σας ευχαριστώ συγνώμη κιόλας που σου στέλνω συνέχεια αλλα αυτό με το ασανσέρ αν ειναι και αυριονολη ...",
+          "text": "Hello George! Please do not apologize at all, you are completely right to be concerned, especially with your wife being pregnant. I fully understand how difficult this is for you. I have just alerted our property manager right now with this urgent follow-up, and he is pushing the building administration and technical team as hard as possible to get the elevator fixed immediately. We will keep you updated right away with any new information!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-09 21:13",
+          "time": "21:13",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Έκανα οτι μου είπες δεν έφτιαξε δυστυχώς...\n Mesaj tradus: I did what you told me. Unfortunately, it...",
+          "text": "Hello George! I am so sorry to hear that it still didn't work. I have immediately notified our property manager right now about this urgent update, and he is pressing the building administration and technical team to rush over and fix it as quickly as possible. We will keep you updated right away!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-09 20:21",
+          "time": "20:21",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Δεν λειτουργεί το ασανσέρ μπορεί να γινει κατι ?\n Mesaj tradus: The elevator isn't working. Is there...",
+          "text": "Hello George! I am so sorry to hear that the elevator is not working and stuck on the 3rd floor, especially with your wife being pregnant. I have just notified the property manager right now about this urgent issue, and he is immediately checking with the building administration and technical team to get it resolved as quickly as possible. We will keep you updated!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 19:42",
+          "time": "19:42",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Καλό βράδυ\n Mesaj tradus: Good night...",
+          "text": "Good evening, George! Thank you, and have a wonderful and restful night! If you need anything else during your stay, please don't hesitate to let us know. 🌙✨",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 19:20",
+          "time": "19:20",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Η πίεση ειναι Εντάξει λιγο καλύτερα μην έρθει ο μάστορας\n Mesaj tradus: The pressure is okay. A lit...",
+          "text": "Thank you for the update, George! I'm glad to hear the water pressure is better. We have canceled the handyman's visit for tomorrow as you requested. If you need anything else during your stay, please let us know. Have a wonderful evening!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 15:33",
+          "time": "15:33",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Οκ θα δω την πίεση το βραδυ όμως και θα σου πω εαν ειναι μα έρθει η οχι οκ ?\n Mesaj tradus: Okay, I'...",
+          "text": "Thank you for the update, George! Please check the water pressure tonight and let us know. If you still need the handyman to come tomorrow, just give us the word and we will have him coordinate with you. Have a great evening!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 15:23",
+          "time": "15:23",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Το βραδυ θα γυρίσω αργά σας ειπα\n Mesaj tradus: I told you I'll be back late tonight. | Ναι θα το αφ...",
+          "text": "Hello George! Thank you for the update. I have just notified our property manager and the handyman right now about this, and they will coordinate with you and call you before coming over tomorrow. Regarding the lockbox, please do not worry—our manager will provide you with the exact instructions on how to use it when leaving the key. Thank you for your patience and cooperation!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 11:23",
+          "time": "11:23",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Όταν γυρίσουμε θα σου στειλω μυνημα\n Mesaj tradus: When we get back, I'll send you a message....",
+          "text": "Sounds good, George! Take your time and just drop us a message when you're back. Have a lovely afternoon out of town! 🌟",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 11:12",
+          "time": "11:12",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Είμαστε εκτός πόλης μόλις φυγαμε\n Mesaj tradus: We're out of town. We just left. | Θα γυρίσουμε το α...",
+          "text": "Thank you for letting us know, George! Have a wonderful time out of the city, and just let us know when you are back or if you need anything else. Safe travels! 🌟",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 10:41",
+          "time": "10:41",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Σας ευχαριστώ\n Mesaj tradus: Thank you...",
+          "text": "You are very welcome, George! Our property manager and technical team are looking into the water pressure and internet issue right away, and we will update you as soon as we have news. Thank you for your continued patience!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 10:31",
+          "time": "10:31",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Το ίδιο μονο το κρύο νερό εχει πίεση το ζεστό το ίδιο\n Mesaj tradus: Only the cold water has pressu...",
+          "text": "George, I am so sorry that the hot water pressure is still low. I am escalating this exact detail right now to our property manager and the building technical team urgently so they can check the boiler and hot water line immediately. Thank you for your continued patience while we get this sorted out for you!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-08 10:10",
+          "time": "10:10",
+          "is_today": false,
+          "guest": "George Tsabikos Makris",
+          "guest_msg": "Καλημερα εχουμε κάποια εξέλιξη με το νερό ακόμα η πίεση ειναι η ίδια δεν μπορω να κανω μπάνιο με το ...",
+          "text": "Good morning, George! I am terribly sorry that you are still facing this water pressure issue and the internet drops, and I completely understand your frustration about not being able to take a proper shower. I am escalating this immediately and following up urgently with our property manager and the building technical team right now to get this resolved as quickly as possible. I will update you the very second I have news from them. Thank you so much for your continued patience!",
           "source": "Agent AI"
         }
       ],
@@ -884,13 +1034,13 @@
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-07 22:08",
+          "date": "07 Dec 2026 22:0",
           "time": "22:08",
           "is_today": false,
           "guest": "Laura Williams",
           "guest_msg": "",
           "text": "Dear Laura, thank you for providing your bank details. I have forwarded this information directly to our property manager to process your reimbursement as requested. Thank you for your patience and understanding.",
-          "source": "Agent AI"
+          "source": "5StarDesk"
         },
         {
           "date": "07 Dec 2026 19:0",
@@ -1172,156 +1322,6 @@
           "guest": "GEORGE Katsanevakis",
           "guest_msg": "",
           "text": "Good morning George! 🧳 You are welcome to drop off your luggage inside the apartment now, just please remember to leave the key back in the lockbox for our cleaning team so they can access the apartment. We will notify you as soon as the cleaning is complete and the apartment is ready for you! Have a wonderful day!",
-          "source": "5StarDesk"
-        }
-      ],
-      "mesaje_trimise_azi": 0
-    },
-    {
-      "name": "Old Town Tonitza 11 B",
-      "tasks_today": 0,
-      "tasks_total": 0,
-      "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
-      "guest": "Georgios Alexandros Liagkos (Check-in azi)",
-      "urgenta_azi": false,
-      "urgente_mesaje": [],
-      "mesaje_trimise": [
-        {
-          "date": "2026-12-10 18:07",
-          "time": "18:07",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Οχι θα λειπω γινεταιβσαββατο πρωί φεύγω νωρίς δεν θέλω να μπει κάποιος μεσα διότι έχω πολλά ψωνια\n ...",
-          "text": "Hello George! Thank you for letting us know. We have noted that you will check out on Saturday morning at 07:30 for your early flight. When you leave, please remember to place the keys back inside the lockbox and scramble the code. We wish you a safe and pleasant journey back! 🙏",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-09 21:44",
-          "time": "21:44",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Σας ευχαριστώ\n Mesaj tradus: Thank you...",
-          "text": "You are very welcome, George! Please rest assured that our property manager is closely following up with the building administration and technical team regarding the elevator, and we will update you as soon as we have any news. Wishing your wife all the best, and please let us know if you need anything else in the meantime! 🙏",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-09 21:33",
-          "time": "21:33",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Σας ευχαριστώ συγνώμη κιόλας που σου στέλνω συνέχεια αλλα αυτό με το ασανσέρ αν ειναι και αυριονολη ...",
-          "text": "Hello George! Please do not apologize at all, you are completely right to be concerned, especially with your wife being pregnant. I fully understand how difficult this is for you. I have just alerted our property manager right now with this urgent follow-up, and he is pushing the building administration and technical team as hard as possible to get the elevator fixed immediately. We will keep you updated right away with any new information!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-09 21:13",
-          "time": "21:13",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Έκανα οτι μου είπες δεν έφτιαξε δυστυχώς...\n Mesaj tradus: I did what you told me. Unfortunately, it...",
-          "text": "Hello George! I am so sorry to hear that it still didn't work. I have immediately notified our property manager right now about this urgent update, and he is pressing the building administration and technical team to rush over and fix it as quickly as possible. We will keep you updated right away!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-09 20:21",
-          "time": "20:21",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Δεν λειτουργεί το ασανσέρ μπορεί να γινει κατι ?\n Mesaj tradus: The elevator isn't working. Is there...",
-          "text": "Hello George! I am so sorry to hear that the elevator is not working and stuck on the 3rd floor, especially with your wife being pregnant. I have just notified the property manager right now about this urgent issue, and he is immediately checking with the building administration and technical team to get it resolved as quickly as possible. We will keep you updated!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 19:42",
-          "time": "19:42",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Καλό βράδυ\n Mesaj tradus: Good night...",
-          "text": "Good evening, George! Thank you, and have a wonderful and restful night! If you need anything else during your stay, please don't hesitate to let us know. 🌙✨",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 19:20",
-          "time": "19:20",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Η πίεση ειναι Εντάξει λιγο καλύτερα μην έρθει ο μάστορας\n Mesaj tradus: The pressure is okay. A lit...",
-          "text": "Thank you for the update, George! I'm glad to hear the water pressure is better. We have canceled the handyman's visit for tomorrow as you requested. If you need anything else during your stay, please let us know. Have a wonderful evening!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 15:33",
-          "time": "15:33",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Οκ θα δω την πίεση το βραδυ όμως και θα σου πω εαν ειναι μα έρθει η οχι οκ ?\n Mesaj tradus: Okay, I'...",
-          "text": "Thank you for the update, George! Please check the water pressure tonight and let us know. If you still need the handyman to come tomorrow, just give us the word and we will have him coordinate with you. Have a great evening!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 15:23",
-          "time": "15:23",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Το βραδυ θα γυρίσω αργά σας ειπα\n Mesaj tradus: I told you I'll be back late tonight. | Ναι θα το αφ...",
-          "text": "Hello George! Thank you for the update. I have just notified our property manager and the handyman right now about this, and they will coordinate with you and call you before coming over tomorrow. Regarding the lockbox, please do not worry—our manager will provide you with the exact instructions on how to use it when leaving the key. Thank you for your patience and cooperation!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 11:23",
-          "time": "11:23",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Όταν γυρίσουμε θα σου στειλω μυνημα\n Mesaj tradus: When we get back, I'll send you a message....",
-          "text": "Sounds good, George! Take your time and just drop us a message when you're back. Have a lovely afternoon out of town! 🌟",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 11:12",
-          "time": "11:12",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Είμαστε εκτός πόλης μόλις φυγαμε\n Mesaj tradus: We're out of town. We just left. | Θα γυρίσουμε το α...",
-          "text": "Thank you for letting us know, George! Have a wonderful time out of the city, and just let us know when you are back or if you need anything else. Safe travels! 🌟",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 10:41",
-          "time": "10:41",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Σας ευχαριστώ\n Mesaj tradus: Thank you...",
-          "text": "You are very welcome, George! Our property manager and technical team are looking into the water pressure and internet issue right away, and we will update you as soon as we have news. Thank you for your continued patience!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 10:31",
-          "time": "10:31",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Το ίδιο μονο το κρύο νερό εχει πίεση το ζεστό το ίδιο\n Mesaj tradus: Only the cold water has pressu...",
-          "text": "George, I am so sorry that the hot water pressure is still low. I am escalating this exact detail right now to our property manager and the building technical team urgently so they can check the boiler and hot water line immediately. Thank you for your continued patience while we get this sorted out for you!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-08 10:10",
-          "time": "10:10",
-          "is_today": false,
-          "guest": "George Tsabikos Makris",
-          "guest_msg": "Καλημερα εχουμε κάποια εξέλιξη με το νερό ακόμα η πίεση ειναι η ίδια δεν μπορω να κανω μπάνιο με το ...",
-          "text": "Good morning, George! I am terribly sorry that you are still facing this water pressure issue and the internet drops, and I completely understand your frustration about not being able to take a proper shower. I am escalating this immediately and following up urgently with our property manager and the building technical team right now to get this resolved as quickly as possible. I will update you the very second I have news from them. Thank you so much for your continued patience!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "09 Dec 2026 19:3",
-          "time": "19:39",
-          "is_today": false,
-          "guest": "Balaceanu Sebi",
-          "guest_msg": "",
-          "text": "Thank you very much for letting us know! We will verify the payment shortly and confirm everything. Have a wonderful day! 😊",
           "source": "5StarDesk"
         }
       ],
@@ -1863,6 +1863,27 @@
   ],
   "feed": [
     {
+      "time": "07:34",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-12 07:34:19,598 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "07:34",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-12 07:34:18,702 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Thank ",
+      "type": "success"
+    },
+    {
+      "time": "07:34",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-12 07:34:17,217 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "07:23",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1896,31 +1917,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-12 06:42:16,877 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "06:31",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-12 06:31:52,762 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "06:21",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-12 06:21:18,315 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "06:10",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-12 06:10:54,012 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-12 04:58:04,658 [INFO] 🧠 Mesaj NOU #27858 (2 lipite) de la Chiriac Monica (Kogalniceanu 9 -1BR): \"Bună seara\nDoar să vă întreb de ce a fost rambursată doar o parte din suma achitată? În contextul î...\"\n2026-12-12 04:58:04,659 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 04:58:04,659 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 04:58:05,670 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 04:58:06,241 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Chiriac Monica (Kogalniceanu 9 -1BR)]: \"Good evening, Chiriac. I am very sorry for the confusion regarding the refund amount. I have immediately forwarded your message and inquiry about the refund breakdown to the property manager, and he will review this and get back to you as quickly as possible. Thank you for your patience.\"\n2026-12-12 04:58:06,526 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-12 05:08:30,080 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 05:08:30,329 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 05:18:53,891 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 05:18:54,092 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 05:29:17,832 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 05:29:18,009 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 05:39:41,710 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 05:39:41,879 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 05:50:06,033 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 05:50:06,227 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 06:00:29,832 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 06:00:30,038 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 06:10:53,821 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 06:10:54,012 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 06:21:18,115 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 06:21:18,315 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 06:31:52,583 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 06:31:52,762 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 06:42:16,680 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 06:42:16,877 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 06:52:41,009 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 06:52:41,210 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 07:03:04,676 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 07:03:04,865 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 07:13:29,044 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 07:13:29,243 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 07:23:52,934 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 07:23:53,147 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-12 07:33:55",
+  "raw_logs": "2026-12-12 05:18:53,891 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 05:18:54,092 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 05:29:17,832 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 05:29:18,009 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 05:39:41,710 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 05:39:41,879 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 05:50:06,033 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 05:50:06,227 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 06:00:29,832 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 06:00:30,038 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 06:10:53,821 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 06:10:54,012 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 06:21:18,115 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 06:21:18,315 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 06:31:52,583 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 06:31:52,762 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 06:42:16,680 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 06:42:16,877 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 06:52:41,009 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 06:52:41,210 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 07:03:04,676 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 07:03:04,865 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 07:13:29,044 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 07:13:29,243 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 07:23:52,934 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 07:23:53,147 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-12 07:34:17,024 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 07:34:17,217 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 1\n2026-12-12 07:34:17,261 [INFO] 🧠 Mesaj NOU #27863 (1 lipite) de la George Tsabikos Makris (Old Town Tonitza 11 B): \"Μόλις φυγαμε\nMesaj tradus: We just left...\"\n2026-12-12 07:34:17,261 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 07:34:17,262 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 07:34:18,164 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 07:34:18,702 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> George Tsabikos Makris (Old Town Tonitza 11 B)]: \"Thank you for letting us know, George! We have noted that you have checked out. When leaving, please remember to place the keys back inside the lockbox and scramble the code. We wish you a safe and pleasant journey back! 🙏\"\n2026-12-12 07:34:19,598 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+  "last_cloud_sync": "2026-12-12 07:44:21",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
