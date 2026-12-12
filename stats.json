@@ -1,11 +1,11 @@
 {
-  "updated_at": "09:49:33",
+  "updated_at": "09:59:59",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 12,
     "time_saved_str": "1h 3m",
     "actions_today": 21,
-    "last_check": "09:49"
+    "last_check": "09:59"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "18 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "14 mesaje"
+      "metric_value": "15 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "13 alerte azi",
+      "worked_today": "14 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -67,12 +67,21 @@
       "tasks_total": 6,
       "manual_minutes": 18,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "09:29",
+      "last_time": "09:43",
       "status": "working",
       "guest": "Sila Duman (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-12 09:49",
+          "time": "09:49",
+          "is_today": true,
+          "guest": "Sila Duman",
+          "guest_msg": "Anlayamadım tam olarak, 10 da geleceklerse eğer temizlik ekibi benim valizimi almama gerek var mı?\n...",
+          "text": "Hi Sila! 😊 Just to clarify, the cleaning team doesn't come at 10:00—the previous guests check out by 11:00 AM, and our cleaning team arrives right after that. You don't need to take your suitcases with you when you leave them; you can simply drop them off inside the apartment after 11:00 AM once the previous guests check out, on the condition that you place the key right back in the lockbox for the cleaners. Have a wonderful day! 🌟",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-12 09:29",
           "time": "09:29",
@@ -198,18 +207,9 @@
           "guest_msg": "Bună seara.\nNoi am ajuns la cazare.\nCamera este foarte foarte drăguță, însă atât eu cat și soteul su...",
           "text": "Good evening, Chiriac! I am so sorry to hear about this inconvenience. I have just notified the property manager right now, who is immediately checking the issue and will get back to you as quickly as possible to assist you.",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-10 21:56",
-          "time": "21:56",
-          "is_today": false,
-          "guest": "Chiriac Monica",
-          "guest_msg": "Bună seara\nNoi am ajuns\nUnde am putea parca?\n Mesaj tradus: Good evening\nWe're here.\nWhere could w...",
-          "text": "Good evening, Chiriac! Welcome to Bucharest! 🚗✨ Regarding parking, please note that we do not have private parking spaces on-site, but you can usually find public street parking available around the building on Bd. Mihail Kogălniceanu or the neighboring streets. Paid public parking operates via local parking apps or meters. Have a wonderful stay!",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 6
+      "mesaje_trimise_azi": 7
     },
     {
       "name": "Old Town Ghica 1",
@@ -992,13 +992,13 @@
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-08 00:53",
+          "date": "08 Dec 2026 00:5",
           "time": "00:53",
           "is_today": false,
           "guest": "Alex Brook",
-          "guest_msg": "Wi-Fi is fixed thank you very much for that | Thank you for the Wi-Fi!...",
+          "guest_msg": "",
           "text": "You are very welcome, Alex! I'm so glad to hear the Wi-Fi is working properly now. If you need anything else at all during your stay, please don't hesitate to reach out. Have a wonderful time!",
-          "source": "Agent AI"
+          "source": "5StarDesk"
         },
         {
           "date": "08 Dec 2026 00:4",
@@ -1872,6 +1872,27 @@
   ],
   "feed": [
     {
+      "time": "09:49",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-12 09:49:58,195 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "09:49",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-12 09:49:57,732 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"Hi Sila! 😊 Just to c",
+      "type": "success"
+    },
+    {
+      "time": "09:49",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-12 09:49:55,767 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "09:39",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1905,31 +1926,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-12 09:18:41,388 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
       "type": "success"
-    },
-    {
-      "time": "09:18",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-12 09:18:41,163 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Steven Rabatel (Rigas29 -2BR)]: \"Hello Steven! Thank you",
-      "type": "success"
-    },
-    {
-      "time": "09:18",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-12 09:18:39,247 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "09:18",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-12 09:18:38,531 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"Hi Sila! Since your ",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-12 08:57:44,331 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 08:57:44,567 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-12 09:08:10,715 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 09:08:10,970 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-12 09:08:11,037 [INFO] 🧠 Mesaj NOU #27897 (1 lipite) de la Sila Duman (Kogalniceanu 9 -1BR): \"Odadan çıktığımızda haber mi verelim yoksa onların gelecek zamanları mı var?\nMesaj tradus: Should ...\"\n2026-12-12 09:08:11,038 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 09:08:11,038 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 09:08:12,120 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 09:08:12,919 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"Hi Sila! 😊 There is no need to let us know the exact moment you leave. On your check-out day, standard check-out is by 11:00 AM. When you are ready to leave, just lock the door and place the keys back inside the lockbox, scrambling the code. Have a wonderful stay! 🌟\"\n2026-12-12 09:18:36,639 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 09:18:36,837 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 2\n2026-12-12 09:18:36,874 [INFO] 🧠 Mesaj NOU #27906 (1 lipite) de la Sila Duman (Kogalniceanu 9 -1BR): \"Tamamdır, valizlerimizi bırakmakta bir problem var mı?\nMesaj tradus: Okay, is there any problem wi...\"\n2026-12-12 09:18:36,876 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 09:18:36,876 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 09:18:38,021 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 09:18:38,531 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"Hi Sila! Since your check-in is today, you are more than welcome to drop off your luggage inside the apartment after 11:00 AM once the previous guests check out. Just please make sure to place the key right back inside the lockbox immediately after leaving your bags so our cleaning team can access the apartment. We will message you as soon as the cleaning is finished and the apartment is ready for you! 🌟\"\n2026-12-12 09:18:39,247 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-12 09:18:39,247 [INFO] 🧠 Mesaj NOU #27907 (1 lipite) de la Steven Rabatel (Rigas29 -2BR): \"Hello, we will leave at 11 a.m....\"\n2026-12-12 09:18:39,248 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 09:18:39,249 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 09:18:39,980 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 09:18:41,163 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Steven Rabatel (Rigas29 -2BR)]: \"Hello Steven! Thank you for letting us know. We hope you've had a wonderful stay at Rigas29 - UrbanNest Bucharest! When you leave, please remember to place the keys back into the keybox and scramble the code. We wish you a safe journey back home and look forward to hosting you again!\"\n2026-12-12 09:18:41,388 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-12 09:29:05,265 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 09:29:05,477 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-12 09:29:05,509 [INFO] 🧠 Mesaj NOU #27910 (1 lipite) de la Chiriac Monica (Kogalniceanu 9 -1BR): \"Am înțeles totuși s-a reținut o taxă pentru anulare în contextul în care nu a fost anulată din cauza...\"\n2026-12-12 09:29:05,509 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 09:29:05,510 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 09:29:06,655 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 09:29:07,184 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Chiriac Monica (Kogalniceanu 9 -1BR)]: \"Good evening, Chiriac. I am very sorry for your frustration regarding the refund amount. I have forwarded your message and feedback directly to the property manager, and he will review everything and get back to you as soon as possible. Thank you for your patience.\"\n2026-12-12 09:29:07,447 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-12 09:39:31,391 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 09:39:31,593 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-12 09:49:33",
+  "raw_logs": "2026-12-12 09:08:12,919 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"Hi Sila! 😊 There is no need to let us know the exact moment you leave. On your check-out day, standard check-out is by 11:00 AM. When you are ready to leave, just lock the door and place the keys back inside the lockbox, scrambling the code. Have a wonderful stay! 🌟\"\n2026-12-12 09:18:36,639 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 09:18:36,837 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 2\n2026-12-12 09:18:36,874 [INFO] 🧠 Mesaj NOU #27906 (1 lipite) de la Sila Duman (Kogalniceanu 9 -1BR): \"Tamamdır, valizlerimizi bırakmakta bir problem var mı?\nMesaj tradus: Okay, is there any problem wi...\"\n2026-12-12 09:18:36,876 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 09:18:36,876 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 09:18:38,021 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 09:18:38,531 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"Hi Sila! Since your check-in is today, you are more than welcome to drop off your luggage inside the apartment after 11:00 AM once the previous guests check out. Just please make sure to place the key right back inside the lockbox immediately after leaving your bags so our cleaning team can access the apartment. We will message you as soon as the cleaning is finished and the apartment is ready for you! 🌟\"\n2026-12-12 09:18:39,247 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-12 09:18:39,247 [INFO] 🧠 Mesaj NOU #27907 (1 lipite) de la Steven Rabatel (Rigas29 -2BR): \"Hello, we will leave at 11 a.m....\"\n2026-12-12 09:18:39,248 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 09:18:39,249 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 09:18:39,980 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 09:18:41,163 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Steven Rabatel (Rigas29 -2BR)]: \"Hello Steven! Thank you for letting us know. We hope you've had a wonderful stay at Rigas29 - UrbanNest Bucharest! When you leave, please remember to place the keys back into the keybox and scramble the code. We wish you a safe journey back home and look forward to hosting you again!\"\n2026-12-12 09:18:41,388 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-12 09:29:05,265 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 09:29:05,477 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-12 09:29:05,509 [INFO] 🧠 Mesaj NOU #27910 (1 lipite) de la Chiriac Monica (Kogalniceanu 9 -1BR): \"Am înțeles totuși s-a reținut o taxă pentru anulare în contextul în care nu a fost anulată din cauza...\"\n2026-12-12 09:29:05,509 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 09:29:05,510 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 09:29:06,655 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 09:29:07,184 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Chiriac Monica (Kogalniceanu 9 -1BR)]: \"Good evening, Chiriac. I am very sorry for your frustration regarding the refund amount. I have forwarded your message and feedback directly to the property manager, and he will review everything and get back to you as soon as possible. Thank you for your patience.\"\n2026-12-12 09:29:07,447 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-12 09:39:31,391 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 09:39:31,593 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-12 09:49:55,539 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 09:49:55,767 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-12 09:49:55,803 [INFO] 🧠 Mesaj NOU #27917 (1 lipite) de la Sila Duman (Kogalniceanu 9 -1BR): \"Anlayamadım tam olarak, 10 da geleceklerse eğer temizlik ekibi benim valizimi almama gerek var mı?\n...\"\n2026-12-12 09:49:55,804 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 09:49:55,804 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 09:49:57,238 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 09:49:57,732 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"Hi Sila! 😊 Just to clarify, the cleaning team doesn't come at 10:00—the previous guests check out by 11:00 AM, and our cleaning team arrives right after that. You don't need to take your suitcases with you when you leave them; you can simply drop them off inside the apartment after 11:00 AM once the previous guests check out, on the condition that you place the key right back in the lockbox for the cleaners. Have a wonderful day! 🌟\"\n2026-12-12 09:49:58,195 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+  "last_cloud_sync": "2026-12-12 10:00:00",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
