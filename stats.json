@@ -1,11 +1,11 @@
 {
-  "updated_at": "15:03:01",
+  "updated_at": "15:13:26",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 14,
-    "time_saved_str": "1h 54m",
-    "actions_today": 38,
-    "last_check": "15:03"
+    "time_saved_str": "1h 57m",
+    "actions_today": 39,
+    "last_check": "15:13"
   },
   "core_agents": [
     {
@@ -24,7 +24,7 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "35 răspunsuri azi",
+      "worked_today": "36 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
       "metric_value": "35 mesaje"
     },
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "14 alerte azi",
+      "worked_today": "13 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -363,9 +363,9 @@
     },
     {
       "name": "Rigas29 2BR",
-      "tasks_today": 5,
-      "tasks_total": 5,
-      "manual_minutes": 15,
+      "tasks_today": 6,
+      "tasks_total": 6,
+      "manual_minutes": 18,
       "last_action": "Check-out înregistrat la ora 11:00 + Sync Tabel",
       "last_time": "09:18",
       "status": "working",
@@ -1881,6 +1881,13 @@
   ],
   "feed": [
     {
+      "time": "15:03",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-12 15:03:24,501 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
+    {
       "time": "14:52",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1928,17 +1935,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-12 14:21:40,018 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "14:11",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-12 14:11:15,395 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-12 14:00:48,093 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 14:00:48,698 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Chiriac Monica (Kogalniceanu 9 -1BR)]: \"Good afternoon, Chiriac. I am very sorry for the frustration regarding the cleaning fee refund. I have immediately forwarded your message and request directly to the property manager, and he will review this and get back to you as quickly as possible. Thank you for your patience.\"\n2026-12-12 14:00:48,961 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-12 14:00:48,961 [INFO] 🧠 Mesaj NOU #27990 (1 lipite) de la Grigore ElenaGentile Adriana (Old Town Victoriei 25): \"Buna ziua. Va mulțumesc pentru informati ,am o singura intrebare:nu imi amintesc care este tata de s...\"\n2026-12-12 14:00:48,962 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 14:00:48,963 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 14:00:49,943 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 14:00:51,038 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Grigore ElenaGentile Adriana (Old Town Victoriei 25)]: \"Hello Grigore! The city tax (tourist tax) for your stay is 10 RON per person, per night. Since your reservation is on Booking.com, you can pay it in EUR using one of our payment options (Bank transfer in EUR, Revolut, Wise, or PayPal). Please let us know which payment method you prefer, and we will provide the exact details! 💳\"\n2026-12-12 14:00:51,042 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-12 14:11:15,177 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 14:11:15,395 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-12 14:21:39,796 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 14:21:40,018 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-12 14:32:04,396 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 14:32:04,576 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 2\n2026-12-12 14:32:04,607 [INFO] 🧠 Mesaj NOU #28014 (2 lipite) de la Sila Duman (Kogalniceanu 9 -1BR): \"Merhaba bir haber var mı daireden?\nMesaj tradus: Hi, any news about the apartment? | Hello! We jus...\"\n2026-12-12 14:32:04,608 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 14:32:04,608 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 14:32:05,395 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 14:32:05,398 [INFO] 🧠 Mesaj NOU #28009 (1 lipite) de la Grigore ElenaGentile Adriana (Old Town Victoriei 25): \"60 RON. Perfect. I will leave them in the apartment. The return flight departs at 7 in the morning. ...\"\n2026-12-12 14:32:05,399 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 14:32:05,399 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 14:32:06,064 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 14:32:06,865 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Grigore ElenaGentile Adriana (Old Town Victoriei 25)]: \"Thank you, Grigore! We appreciate you letting us know. Have a wonderful and safe flight back home, and we hope to welcome you again to UrbanNest Bucharest soon!\"\n2026-12-12 14:42:31,491 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 14:42:31,656 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-12 14:52:55,948 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 14:52:56,131 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-12 14:52:56,172 [INFO] 🧠 Mesaj NOU #28018 (1 lipite) de la Flavia Maggio (Rigas29 -2BR): \"È possibile effettuare il check-in in anticipo?perché arriveremo per le9.30 di mattina...\"\n2026-12-12 14:52:56,173 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 14:52:56,174 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 14:52:57,364 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 14:52:58,319 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Flavia Maggio (Rigas29 -2BR)]: \"Hello Flavia! 😊 Standard check-in starts at 3:00 PM (15:00), and we will do our best to have the apartment ready for you before then as soon as our cleaning team finishes. However, since you are arriving at 9:30 AM, you are very welcome to drop off your luggage inside the apartment after 11:00 AM (once the previous guests check out), on the condition that you place the key back inside the lockbox immediately after leaving your bags so our cleaning team can access the apartment. We will notify you as soon as it is completely ready! 🧳\"\n2026-12-12 14:52:58,610 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
-  "last_cloud_sync": "2026-12-12 15:03:01",
+  "raw_logs": "2026-12-12 14:00:48,961 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-12 14:00:48,961 [INFO] 🧠 Mesaj NOU #27990 (1 lipite) de la Grigore ElenaGentile Adriana (Old Town Victoriei 25): \"Buna ziua. Va mulțumesc pentru informati ,am o singura intrebare:nu imi amintesc care este tata de s...\"\n2026-12-12 14:00:48,962 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 14:00:48,963 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 14:00:49,943 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 14:00:51,038 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Grigore ElenaGentile Adriana (Old Town Victoriei 25)]: \"Hello Grigore! The city tax (tourist tax) for your stay is 10 RON per person, per night. Since your reservation is on Booking.com, you can pay it in EUR using one of our payment options (Bank transfer in EUR, Revolut, Wise, or PayPal). Please let us know which payment method you prefer, and we will provide the exact details! 💳\"\n2026-12-12 14:00:51,042 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-12 14:11:15,177 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 14:11:15,395 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-12 14:21:39,796 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 14:21:40,018 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-12 14:32:04,396 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 14:32:04,576 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 2\n2026-12-12 14:32:04,607 [INFO] 🧠 Mesaj NOU #28014 (2 lipite) de la Sila Duman (Kogalniceanu 9 -1BR): \"Merhaba bir haber var mı daireden?\nMesaj tradus: Hi, any news about the apartment? | Hello! We jus...\"\n2026-12-12 14:32:04,608 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 14:32:04,608 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 14:32:05,395 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 14:32:05,398 [INFO] 🧠 Mesaj NOU #28009 (1 lipite) de la Grigore ElenaGentile Adriana (Old Town Victoriei 25): \"60 RON. Perfect. I will leave them in the apartment. The return flight departs at 7 in the morning. ...\"\n2026-12-12 14:32:05,399 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 14:32:05,399 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 14:32:06,064 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 14:32:06,865 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Grigore ElenaGentile Adriana (Old Town Victoriei 25)]: \"Thank you, Grigore! We appreciate you letting us know. Have a wonderful and safe flight back home, and we hope to welcome you again to UrbanNest Bucharest soon!\"\n2026-12-12 14:42:31,491 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 14:42:31,656 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-12 14:52:55,948 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 14:52:56,131 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-12 14:52:56,172 [INFO] 🧠 Mesaj NOU #28018 (1 lipite) de la Flavia Maggio (Rigas29 -2BR): \"È possibile effettuare il check-in in anticipo?perché arriveremo per le9.30 di mattina...\"\n2026-12-12 14:52:56,173 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 14:52:56,174 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 14:52:57,364 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 14:52:58,319 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Flavia Maggio (Rigas29 -2BR)]: \"Hello Flavia! 😊 Standard check-in starts at 3:00 PM (15:00), and we will do our best to have the apartment ready for you before then as soon as our cleaning team finishes. However, since you are arriving at 9:30 AM, you are very welcome to drop off your luggage inside the apartment after 11:00 AM (once the previous guests check out), on the condition that you place the key back inside the lockbox immediately after leaving your bags so our cleaning team can access the apartment. We will notify you as soon as it is completely ready! 🧳\"\n2026-12-12 14:52:58,610 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-12 15:03:24,317 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 15:03:24,501 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0",
+  "last_cloud_sync": "2026-12-12 15:13:26",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
