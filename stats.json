@@ -1,11 +1,11 @@
 {
-  "updated_at": "20:06:15",
+  "updated_at": "20:16:42",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 19,
-    "time_saved_str": "3h 0m",
-    "actions_today": 60,
-    "last_check": "20:06"
+    "time_saved_str": "3h 15m",
+    "actions_today": 65,
+    "last_check": "20:16"
   },
   "core_agents": [
     {
@@ -44,10 +44,10 @@
       "role": "Acordă automat 5 stele oaspeților fără probleme la ora 20:00",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "0 recenzii azi",
+      "worked_today": "5 recenzii azi",
       "metric_label": "Total auto-review",
-      "metric_value": "100 acordate",
-      "skipped_count": 9
+      "metric_value": "105 acordate",
+      "skipped_count": 7
     },
     {
       "id": "wa",
@@ -1816,21 +1816,12 @@
   ],
   "reviews_skipped": [
     {
-      "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1834677276631507205",
-      "guest": "Adam",
-      "apartment": "Magheru 29A -2BR",
-      "keyword": "hot water",
-      "reason": "Cuvânt de risc 'hot water' detectat în conversația cu Adam.",
-      "date": "2026-12-11 20:10",
-      "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1834677276631507205"
-    },
-    {
       "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1835403225019327912",
       "guest": "Genny",
       "apartment": "Old Town Tonitza 11 B",
-      "keyword": "mess",
-      "reason": "Cuvânt de risc 'mess' detectat în conversația cu Genny.",
-      "date": "2026-12-11 20:10",
+      "keyword": "issue",
+      "reason": "Cuvânt de risc 'issue' detectat în conversația cu Genny.",
+      "date": "2026-12-12 20:10",
       "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1835403225019327912"
     },
     {
@@ -1839,7 +1830,7 @@
       "apartment": "Magheru 29C -2BR",
       "keyword": "no water",
       "reason": "Cuvânt de risc 'no water' detectat în conversația cu Laura.",
-      "date": "2026-12-11 20:10",
+      "date": "2026-12-12 20:10",
       "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1836073849775787649"
     },
     {
@@ -1848,17 +1839,8 @@
       "apartment": "Campineanu22 A",
       "keyword": "problem",
       "reason": "Cuvânt de risc 'problem' detectat în conversația cu Elly.",
-      "date": "2026-12-11 20:10",
+      "date": "2026-12-12 20:09",
       "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1837537570764365140"
-    },
-    {
-      "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1833903013318637231",
-      "guest": "Benedikt",
-      "apartment": "Old Town Carada 5",
-      "keyword": "mess",
-      "reason": "Cuvânt de risc 'mess' detectat în conversația cu Benedikt.",
-      "date": "2026-12-11 20:08",
-      "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1833903013318637231"
     },
     {
       "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1835375004373615274",
@@ -1866,7 +1848,7 @@
       "apartment": "Tonitza 11 A with terrace",
       "keyword": "mess",
       "reason": "Cuvânt de risc 'mess' detectat în conversația cu Katie.",
-      "date": "2026-12-11 20:08",
+      "date": "2026-12-12 20:07",
       "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1835375004373615274"
     },
     {
@@ -1898,6 +1880,13 @@
     }
   ],
   "feed": [
+    {
+      "time": "20:06",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-12 20:06:40,189 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
     {
       "time": "19:56",
       "icon": "🔄",
@@ -1946,17 +1935,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-12 19:03:58,255 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1",
       "type": "info"
-    },
-    {
-      "time": "18:53",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-12 18:53:33,649 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 Thank you for ",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-12 18:43:04,533 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 18:43:05,115 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Cecilia Beltramone (Old Town Carada 5)]: \"Thank you for letting us know, Cecilia! Have a safe and pleasant trip back home. Please remember to place the keys back inside the lockbox when you leave. We hope to host you again soon! 🌟\"\n2026-12-12 18:43:05,908 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-12 18:43:05,909 [INFO] 🧠 Mesaj NOU #28100 (1 lipite) de la Mert Can (Magheru 29A -2BR): \"Ja bitte! Ich warte danke\nMesaj tradus: Yes, please! I'm waiting. Thank you....\"\n2026-12-12 18:43:05,910 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 18:43:05,910 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 18:43:06,748 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 18:43:07,192 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 As I mentioned, standard check-out is by 11:00 AM because our cleaning team is scheduled to prepare the apartment. I am checking immediately with the property manager and the cleaning team right now to see if 12:30 PM is possible, and I will let you know as soon as I have an update! Upon departure, please remember to place the keys back inside the lockbox. Thank you for your patience!\"\n2026-12-12 18:43:07,584 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-12 18:53:31,915 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 18:53:32,130 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-12 18:53:32,161 [INFO] 🧠 Mesaj NOU #28105 (1 lipite) de la Mert Can (Magheru 29A -2BR): \"Hello! We confirmed with the cleaning company and it is ok to leave the apartment at 12:30. Have a g...\"\n2026-12-12 18:53:32,162 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 18:53:32,162 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 18:53:33,103 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 18:53:33,649 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 Thank you for letting us know and for confirming with the cleaning team. 12:30 PM is perfectly fine! Have a wonderful evening, and please remember to place the keys back inside the lockbox upon departure. Safe travels! 🌟\"\n2026-12-12 19:03:58,027 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 19:03:58,255 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-12 19:03:58,286 [INFO] 🧠 Mesaj NOU #28108 (1 lipite) de la Mert Can (Magheru 29A -2BR): \"Danke sehr!\nMesaj tradus: Thanks!...\"\n2026-12-12 19:03:58,287 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 19:03:58,287 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 19:03:59,154 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 19:03:59,757 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"You're very welcome, Mert! 😊 If you need anything else before your departure, please don't hesitate to let us know. Safe travels, and have a wonderful day! 🌟\"\n2026-12-12 19:14:24,271 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 19:14:24,467 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-12 19:24:49,342 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 19:24:49,536 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-12 19:35:14,275 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 19:35:14,508 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-12 19:45:39,678 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 19:45:39,883 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-12 19:56:13,970 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 19:56:14,158 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-12 20:06:16",
+  "raw_logs": "2026-12-12 18:43:05,909 [INFO] 🧠 Mesaj NOU #28100 (1 lipite) de la Mert Can (Magheru 29A -2BR): \"Ja bitte! Ich warte danke\nMesaj tradus: Yes, please! I'm waiting. Thank you....\"\n2026-12-12 18:43:05,910 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 18:43:05,910 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 18:43:06,748 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 18:43:07,192 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 As I mentioned, standard check-out is by 11:00 AM because our cleaning team is scheduled to prepare the apartment. I am checking immediately with the property manager and the cleaning team right now to see if 12:30 PM is possible, and I will let you know as soon as I have an update! Upon departure, please remember to place the keys back inside the lockbox. Thank you for your patience!\"\n2026-12-12 18:43:07,584 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-12 18:53:31,915 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 18:53:32,130 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-12 18:53:32,161 [INFO] 🧠 Mesaj NOU #28105 (1 lipite) de la Mert Can (Magheru 29A -2BR): \"Hello! We confirmed with the cleaning company and it is ok to leave the apartment at 12:30. Have a g...\"\n2026-12-12 18:53:32,162 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 18:53:32,162 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 18:53:33,103 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 18:53:33,649 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 Thank you for letting us know and for confirming with the cleaning team. 12:30 PM is perfectly fine! Have a wonderful evening, and please remember to place the keys back inside the lockbox upon departure. Safe travels! 🌟\"\n2026-12-12 19:03:58,027 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 19:03:58,255 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-12 19:03:58,286 [INFO] 🧠 Mesaj NOU #28108 (1 lipite) de la Mert Can (Magheru 29A -2BR): \"Danke sehr!\nMesaj tradus: Thanks!...\"\n2026-12-12 19:03:58,287 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 19:03:58,287 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 19:03:59,154 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 19:03:59,757 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"You're very welcome, Mert! 😊 If you need anything else before your departure, please don't hesitate to let us know. Safe travels, and have a wonderful day! 🌟\"\n2026-12-12 19:14:24,271 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 19:14:24,467 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-12 19:24:49,342 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 19:24:49,536 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-12 19:35:14,275 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 19:35:14,508 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-12 19:45:39,678 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 19:45:39,883 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-12 19:56:13,970 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 19:56:14,158 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-12 20:06:39,974 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 20:06:40,189 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-12 20:06:40,192 [INFO] ⭐ [AUTO-REVIEWS] Pornesc sesiunea zilnică de acordare recenzii Airbnb 5★...",
+  "last_cloud_sync": "2026-12-12 20:16:42",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
