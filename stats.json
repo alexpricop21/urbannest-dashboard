@@ -1,11 +1,11 @@
 {
-  "updated_at": "16:47:49",
+  "updated_at": "16:58:16",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 16,
     "time_saved_str": "2h 12m",
     "actions_today": 44,
-    "last_check": "16:47"
+    "last_check": "16:58"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "41 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "43 mesaje"
+      "metric_value": "44 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "11 alerte azi",
+      "worked_today": "10 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -524,6 +524,15 @@
       "urgente_mesaje": [],
       "mesaje_trimise": [
         {
+          "date": "2026-12-12 16:48",
+          "time": "16:48",
+          "is_today": true,
+          "guest": "Granvillano MariangelaSanfilippo Giada",
+          "guest_msg": "Hello, I wanted to let you know that the name on the reservation is Giada Sanfilippo, while Mariange...",
+          "text": "Hello Granvillano! Thank you for letting us know about the name on the account, we have noted that Giada Sanfilippo will be staying with you. Regarding your arrival, there is no problem at all to check in around 20:00 via self check-in, and exact access instructions will be sent automatically 1 day before your check-in date. Yes, fresh towels, bed sheets, extra sheets for the sofa, and a hair dryer will all be provided in the apartment for your stay. We look forward to welcoming you!",
+          "source": "Agent AI"
+        },
+        {
           "date": "2026-12-12 08:36",
           "time": "08:36",
           "is_today": true,
@@ -648,18 +657,9 @@
           "guest_msg": "",
           "text": "🔖 Dear Suat, we're glad that you chose to stay with us!  \n\n\n📑 Prior to your arrival we will provide you with a more detailed Welcome Guide, where you can find more information about the apartment and the city. \n\n🔐 We have self check-in at the apartment, so you can arrive at any time after 15:00\n\n🗽 As the new city regulation requires, you have to pay 10 RON/ person/ night. The total amount for your stay has to be left in cash into the apartment before your check-out or we can ask for the amount and you pay by card.",
           "source": "5StarDesk"
-        },
-        {
-          "date": "08 Dec 2026 09:1",
-          "time": "09:18",
-          "is_today": false,
-          "guest": "Stefania Schiavi",
-          "guest_msg": "",
-          "text": "Hello Stefania! ☀️ Regarding the city tax for your Booking.com reservation, you can pay it using one of our available payment options: Bank transfer in EUR, Revolut (@alexpricop), Wise (https://wise.com/pay/me/alexandrup80), or PayPal (https://www.paypal.me/pricopalexandrumihai). Please let us know which option you prefer so we can provide the exact details, and let us know once completed. Thank you!",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 3
+      "mesaje_trimise_azi": 4
     },
     {
       "name": "Old Town Victoriei 25",
@@ -1881,6 +1881,20 @@
   ],
   "feed": [
     {
+      "time": "16:48",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-12 16:48:14,441 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Granvillano MariangelaSanfilippo Giada (Old Town Ghica 1",
+      "type": "success"
+    },
+    {
+      "time": "16:48",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-12 16:48:12,097 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "16:37",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1921,24 +1935,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-12 16:06:22,934 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': ",
       "type": "success"
-    },
-    {
-      "time": "16:06",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-12 16:06:03,523 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'me",
-      "type": "success"
-    },
-    {
-      "time": "16:06",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-12 16:06:03,428 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-12 15:55:36,388 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 15:55:37,246 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 I am checking immediately with our property manager and cleaning team to see if a late check-out at 12:30 PM is possible, and I will let you know shortly! Please note that standard check-out is at 11:00 AM as our cleaning team is scheduled to prepare the apartment. Upon departure, please remember to place the keys back inside the lockbox. Thank you for your patience!\"\n2026-12-12 15:55:37,895 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-12 16:06:02,376 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 16:06:02,570 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-12 16:06:02,608 [INFO] 🧠 Mesaj NOU #28046 (1 lipite) de la Mirela Radoi (Rigas29 -2BR): \"I'd like to request check-in at 11:00 - 12:00. Is this ok?...\"\n2026-12-12 16:06:02,609 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 16:06:02,610 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 16:06:03,327 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-12 16:06:03,329 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-12 16:06:03,329 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-12 16:06:03,329 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 16:06:03,427 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-12 16:06:03,428 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-12 16:06:03,428 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-12 16:06:03,428 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 16:06:03,522 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-12 16:06:03,523 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-12 16:06:03,523 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-12 16:06:03,524 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 16:06:22,933 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-12 16:06:22,934 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-12 16:06:22,934 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #28046: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}\n2026-12-12 16:16:54,875 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 16:16:55,058 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-12 16:16:55,089 [INFO] 🧠 Mesaj NOU #28046 (1 lipite) de la Mirela Radoi (Rigas29 -2BR): \"I'd like to request check-in at 11:00 - 12:00. Is this ok?...\"\n2026-12-12 16:16:55,089 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 16:16:55,090 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 16:16:56,284 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 16:16:57,448 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mirela Radoi (Rigas29 -2BR)]: \"Hi Mirela! Standard check-in starts at 3:00 PM (15:00), but we will do our best to have the apartment ready for you before 3:00 PM and we will let you know as soon as the cleaning team finishes! Also, if you arrive after 11:00 AM, you are welcome to drop off your luggage in the apartment as long as you leave the key back in the lockbox for the cleaners. Have a safe trip!\"\n2026-12-12 16:16:57,727 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-12 16:27:22,217 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 16:27:22,413 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0\n2026-12-12 16:37:47,168 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 16:37:47,394 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-12 16:47:49",
+  "raw_logs": "2026-12-12 16:06:02,610 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 16:06:03,327 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-12 16:06:03,329 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-12 16:06:03,329 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-12 16:06:03,329 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 16:06:03,427 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-12 16:06:03,428 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-12 16:06:03,428 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-12 16:06:03,428 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 16:06:03,522 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-12 16:06:03,523 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-12 16:06:03,523 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-12 16:06:03,524 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 16:06:22,933 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-12 16:06:22,934 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-12 16:06:22,934 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #28046: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}\n2026-12-12 16:16:54,875 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 16:16:55,058 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-12 16:16:55,089 [INFO] 🧠 Mesaj NOU #28046 (1 lipite) de la Mirela Radoi (Rigas29 -2BR): \"I'd like to request check-in at 11:00 - 12:00. Is this ok?...\"\n2026-12-12 16:16:55,089 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 16:16:55,090 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 16:16:56,284 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 16:16:57,448 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mirela Radoi (Rigas29 -2BR)]: \"Hi Mirela! Standard check-in starts at 3:00 PM (15:00), but we will do our best to have the apartment ready for you before 3:00 PM and we will let you know as soon as the cleaning team finishes! Also, if you arrive after 11:00 AM, you are welcome to drop off your luggage in the apartment as long as you leave the key back in the lockbox for the cleaners. Have a safe trip!\"\n2026-12-12 16:16:57,727 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-12 16:27:22,217 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 16:27:22,413 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0\n2026-12-12 16:37:47,168 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 16:37:47,394 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0\n2026-12-12 16:48:11,872 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 16:48:12,097 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-12 16:48:12,132 [INFO] 🧠 Mesaj NOU #28051 (1 lipite) de la Granvillano MariangelaSanfilippo Giada (Old Town Ghica 1): \"Hello, I wanted to let you know that the name on the reservation is Giada Sanfilippo, while Mariange...\"\n2026-12-12 16:48:12,132 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 16:48:12,133 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 16:48:13,313 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 16:48:14,441 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Granvillano MariangelaSanfilippo Giada (Old Town Ghica 1)]: \"Hello Granvillano! Thank you for letting us know about the name on the account, we have noted that Giada Sanfilippo will be staying with you. Regarding your arrival, there is no problem at all to check in around 20:00 via self check-in, and exact access instructions will be sent automatically 1 day before your check-in date. Yes, fresh towels, bed sheets, extra sheets for the sofa, and a hair dryer will all be provided in the apartment for your stay. We look forward to welcoming you!\"",
+  "last_cloud_sync": "2026-12-12 16:58:16",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
