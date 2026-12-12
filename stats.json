@@ -1,11 +1,11 @@
 {
-  "updated_at": "19:03:35",
+  "updated_at": "19:14:01",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 19,
-    "time_saved_str": "2h 54m",
-    "actions_today": 58,
-    "last_check": "19:03"
+    "time_saved_str": "2h 57m",
+    "actions_today": 59,
+    "last_check": "19:14"
   },
   "core_agents": [
     {
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "54 răspunsuri azi",
+      "worked_today": "55 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "57 mesaje"
+      "metric_value": "58 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "13 alerte azi",
+      "worked_today": "12 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -663,16 +663,25 @@
     },
     {
       "name": "Magheru 29A 2BR",
-      "tasks_today": 5,
-      "tasks_total": 5,
-      "manual_minutes": 15,
+      "tasks_today": 6,
+      "tasks_total": 6,
+      "manual_minutes": 18,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "18:45",
+      "last_time": "18:53",
       "status": "working",
       "guest": "Mert Can",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-12 19:03",
+          "time": "19:03",
+          "is_today": true,
+          "guest": "Mert Can",
+          "guest_msg": "Danke sehr!\n Mesaj tradus: Thanks!...",
+          "text": "You're very welcome, Mert! 😊 If you need anything else before your departure, please don't hesitate to let us know. Safe travels, and have a wonderful day! 🌟",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-12 18:53",
           "time": "18:53",
@@ -798,18 +807,9 @@
           "guest_msg": "Top, danke\n Mesaj tradus: Great, thanks...",
           "text": "You're very welcome, Mert! Please let me know if you need anything else before your arrival. Have a great day! 😊",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-09 16:21",
-          "time": "16:21",
-          "is_today": false,
-          "guest": "Mert Can",
-          "guest_msg": "Hallo eine kleine Info,\n\nWir sind nur noch  zwei Personen\n Mesaj tradus: Hi, just a quick update:\n...",
-          "text": "Hi Mert! Thank you for the update. I have noted that there will be 2 guests staying in the apartment. Please let me know if you need anything else before your arrival!",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 5
+      "mesaje_trimise_azi": 6
     },
     {
       "name": "Old Town Victoriei 25",
@@ -1899,6 +1899,20 @@
   ],
   "feed": [
     {
+      "time": "19:03",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-12 19:03:59,757 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"You're very welcome, Mert",
+      "type": "success"
+    },
+    {
+      "time": "19:03",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-12 19:03:58,255 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "18:53",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1939,24 +1953,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-12 18:43:05,115 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Cecilia Beltramone (Old Town Carada 5)]: \"Thank you for ",
       "type": "success"
-    },
-    {
-      "time": "18:43",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-12 18:43:03,583 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 2",
-      "type": "info"
-    },
-    {
-      "time": "18:32",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-12 18:32:38,701 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-12 18:22:09,016 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 18:22:10,400 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 18:22:10,999 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 I apologize for any confusion, but I did not confirm 12:30 PM yet. As I mentioned, standard check-out is by 11:00 AM because our cleaning team is scheduled to prepare the apartment. I am checking immediately with the property manager and the cleaning team right now to see if 12:30 PM is possible, and I will let you know as soon as I have an update! Upon departure, please remember to place the keys back inside the lockbox. Thank you for your patience!\"\n2026-12-12 18:22:11,489 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-12 18:32:36,069 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 18:32:36,255 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-12 18:32:36,287 [INFO] 🧠 Mesaj NOU #28090 (1 lipite) de la Denisa Ghib (Biserica Amzei 27): \"Buna, este posibil sa avem un late check-out?\nMesaj tradus: Hi, is it possible to have a late chec...\"\n2026-12-12 18:32:36,287 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 18:32:36,288 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 18:32:37,460 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 18:32:38,203 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Denisa Ghib (Biserica Amzei 27)]: \"Hello Denisa! Standard check-out is by 11:00 AM because our cleaning team is scheduled to prepare the apartment. I cannot confirm a late check-out right now, but I am checking immediately with the property manager and will get back to you shortly to let you know if it's possible. Upon leaving, please remember that keys must be placed back inside the lockbox.\"\n2026-12-12 18:32:38,701 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-12 18:43:03,363 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 18:43:03,583 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 2\n2026-12-12 18:43:03,625 [INFO] 🧠 Mesaj NOU #28097 (1 lipite) de la Cecilia Beltramone (Old Town Carada 5): \"Hello we will be out by 11...\"\n2026-12-12 18:43:03,626 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 18:43:03,626 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 18:43:04,533 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 18:43:05,115 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Cecilia Beltramone (Old Town Carada 5)]: \"Thank you for letting us know, Cecilia! Have a safe and pleasant trip back home. Please remember to place the keys back inside the lockbox when you leave. We hope to host you again soon! 🌟\"\n2026-12-12 18:43:05,908 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-12 18:43:05,909 [INFO] 🧠 Mesaj NOU #28100 (1 lipite) de la Mert Can (Magheru 29A -2BR): \"Ja bitte! Ich warte danke\nMesaj tradus: Yes, please! I'm waiting. Thank you....\"\n2026-12-12 18:43:05,910 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 18:43:05,910 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 18:43:06,748 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 18:43:07,192 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 As I mentioned, standard check-out is by 11:00 AM because our cleaning team is scheduled to prepare the apartment. I am checking immediately with the property manager and the cleaning team right now to see if 12:30 PM is possible, and I will let you know as soon as I have an update! Upon departure, please remember to place the keys back inside the lockbox. Thank you for your patience!\"\n2026-12-12 18:43:07,584 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-12 18:53:31,915 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 18:53:32,130 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-12 18:53:32,161 [INFO] 🧠 Mesaj NOU #28105 (1 lipite) de la Mert Can (Magheru 29A -2BR): \"Hello! We confirmed with the cleaning company and it is ok to leave the apartment at 12:30. Have a g...\"\n2026-12-12 18:53:32,162 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 18:53:32,162 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 18:53:33,103 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 18:53:33,649 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 Thank you for letting us know and for confirming with the cleaning team. 12:30 PM is perfectly fine! Have a wonderful evening, and please remember to place the keys back inside the lockbox upon departure. Safe travels! 🌟\"",
-  "last_cloud_sync": "2026-12-12 19:03:35",
+  "raw_logs": "2026-12-12 18:32:36,287 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 18:32:36,288 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 18:32:37,460 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 18:32:38,203 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Denisa Ghib (Biserica Amzei 27)]: \"Hello Denisa! Standard check-out is by 11:00 AM because our cleaning team is scheduled to prepare the apartment. I cannot confirm a late check-out right now, but I am checking immediately with the property manager and will get back to you shortly to let you know if it's possible. Upon leaving, please remember that keys must be placed back inside the lockbox.\"\n2026-12-12 18:32:38,701 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-12 18:43:03,363 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 18:43:03,583 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 2\n2026-12-12 18:43:03,625 [INFO] 🧠 Mesaj NOU #28097 (1 lipite) de la Cecilia Beltramone (Old Town Carada 5): \"Hello we will be out by 11...\"\n2026-12-12 18:43:03,626 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 18:43:03,626 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 18:43:04,533 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 18:43:05,115 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Cecilia Beltramone (Old Town Carada 5)]: \"Thank you for letting us know, Cecilia! Have a safe and pleasant trip back home. Please remember to place the keys back inside the lockbox when you leave. We hope to host you again soon! 🌟\"\n2026-12-12 18:43:05,908 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-12 18:43:05,909 [INFO] 🧠 Mesaj NOU #28100 (1 lipite) de la Mert Can (Magheru 29A -2BR): \"Ja bitte! Ich warte danke\nMesaj tradus: Yes, please! I'm waiting. Thank you....\"\n2026-12-12 18:43:05,910 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 18:43:05,910 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 18:43:06,748 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 18:43:07,192 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 As I mentioned, standard check-out is by 11:00 AM because our cleaning team is scheduled to prepare the apartment. I am checking immediately with the property manager and the cleaning team right now to see if 12:30 PM is possible, and I will let you know as soon as I have an update! Upon departure, please remember to place the keys back inside the lockbox. Thank you for your patience!\"\n2026-12-12 18:43:07,584 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-12 18:53:31,915 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 18:53:32,130 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-12 18:53:32,161 [INFO] 🧠 Mesaj NOU #28105 (1 lipite) de la Mert Can (Magheru 29A -2BR): \"Hello! We confirmed with the cleaning company and it is ok to leave the apartment at 12:30. Have a g...\"\n2026-12-12 18:53:32,162 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 18:53:32,162 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 18:53:33,103 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 18:53:33,649 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"Hi Mert! 😊 Thank you for letting us know and for confirming with the cleaning team. 12:30 PM is perfectly fine! Have a wonderful evening, and please remember to place the keys back inside the lockbox upon departure. Safe travels! 🌟\"\n2026-12-12 19:03:58,027 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-12 19:03:58,255 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-12 19:03:58,286 [INFO] 🧠 Mesaj NOU #28108 (1 lipite) de la Mert Can (Magheru 29A -2BR): \"Danke sehr!\nMesaj tradus: Thanks!...\"\n2026-12-12 19:03:58,287 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-12 19:03:58,287 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-12 19:03:59,154 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-12 19:03:59,757 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mert Can (Magheru 29A -2BR)]: \"You're very welcome, Mert! 😊 If you need anything else before your departure, please don't hesitate to let us know. Safe travels, and have a wonderful day! 🌟\"",
+  "last_cloud_sync": "2026-12-12 19:14:01",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
