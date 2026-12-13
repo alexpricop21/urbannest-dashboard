@@ -1,11 +1,11 @@
 {
-  "updated_at": "12:08:29",
+  "updated_at": "12:18:58",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 18,
-    "time_saved_str": "33 min",
-    "actions_today": 11,
-    "last_check": "12:08"
+    "time_saved_str": "36 min",
+    "actions_today": 12,
+    "last_check": "12:18"
   },
   "core_agents": [
     {
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "11 răspunsuri azi",
+      "worked_today": "12 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "11 mesaje"
+      "metric_value": "13 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "3 alerte azi",
+      "worked_today": "4 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -459,16 +459,25 @@
     },
     {
       "name": "Biserica Amzei 27",
-      "tasks_today": 0,
-      "tasks_total": 0,
-      "manual_minutes": 0,
-      "last_action": "A analizat mesajul oaspetelui",
-      "last_time": "11:49",
+      "tasks_today": 1,
+      "tasks_total": 1,
+      "manual_minutes": 3,
+      "last_action": "A trimis răspuns automat oaspetelui",
+      "last_time": "12:02",
       "status": "working",
       "guest": "Timur Olianyshen (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-13 12:08",
+          "time": "12:08",
+          "is_today": true,
+          "guest": "Stefan Stefanov",
+          "guest_msg": "Can we check in earlier if we arrive before 15:00? | Okay, thank you....",
+          "text": "Hi Stefan! 👋 Standard check-in starts at 3:00 PM (15:00). We will do our best to have the apartment ready for you before 3:00 PM, and we will let you know as soon as the cleaning team finishes! If you arrive after 11:00 AM, you are welcome to drop off your luggage in the apartment while cleaning is in progress, provided you leave the key back in the lockbox for the cleaners. Let us know if you need anything else! 🧳✨",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-13 11:58",
           "time": "11:58",
@@ -578,7 +587,7 @@
           "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 1
+      "mesaje_trimise_azi": 2
     },
     {
       "name": "Campineanu22 A",
@@ -1899,6 +1908,27 @@
   ],
   "feed": [
     {
+      "time": "12:08",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-13 12:08:56,413 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "12:08",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-13 12:08:55,905 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefan Stefanov (Biserica Amzei 27)]: \"Hi Stefan! 👋 Stan",
+      "type": "success"
+    },
+    {
+      "time": "12:08",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-13 12:08:54,253 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "11:58",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -1932,31 +1962,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-13 11:27:04,367 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Flavia Maggio (Rigas29 -2BR)]: \"Good morning Flavia! 😊 T",
       "type": "success"
-    },
-    {
-      "time": "11:27",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-13 11:27:02,753 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "11:16",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-13 11:16:27,084 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "11:05",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-13 11:05:59,640 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Altieri (Campineanu22 B)]: \"You're very welcome",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-13 10:55:25,597 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 10:55:28,794 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 10:55:29,339 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Yochanan Shachmurove (Magheru 29C -2BR)]: \"Hi Yochanan! ☕ The 2 complimentary Nespresso capsules are included for your entire stay. If you'd like extra capsules during your stay, additional ones are available for 1 EUR per capsule. Let me know if you need anything else! 😊\"\n2026-12-13 11:05:56,493 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 11:05:56,681 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 2\n2026-12-13 11:05:56,722 [INFO] 🧠 Mesaj NOU #28182 (1 lipite) de la Oaspete #114987 (Apartament UrbanNest): \"Thank you for replying. I'll try it....\"\n2026-12-13 11:05:56,722 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 11:05:56,722 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 11:05:57,525 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 11:05:58,183 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #114987 (Apartament UrbanNest)]: \"You're very welcome, Oaspete! If you need any further assistance with your reservation or have any questions about your stay, please don't hesitate to reach out. Have a wonderful day! 😊\"\n2026-12-13 11:05:58,187 [INFO] 🧠 Mesaj NOU #28183 (1 lipite) de la Giovanni Altieri (Campineanu22 B): \"Perfect, thank you...\"\n2026-12-13 11:05:58,189 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 11:05:58,190 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 11:05:58,867 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 11:05:59,640 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Altieri (Campineanu22 B)]: \"You're very welcome, Giovanni! If you need anything else during your stay, please don't hesitate to let us know. Have a wonderful time!\"\n2026-12-13 11:16:26,795 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 11:16:27,084 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-13 11:27:02,549 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 11:27:02,753 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-13 11:27:02,793 [INFO] 🧠 Mesaj NOU #28198 (1 lipite) de la Flavia Maggio (Rigas29 -2BR): \"Buongiorno abbiamo lasciato le valige nell'appartamento e riposto le chiavi apposto... appena possib...\"\n2026-12-13 11:27:02,794 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 11:27:02,794 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 11:27:03,651 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 11:27:04,367 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Flavia Maggio (Rigas29 -2BR)]: \"Good morning Flavia! 😊 Thank you for letting us know, and perfect on placing the key back in the lockbox! Yes, absolutely—we will notify you immediately as soon as our cleaning team finishes and the apartment is completely ready for your check-in. Have a lovely morning!\"\n2026-12-13 11:37:31,435 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 11:37:31,647 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-13 11:47:58,220 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 11:47:58,405 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-13 11:58:25,504 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 11:58:25,735 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-13 11:58:25,767 [INFO] 🧠 Mesaj NOU #28207 (1 lipite) de la Stefan Stefanov (Biserica Amzei 27): \"Hello, we expect to arrive at 3pm...\"\n2026-12-13 11:58:25,768 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 11:58:25,768 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 11:58:26,836 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 11:58:27,395 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefan Stefanov (Biserica Amzei 27)]: \"Hello Stefan! 👋 That sounds great. There is no problem at all to check in anytime after 3:00 PM (15:00) via self check-in. All exact access instructions and self check-in details will be sent to you automatically 1 day before your arrival. Let us know if you need anything else in the meantime! 🧳✨\"",
-  "last_cloud_sync": "2026-12-13 12:08:29",
+  "raw_logs": "2026-12-13 11:05:57,525 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 11:05:58,183 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #114987 (Apartament UrbanNest)]: \"You're very welcome, Oaspete! If you need any further assistance with your reservation or have any questions about your stay, please don't hesitate to reach out. Have a wonderful day! 😊\"\n2026-12-13 11:05:58,187 [INFO] 🧠 Mesaj NOU #28183 (1 lipite) de la Giovanni Altieri (Campineanu22 B): \"Perfect, thank you...\"\n2026-12-13 11:05:58,189 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 11:05:58,190 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 11:05:58,867 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 11:05:59,640 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Altieri (Campineanu22 B)]: \"You're very welcome, Giovanni! If you need anything else during your stay, please don't hesitate to let us know. Have a wonderful time!\"\n2026-12-13 11:16:26,795 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 11:16:27,084 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-13 11:27:02,549 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 11:27:02,753 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-13 11:27:02,793 [INFO] 🧠 Mesaj NOU #28198 (1 lipite) de la Flavia Maggio (Rigas29 -2BR): \"Buongiorno abbiamo lasciato le valige nell'appartamento e riposto le chiavi apposto... appena possib...\"\n2026-12-13 11:27:02,794 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 11:27:02,794 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 11:27:03,651 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 11:27:04,367 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Flavia Maggio (Rigas29 -2BR)]: \"Good morning Flavia! 😊 Thank you for letting us know, and perfect on placing the key back in the lockbox! Yes, absolutely—we will notify you immediately as soon as our cleaning team finishes and the apartment is completely ready for your check-in. Have a lovely morning!\"\n2026-12-13 11:37:31,435 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 11:37:31,647 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-13 11:47:58,220 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 11:47:58,405 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-13 11:58:25,504 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 11:58:25,735 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-13 11:58:25,767 [INFO] 🧠 Mesaj NOU #28207 (1 lipite) de la Stefan Stefanov (Biserica Amzei 27): \"Hello, we expect to arrive at 3pm...\"\n2026-12-13 11:58:25,768 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 11:58:25,768 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 11:58:26,836 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 11:58:27,395 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefan Stefanov (Biserica Amzei 27)]: \"Hello Stefan! 👋 That sounds great. There is no problem at all to check in anytime after 3:00 PM (15:00) via self check-in. All exact access instructions and self check-in details will be sent to you automatically 1 day before your arrival. Let us know if you need anything else in the meantime! 🧳✨\"\n2026-12-13 12:08:54,022 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 12:08:54,253 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-13 12:08:54,287 [INFO] 🧠 Mesaj NOU #28216 (2 lipite) de la Stefan Stefanov (Biserica Amzei 27): \"Can we check in earlier if we arrive before 15:00? | Okay, thank you....\"\n2026-12-13 12:08:54,288 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 12:08:54,288 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 12:08:55,308 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 12:08:55,905 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefan Stefanov (Biserica Amzei 27)]: \"Hi Stefan! 👋 Standard check-in starts at 3:00 PM (15:00). We will do our best to have the apartment ready for you before 3:00 PM, and we will let you know as soon as the cleaning team finishes! If you arrive after 11:00 AM, you are welcome to drop off your luggage in the apartment while cleaning is in progress, provided you leave the key back in the lockbox for the cleaners. Let us know if you need anything else! 🧳✨\"\n2026-12-13 12:08:56,413 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+  "last_cloud_sync": "2026-12-13 12:18:58",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
