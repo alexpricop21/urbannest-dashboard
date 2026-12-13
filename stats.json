@@ -1,11 +1,11 @@
 {
-  "updated_at": "18:57:02",
+  "updated_at": "19:07:32",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 18,
     "time_saved_str": "1h 54m",
     "actions_today": 38,
-    "last_check": "18:57"
+    "last_check": "19:07"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "37 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "32 mesaje"
+      "metric_value": "33 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "9 alerte azi",
+      "worked_today": "10 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -922,12 +922,21 @@
       "tasks_total": 1,
       "manual_minutes": 3,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "18:26",
+      "last_time": "18:51",
       "status": "working",
       "guest": "Alvaro Perez Rodriguez (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-13 18:57",
+          "time": "18:57",
+          "is_today": true,
+          "guest": "Alvaro Perez Rodriguez",
+          "guest_msg": "Cómo podemos poner el agua caliente?\n Mesaj tradus: How can we get hot water?...",
+          "text": "Hi Alvaro! I am so sorry to hear that you are having trouble with the hot water! I have just notified our property manager right now, who is immediately checking the issue and will get back to you or assist you as quickly as possible. Thank you for your patience!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-13 18:26",
           "time": "18:26",
@@ -1053,18 +1062,9 @@
           "guest_msg": "Ja das wäre wirklich super 👍\n Mesaj tradus: Yes, that would be really great. 👍 | Würden uns sehr fr...",
           "text": "Hi Mert! I completely understand, and we would love to accommodate you if possible! However, as standard check-out is by 11:00 AM for cleaning preparations, I cannot confirm a late check-out right now. I am checking immediately with the property manager and cleaning team and will get back to you shortly to let you know. Also, please remember that upon leaving, the keys must be placed back inside the lockbox. Thank you for your patience! 😊",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-10 16:02",
-          "time": "16:02",
-          "is_today": false,
-          "guest": "Mert Can",
-          "guest_msg": "Hallo vielen Dank :)\n Mesaj tradus: Hello Thank you very much :) | Besteht die Möglichkeit dass wir ...",
-          "text": "Hi Mert! You're very welcome! 😊 Regarding your request for a late check-out on Sunday, standard check-out is by 11:00 AM because our cleaning team is scheduled to prepare the apartment. I cannot confirm a late check-out right now, but I am checking immediately with the property manager and the cleaning team and will get back to you shortly to let you know if it's possible. Also, please remember that upon leaving, the keys must be placed back inside the lockbox.",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 1
+      "mesaje_trimise_azi": 2
     },
     {
       "name": "Old Town Victoriei 25",
@@ -2034,6 +2034,27 @@
   ],
   "feed": [
     {
+      "time": "18:57",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-13 18:57:30,230 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "18:57",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-13 18:57:29,943 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alvaro Perez Rodriguez (Magheru 29A -2BR)]: \"Hi Alvaro! ",
+      "type": "success"
+    },
+    {
+      "time": "18:57",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-13 18:57:28,299 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "18:47",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2067,31 +2088,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-13 18:15:34,801 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
       "type": "success"
-    },
-    {
-      "time": "18:15",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-13 18:15:34,228 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Jef Figueroa (Old Town Carada 5)]: \"Hi Jef! 👋 Thank you ",
-      "type": "success"
-    },
-    {
-      "time": "18:15",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-13 18:15:32,656 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "18:05",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-13 18:05:04,494 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-13 17:23:11,464 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 1\n2026-12-13 17:23:11,499 [INFO] 🧠 Mesaj NOU #28261 (1 lipite) de la Giovanni Altieri (Campineanu22 B): \"Sorry , we have been in the shower for ten minutes but the hot water has run out , what we can do?...\"\n2026-12-13 17:23:11,499 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 17:23:11,500 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 17:23:12,575 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 17:23:13,359 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Altieri (Campineanu22 B)]: \"I am so sorry for this inconvenience, Giovanni! I have just notified the property manager right now about the hot water issue, and he is checking on it immediately with our technical team to get it resolved for you as quickly as possible. We will get back to you shortly!\"\n2026-12-13 17:23:13,626 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-13 17:33:41,092 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 17:33:41,310 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-12-13 17:44:09,077 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 17:44:09,286 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-13 17:54:36,730 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 17:54:36,957 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-13 18:05:04,301 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 18:05:04,494 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-13 18:15:32,447 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 18:15:32,656 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 1\n2026-12-13 18:15:32,700 [INFO] 🧠 Mesaj NOU #28275 (1 lipite) de la Jef Figueroa (Old Town Carada 5): \"Hi Alex I’ll check out tomorrow maybe before 10:30am...\"\n2026-12-13 18:15:32,701 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 18:15:32,701 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 18:15:33,684 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 18:15:34,228 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Jef Figueroa (Old Town Carada 5)]: \"Hi Jef! 👋 Thank you for letting us know. Safe travels tomorrow, and please remember to leave the keys back inside the lockbox and scramble the code upon departure. Have a wonderful rest of your stay! 😊✨\"\n2026-12-13 18:15:34,801 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-13 18:26:02,357 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 18:26:02,564 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 1\n2026-12-13 18:26:02,596 [INFO] 🧠 Mesaj NOU #28278 (2 lipite) de la Alvaro Perez Rodriguez (Magheru 29A -2BR): \"Perdón, estamos llegando ahora\nMesaj tradus: Sorry, we're on our way now | Que a esa hora ya estába...\"\n2026-12-13 18:26:02,598 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 18:26:02,598 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 18:26:03,605 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 18:26:04,127 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alvaro Perez Rodriguez (Magheru 29A -2BR)]: \"Hi Alvaro! Safe travels on your way! Just a quick reminder that your check-in date is 13 Dec 2026, so you are still a bit early for your arrival. Exact access and key details will be sent to you automatically 1 day before your check-in. If you need any assistance in the meantime, please let us know! ✈️\"\n2026-12-13 18:36:32,380 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 18:36:32,627 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 0\n2026-12-13 18:47:00,052 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 18:47:00,231 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-13 18:57:03",
+  "raw_logs": "2026-12-13 17:44:09,077 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 17:44:09,286 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-13 17:54:36,730 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 17:54:36,957 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-13 18:05:04,301 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 18:05:04,494 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-13 18:15:32,447 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 18:15:32,656 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 1\n2026-12-13 18:15:32,700 [INFO] 🧠 Mesaj NOU #28275 (1 lipite) de la Jef Figueroa (Old Town Carada 5): \"Hi Alex I’ll check out tomorrow maybe before 10:30am...\"\n2026-12-13 18:15:32,701 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 18:15:32,701 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 18:15:33,684 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 18:15:34,228 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Jef Figueroa (Old Town Carada 5)]: \"Hi Jef! 👋 Thank you for letting us know. Safe travels tomorrow, and please remember to leave the keys back inside the lockbox and scramble the code upon departure. Have a wonderful rest of your stay! 😊✨\"\n2026-12-13 18:15:34,801 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-13 18:26:02,357 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 18:26:02,564 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 1\n2026-12-13 18:26:02,596 [INFO] 🧠 Mesaj NOU #28278 (2 lipite) de la Alvaro Perez Rodriguez (Magheru 29A -2BR): \"Perdón, estamos llegando ahora\nMesaj tradus: Sorry, we're on our way now | Que a esa hora ya estába...\"\n2026-12-13 18:26:02,598 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 18:26:02,598 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 18:26:03,605 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 18:26:04,127 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alvaro Perez Rodriguez (Magheru 29A -2BR)]: \"Hi Alvaro! Safe travels on your way! Just a quick reminder that your check-in date is 13 Dec 2026, so you are still a bit early for your arrival. Exact access and key details will be sent to you automatically 1 day before your check-in. If you need any assistance in the meantime, please let us know! ✈️\"\n2026-12-13 18:36:32,380 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 18:36:32,627 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 0\n2026-12-13 18:47:00,052 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 18:47:00,231 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 0\n2026-12-13 18:57:28,078 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 18:57:28,299 [INFO] 📊 Conversatii verificate: 82 | Rezervari cu mesaje NOI: 1\n2026-12-13 18:57:28,331 [INFO] 🧠 Mesaj NOU #28283 (1 lipite) de la Alvaro Perez Rodriguez (Magheru 29A -2BR): \"Cómo podemos poner el agua caliente?\nMesaj tradus: How can we get hot water?...\"\n2026-12-13 18:57:28,331 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 18:57:28,332 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 18:57:29,382 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 18:57:29,943 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alvaro Perez Rodriguez (Magheru 29A -2BR)]: \"Hi Alvaro! I am so sorry to hear that you are having trouble with the hot water! I have just notified our property manager right now, who is immediately checking the issue and will get back to you or assist you as quickly as possible. Thank you for your patience!\"\n2026-12-13 18:57:30,230 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+  "last_cloud_sync": "2026-12-13 19:07:32",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
