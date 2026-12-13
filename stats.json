@@ -1,11 +1,11 @@
 {
-  "updated_at": "15:48:25",
+  "updated_at": "15:58:56",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 18,
     "time_saved_str": "54 min",
     "actions_today": 18,
-    "last_check": "15:48"
+    "last_check": "15:58"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "18 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "16 mesaje"
+      "metric_value": "18 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "6 alerte azi",
+      "worked_today": "7 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -1263,13 +1263,22 @@
       "tasks_today": 0,
       "tasks_total": 0,
       "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
+      "last_action": "A analizat mesajul oaspetelui",
+      "last_time": "15:47",
+      "status": "working",
       "guest": "Jef Figueroa (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-13 15:48",
+          "time": "15:48",
+          "is_today": true,
+          "guest": "Jef Figueroa",
+          "guest_msg": "Hi Alexandru just to let you know Ive just arrived at the apartment....",
+          "text": "Hi Jef! 👋 Welcome to Old Town Carada 5! I hope you had a smooth journey. Since the Wi-Fi network name is Carada5 and the password is Goodvibesonly5, you'll be connected in no time. Enjoy your stay in Bucharest, and please let us know if you need anything at all! 😊",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-12 18:43",
           "time": "18:43",
@@ -1298,7 +1307,7 @@
           "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 0
+      "mesaje_trimise_azi": 1
     },
     {
       "name": "Old Town Ghica 1",
@@ -1605,13 +1614,22 @@
       "tasks_today": 0,
       "tasks_total": 0,
       "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
-      "guest": "Fără urgențe",
+      "last_action": "A analizat mesajul oaspetelui",
+      "last_time": "15:43",
+      "status": "working",
+      "guest": "Alex Brook",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-13 15:48",
+          "time": "15:48",
+          "is_today": true,
+          "guest": "Alex Brook",
+          "guest_msg": "Hi, Have you spoken to Airbnb yet, thank you...",
+          "text": "Hi Alex! I have forwarded your refund request and feedback directly to our property manager, and he is reviewing the details regarding Airbnb. He will get back to you as soon as possible. Thank you for your continued patience!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-12 13:39",
           "time": "13:39",
@@ -1737,18 +1755,9 @@
           "guest_msg": "",
           "text": "I am so sorry to hear that the Wi-Fi is still not working and about the issue with the oven, Alex! I have immediately notified the property manager right now, who is checking on this urgently and will get back to you as quickly as possible to get everything sorted out. Thank you so much for your patience!",
           "source": "5StarDesk"
-        },
-        {
-          "date": "08 Dec 2026 10:0",
-          "time": "10:00",
-          "is_today": false,
-          "guest": "Alex Brook",
-          "guest_msg": "",
-          "text": "I am so sorry to hear that the Wi-Fi is still not working, Alex! I have just notified the property manager right now, who is immediately checking the issue and will get back to you as quickly as possible to get it sorted out. Thank you for your continued patience!",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 0
+      "mesaje_trimise_azi": 1
     }
   ],
   "reviews_skipped": [
@@ -1818,6 +1827,34 @@
   ],
   "feed": [
     {
+      "time": "15:48",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-13 15:48:55,026 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Jef Figueroa (Old Town Carada 5)]: \"Hi Jef! 👋 Welcome to",
+      "type": "success"
+    },
+    {
+      "time": "15:48",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-13 15:48:53,691 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "15:48",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-13 15:48:53,405 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"Hi Alex! I hav",
+      "type": "success"
+    },
+    {
+      "time": "15:48",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-13 15:48:51,793 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 2",
+      "type": "info"
+    },
+    {
       "time": "15:38",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1844,38 +1881,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-13 15:17:26,736 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefan Stefanov (Biserica Amzei 27)]: \"That's wonderful ",
       "type": "success"
-    },
-    {
-      "time": "15:17",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-13 15:17:25,027 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "15:06",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-13 15:06:57,474 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "15:06",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-13 15:06:57,176 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Irina Purice (Biserica Amzei 27)]: \"Hello Irina! Thank y",
-      "type": "success"
-    },
-    {
-      "time": "15:06",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-13 15:06:55,199 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-13 14:45:49,140 [INFO] 🧠 Mesaj NOU #28230 (2 lipite) de la Florin-Cristian Crivineanu (Campineanu22 A): \"Sigur\nMesaj tradus: Victory | Se poate face vă rog checkout la ora 13-14 ?\nMesaj tradus: Can the...\"\n2026-12-13 14:45:49,141 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 14:45:49,141 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 14:45:50,077 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 14:45:50,621 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Florin-Cristian Crivineanu (Campineanu22 A)]: \"Hello Florin-Cristian! Standard check-out is by 11:00 AM as our cleaning team is scheduled to prepare the apartment. I cannot confirm a late check-out right now, but I am checking immediately with the property manager and will let you know shortly if it is possible. Upon check-out, please remember to place the keys back inside the lockbox.\"\n2026-12-13 14:45:51,325 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-13 14:56:18,858 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 14:56:19,071 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0\n2026-12-13 15:06:55,006 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 15:06:55,199 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-13 15:06:55,231 [INFO] 🧠 Mesaj NOU #28232 (1 lipite) de la Irina Purice (Biserica Amzei 27): \"buna ziua ! scuzati deranjul , sunt prosoape acolo sau trebuie sa imi iau personal ?\nMesaj tradus:...\"\n2026-12-13 15:06:55,232 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 15:06:55,232 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 15:06:56,654 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 15:06:57,176 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Irina Purice (Biserica Amzei 27)]: \"Hello Irina! Thank you for reaching out. Let me check with the manager right now regarding the towels, and he will get back to you in the shortest time possible with all the details!\"\n2026-12-13 15:06:57,474 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-13 15:17:24,839 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 15:17:25,027 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-13 15:17:25,071 [INFO] 🧠 Mesaj NOU #28236 (1 lipite) de la Stefan Stefanov (Biserica Amzei 27): \"We arrived in the apartment, everything is alright :)...\"\n2026-12-13 15:17:25,073 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 15:17:25,073 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 15:17:25,983 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 15:17:26,736 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefan Stefanov (Biserica Amzei 27)]: \"That's wonderful to hear, Stefan! 😊 We're so glad you've arrived safely and everything is to your liking. If you need anything during your stay or have any questions about the apartment (like the Wi-Fi or coffee), just let us know. Have a fantastic time in Bucharest! 🧳✨\"\n2026-12-13 15:27:54,054 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 15:27:54,267 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-13 15:27:54,301 [INFO] 🧠 Mesaj NOU #28239 (1 lipite) de la Stefan Stefanov (Biserica Amzei 27): \"Thank you...\"\n2026-12-13 15:27:54,303 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 15:27:54,303 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 15:27:55,119 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 15:27:55,636 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefan Stefanov (Biserica Amzei 27)]: \"You're very welcome, Stefan! 😊 If you need anything else during your stay, feel free to reach out. Have a wonderful time in Bucharest! 🧳✨\"\n2026-12-13 15:38:23,278 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 15:38:23,458 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-13 15:48:25",
+  "raw_logs": "Mesaj tradus:...\"\n2026-12-13 15:06:55,232 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 15:06:55,232 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 15:06:56,654 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 15:06:57,176 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Irina Purice (Biserica Amzei 27)]: \"Hello Irina! Thank you for reaching out. Let me check with the manager right now regarding the towels, and he will get back to you in the shortest time possible with all the details!\"\n2026-12-13 15:06:57,474 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-13 15:17:24,839 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 15:17:25,027 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-13 15:17:25,071 [INFO] 🧠 Mesaj NOU #28236 (1 lipite) de la Stefan Stefanov (Biserica Amzei 27): \"We arrived in the apartment, everything is alright :)...\"\n2026-12-13 15:17:25,073 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 15:17:25,073 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 15:17:25,983 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 15:17:26,736 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefan Stefanov (Biserica Amzei 27)]: \"That's wonderful to hear, Stefan! 😊 We're so glad you've arrived safely and everything is to your liking. If you need anything during your stay or have any questions about the apartment (like the Wi-Fi or coffee), just let us know. Have a fantastic time in Bucharest! 🧳✨\"\n2026-12-13 15:27:54,054 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 15:27:54,267 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 1\n2026-12-13 15:27:54,301 [INFO] 🧠 Mesaj NOU #28239 (1 lipite) de la Stefan Stefanov (Biserica Amzei 27): \"Thank you...\"\n2026-12-13 15:27:54,303 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 15:27:54,303 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 15:27:55,119 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 15:27:55,636 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefan Stefanov (Biserica Amzei 27)]: \"You're very welcome, Stefan! 😊 If you need anything else during your stay, feel free to reach out. Have a wonderful time in Bucharest! 🧳✨\"\n2026-12-13 15:38:23,278 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 15:38:23,458 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 0\n2026-12-13 15:48:51,591 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-13 15:48:51,793 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 2\n2026-12-13 15:48:51,857 [INFO] 🧠 Mesaj NOU #28249 (1 lipite) de la Alex Brook (Tonitza 11 A with terrace): \"Hi, Have you spoken to Airbnb yet, thank you...\"\n2026-12-13 15:48:51,858 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 15:48:51,858 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 15:48:52,893 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 15:48:53,405 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Brook (Tonitza 11 A with terrace)]: \"Hi Alex! I have forwarded your refund request and feedback directly to our property manager, and he is reviewing the details regarding Airbnb. He will get back to you as soon as possible. Thank you for your continued patience!\"\n2026-12-13 15:48:53,691 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-13 15:48:53,691 [INFO] 🧠 Mesaj NOU #28250 (1 lipite) de la Jef Figueroa (Old Town Carada 5): \"Hi Alexandru just to let you know Ive just arrived at the apartment....\"\n2026-12-13 15:48:53,693 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-13 15:48:53,693 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-13 15:48:54,453 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-13 15:48:55,026 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Jef Figueroa (Old Town Carada 5)]: \"Hi Jef! 👋 Welcome to Old Town Carada 5! I hope you had a smooth journey. Since the Wi-Fi network name is Carada5 and the password is Goodvibesonly5, you'll be connected in no time. Enjoy your stay in Bucharest, and please let us know if you need anything at all! 😊\"",
+  "last_cloud_sync": "2026-12-13 15:58:56",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
