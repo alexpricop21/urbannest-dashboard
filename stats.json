@@ -1,11 +1,11 @@
 {
-  "updated_at": "09:28:33",
+  "updated_at": "09:39:04",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 7,
     "time_saved_str": "15 min",
     "actions_today": 5,
-    "last_check": "09:28"
+    "last_check": "09:39"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "4 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "4 mesaje"
+      "metric_value": "6 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "7 alerte azi",
+      "worked_today": "8 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -199,12 +199,21 @@
       "tasks_total": 1,
       "manual_minutes": 3,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "00:13",
+      "last_time": "09:26",
       "status": "working",
       "guest": "Елена Касьянова (Check-out azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-14 09:29",
+          "time": "09:29",
+          "is_today": true,
+          "guest": "Stefan Stefanov",
+          "guest_msg": "No I haven't try, but I will now. | And also, there are no spoons and only one fork in the kitchen, ...",
+          "text": "Thank you for letting us know, Stefan! I have immediately informed the manager about this, and he will get back to you in the shortest time possible.",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-14 00:13",
           "time": "00:13",
@@ -314,7 +323,7 @@
           "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 1
+      "mesaje_trimise_azi": 2
     },
     {
       "name": "Rigas29 2BR",
@@ -1283,13 +1292,13 @@
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-09 18:16",
+          "date": "09 Dec 2026 18:1",
           "time": "18:16",
           "is_today": false,
           "guest": "Shallaw Jarjis Saeed",
           "guest_msg": "",
           "text": "You're very welcome, Shallaw! We wish you a safe and pleasant journey ahead, and we hope to host you again soon! 🌟",
-          "source": "Agent AI"
+          "source": "5StarDesk"
         },
         {
           "date": "09 Dec 2026 18:0",
@@ -1989,6 +1998,27 @@
   ],
   "feed": [
     {
+      "time": "09:29",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-14 09:29:01,903 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "09:29",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-14 09:29:01,577 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefan Stefanov (Biserica Amzei 27)]: \"Thank you for let",
+      "type": "success"
+    },
+    {
+      "time": "09:29",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-14 09:29:00,200 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "09:18",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2022,31 +2052,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-14 08:57:25,523 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Jef Figueroa (Old Town Carada 5)]: \"Good morning, Jef! 😊",
       "type": "success"
-    },
-    {
-      "time": "08:57",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-14 08:57:24,065 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "08:46",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-14 08:46:54,671 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "08:36",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-14 08:36:18,404 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-14 07:22:55,506 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 07:22:55,702 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-14 07:33:24,092 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 07:33:24,297 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-14 07:43:52,882 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 07:43:53,087 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-14 07:54:21,931 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 07:54:22,115 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-14 08:04:51,130 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 08:04:51,320 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-14 08:15:20,248 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 08:15:20,421 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-14 08:25:49,438 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 08:25:49,599 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-14 08:36:18,126 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 08:36:18,404 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-14 08:46:54,477 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 08:46:54,671 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-14 08:57:23,873 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 08:57:24,065 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 1\n2026-12-14 08:57:24,105 [INFO] 🧠 Mesaj NOU #28349 (1 lipite) de la Jef Figueroa (Old Town Carada 5): \"Good morning, Alex! I just wanted to let you know that I’ve checked out of the apartment. Thank you ...\"\n2026-12-14 08:57:24,106 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-14 08:57:24,107 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-14 08:57:24,969 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-14 08:57:25,523 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Jef Figueroa (Old Town Carada 5)]: \"Good morning, Jef! 😊 Thank you so much for your kind words! We are thrilled to hear that you had a wonderful stay with us in Bucharest. Safe travels on your onward journey, and we hope to welcome you back again in the future! ✨\"\n2026-12-14 08:57:26,234 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-14 09:07:59,165 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 09:07:59,445 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 1\n2026-12-14 09:07:59,553 [INFO] 🧠 Mesaj NOU #28351 (1 lipite) de la Jef Figueroa (Old Town Carada 5): \"Just to let you know also I used one of the coffee too love it aswell....\"\n2026-12-14 09:07:59,555 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-14 09:07:59,556 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-14 09:08:00,459 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-14 09:08:01,748 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Jef Figueroa (Old Town Carada 5)]: \"That's wonderful to hear, Jef! ☕ We're so glad you enjoyed the coffee. Have a safe and pleasant journey back home, and we hope to welcome you again to UrbanNest Bucharest in the future! ✨\"\n2026-12-14 09:18:30,892 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 09:18:31,112 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-14 09:28:33",
+  "raw_logs": "2026-12-14 08:04:51,130 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 08:04:51,320 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-14 08:15:20,248 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 08:15:20,421 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-14 08:25:49,438 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 08:25:49,599 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-14 08:36:18,126 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 08:36:18,404 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-14 08:46:54,477 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 08:46:54,671 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-14 08:57:23,873 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 08:57:24,065 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 1\n2026-12-14 08:57:24,105 [INFO] 🧠 Mesaj NOU #28349 (1 lipite) de la Jef Figueroa (Old Town Carada 5): \"Good morning, Alex! I just wanted to let you know that I’ve checked out of the apartment. Thank you ...\"\n2026-12-14 08:57:24,106 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-14 08:57:24,107 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-14 08:57:24,969 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-14 08:57:25,523 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Jef Figueroa (Old Town Carada 5)]: \"Good morning, Jef! 😊 Thank you so much for your kind words! We are thrilled to hear that you had a wonderful stay with us in Bucharest. Safe travels on your onward journey, and we hope to welcome you back again in the future! ✨\"\n2026-12-14 08:57:26,234 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-14 09:07:59,165 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 09:07:59,445 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 1\n2026-12-14 09:07:59,553 [INFO] 🧠 Mesaj NOU #28351 (1 lipite) de la Jef Figueroa (Old Town Carada 5): \"Just to let you know also I used one of the coffee too love it aswell....\"\n2026-12-14 09:07:59,555 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-14 09:07:59,556 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-14 09:08:00,459 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-14 09:08:01,748 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Jef Figueroa (Old Town Carada 5)]: \"That's wonderful to hear, Jef! ☕ We're so glad you enjoyed the coffee. Have a safe and pleasant journey back home, and we hope to welcome you again to UrbanNest Bucharest in the future! ✨\"\n2026-12-14 09:18:30,892 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 09:18:31,112 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 0\n2026-12-14 09:29:00,003 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 09:29:00,200 [INFO] 📊 Conversatii verificate: 70 | Rezervari cu mesaje NOI: 1\n2026-12-14 09:29:00,240 [INFO] 🧠 Mesaj NOU #28360 (2 lipite) de la Stefan Stefanov (Biserica Amzei 27): \"No I haven't try, but I will now. | And also, there are no spoons and only one fork in the kitchen, ...\"\n2026-12-14 09:29:00,240 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-14 09:29:00,241 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-14 09:29:01,101 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-14 09:29:01,577 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Stefan Stefanov (Biserica Amzei 27)]: \"Thank you for letting us know, Stefan! I have immediately informed the manager about this, and he will get back to you in the shortest time possible.\"\n2026-12-14 09:29:01,903 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
+  "last_cloud_sync": "2026-12-14 09:39:04",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
