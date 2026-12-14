@@ -1,11 +1,11 @@
 {
-  "updated_at": "22:38:07",
+  "updated_at": "22:48:40",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 10,
     "time_saved_str": "1h 6m",
     "actions_today": 22,
-    "last_check": "22:38"
+    "last_check": "22:48"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "17 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "18 mesaje"
+      "metric_value": "19 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "4 alerte azi",
+      "worked_today": "5 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -67,12 +67,21 @@
       "tasks_total": 6,
       "manual_minutes": 18,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "20:22",
+      "last_time": "22:35",
       "status": "working",
       "guest": "Toyly Tashliyev (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-14 22:38",
+          "time": "22:38",
+          "is_today": true,
+          "guest": "Sila Duman",
+          "guest_msg": "Merhabalar tekrardan. Duştaki sıcak suyun herhangi bir zamanlaması mı var?\n Mesaj tradus: Hello agai...",
+          "text": "Dear Sila, I am so sorry for the inconvenience with the hot water! I have just notified the property manager right now, who is immediately checking the issue and will get back to you as quickly as possible. Thank you for your patience!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-14 20:22",
           "time": "20:22",
@@ -198,18 +207,9 @@
           "guest_msg": "Am înțeles totuși s-a reținut o taxă pentru anulare în contextul în care nu a fost anulată din cauza...",
           "text": "Good evening, Chiriac. I am very sorry for your frustration regarding the refund amount. I have forwarded your message and feedback directly to the property manager, and he will review everything and get back to you as soon as possible. Thank you for your patience.",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-12 09:18",
-          "time": "09:18",
-          "is_today": false,
-          "guest": "Sila Duman",
-          "guest_msg": "Tamamdır, valizlerimizi bırakmakta bir problem var mı?\n Mesaj tradus: Okay, is there any problem wi...",
-          "text": "Hi Sila! Since your check-in is today, you are more than welcome to drop off your luggage inside the apartment after 11:00 AM once the previous guests check out. Just please make sure to place the key right back inside the lockbox immediately after leaving your bags so our cleaning team can access the apartment. We will message you as soon as the cleaning is finished and the apartment is ready for you! 🌟",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 6
+      "mesaje_trimise_azi": 7
     },
     {
       "name": "Biserica Amzei 27",
@@ -1998,6 +1998,27 @@
   ],
   "feed": [
     {
+      "time": "22:38",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-14 22:38:38,771 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "22:38",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-14 22:38:38,149 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"Dear Sila, I am so s",
+      "type": "success"
+    },
+    {
+      "time": "22:38",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-14 22:38:35,915 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "22:28",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2031,31 +2052,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-14 21:46:04,018 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "21:35",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-14 21:35:34,676 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "21:25",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-14 21:25:04,800 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "21:14",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-14 21:14:34,919 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-14 20:00:57,474 [INFO] ⭐ [AUTO-REVIEWS] Pornesc sesiunea zilnică de acordare recenzii Airbnb 5★...\n2026-12-14 20:11:26,915 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 20:11:27,156 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 20:22:05,156 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 20:22:05,469 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 1\n2026-12-14 20:22:05,515 [INFO] 🧠 Mesaj NOU #28434 (1 lipite) de la Sila Duman (Kogalniceanu 9 -1BR): \"Çok teşekkür ederiz\nMesaj tradus: Thank you so much...\"\n2026-12-14 20:22:05,516 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-14 20:22:05,516 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-14 20:22:06,451 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-14 20:22:06,970 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"You are very welcome, Sila! 🌟 Thank you so much for staying with us at UrbanNest Bucharest. We wish you a wonderful and safe trip back home, and we hope to host you again in the future! Warm regards! ✈️\"\n2026-12-14 20:32:36,100 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 20:32:36,331 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 20:43:05,470 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 20:43:05,684 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 20:53:34,947 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 20:53:35,194 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 21:04:04,817 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 21:04:05,111 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 21:14:34,666 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 21:14:34,919 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 21:25:04,597 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 21:25:04,800 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 21:35:34,456 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 21:35:34,676 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 21:46:03,845 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 21:46:04,018 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 21:56:34,838 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 21:56:35,019 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 22:07:05,538 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 22:07:05,727 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 22:17:36,133 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 22:17:36,350 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 22:28:05,542 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 22:28:05,781 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-14 22:38:07",
+  "raw_logs": "2026-12-14 20:22:06,451 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-14 20:22:06,970 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"You are very welcome, Sila! 🌟 Thank you so much for staying with us at UrbanNest Bucharest. We wish you a wonderful and safe trip back home, and we hope to host you again in the future! Warm regards! ✈️\"\n2026-12-14 20:32:36,100 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 20:32:36,331 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 20:43:05,470 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 20:43:05,684 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 20:53:34,947 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 20:53:35,194 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 21:04:04,817 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 21:04:05,111 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 21:14:34,666 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 21:14:34,919 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 21:25:04,597 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 21:25:04,800 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 21:35:34,456 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 21:35:34,676 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 21:46:03,845 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 21:46:04,018 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 21:56:34,838 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 21:56:35,019 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 22:07:05,538 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 22:07:05,727 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 22:17:36,133 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 22:17:36,350 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 22:28:05,542 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 22:28:05,781 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-14 22:38:35,725 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-14 22:38:35,915 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 1\n2026-12-14 22:38:35,951 [INFO] 🧠 Mesaj NOU #28444 (1 lipite) de la Sila Duman (Kogalniceanu 9 -1BR): \"Merhabalar tekrardan. Duştaki sıcak suyun herhangi bir zamanlaması mı var?\nMesaj tradus: Hello agai...\"\n2026-12-14 22:38:35,952 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-14 22:38:35,952 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-14 22:38:37,612 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-14 22:38:38,149 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sila Duman (Kogalniceanu 9 -1BR)]: \"Dear Sila, I am so sorry for the inconvenience with the hot water! I have just notified the property manager right now, who is immediately checking the issue and will get back to you as quickly as possible. Thank you for your patience!\"\n2026-12-14 22:38:38,771 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+  "last_cloud_sync": "2026-12-14 22:48:40",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
