@@ -1,11 +1,11 @@
 {
-  "updated_at": "12:40:06",
+  "updated_at": "12:50:57",
   "summary": {
     "apartments_count": 13,
-    "conversations_monitored": 7,
+    "conversations_monitored": 8,
     "time_saved_str": "39 min",
     "actions_today": 13,
-    "last_check": "12:40"
+    "last_check": "12:50"
   },
   "core_agents": [
     {
@@ -14,7 +14,7 @@
       "role": "Verifică rezervările și mesajele noi din Airbnb & Booking",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "7 discuții azi",
+      "worked_today": "8 discuții azi",
       "metric_label": "Rezervări active azi",
       "metric_value": "7 check-in/out"
     },
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "11 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "9 mesaje"
+      "metric_value": "10 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "7 alerte azi",
+      "worked_today": "8 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -374,6 +374,15 @@
       "urgente_mesaje": [],
       "mesaje_trimise": [
         {
+          "date": "2026-12-15 12:40",
+          "time": "12:40",
+          "is_today": true,
+          "guest": "Augustin Billat",
+          "guest_msg": "Hello, we just arrived in Bucarest, is it possible to arrive at the apartment a bit earlier please ?...",
+          "text": "Hello Augustin, welcome to Bucharest! 😊\n\nStandard check-in starts at 3:00 PM (15:00). While we cannot guarantee early check-in at 1:30 - 2:00 PM because our cleaning team may still be preparing the apartment, we will do our best to be ready before 3:00 PM and will let you know as soon as cleaning is completed.\n\nIn the meantime, you are welcome to drop off your luggage inside the apartment after 11:00 AM while cleaning takes place, on the condition that the key is placed back inside the lockbox for the cleaners. The exact access instructions will be sent automatically. We will keep you posted!",
+          "source": "Agent AI"
+        },
+        {
           "date": "2026-12-15 07:45",
           "time": "07:45",
           "is_today": true,
@@ -446,7 +455,7 @@
           "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 1
+      "mesaje_trimise_azi": 2
     },
     {
       "name": "Old Town Victoriei 25",
@@ -533,15 +542,6 @@
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-10 17:46",
-          "time": "17:46",
-          "is_today": false,
-          "guest": "Rosantonella Graziano",
-          "guest_msg": "Buonasera Alle 10...",
-          "text": "Good evening, Rosantonella! Thank you for letting us know. Safe travels! Please remember to leave the keys inside the lockbox and scramble the code when you depart. We hope to host you again!",
-          "source": "Agent AI"
-        },
-        {
           "date": "13 Dec 2026 12:1",
           "time": "12:17",
           "is_today": false,
@@ -593,6 +593,15 @@
           "guest": "Rosantonella Graziano",
           "guest_msg": "",
           "text": "You flooded the apartment, how was this possible?",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "11 Dec 2026 10:2",
+          "time": "10:23",
+          "is_today": false,
+          "guest": "Rosantonella Graziano",
+          "guest_msg": "",
+          "text": "You asked for extra towels, water, I told you this is not standard and you have to pay the cleaning company. They did as you asked but there was no moment left for them",
           "source": "5StarDesk"
         }
       ],
@@ -1962,6 +1971,48 @@
   ],
   "feed": [
     {
+      "time": "12:40",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-15 12:40:56,432 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "12:40",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-15 12:40:55,850 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Augustin Billat (Campineanu22 A)]: \"Hello Augustin, welc",
+      "type": "success"
+    },
+    {
+      "time": "12:40",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-15 12:40:38,416 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'me",
+      "type": "success"
+    },
+    {
+      "time": "12:40",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-15 12:40:38,324 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404",
+      "type": "success"
+    },
+    {
+      "time": "12:40",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-15 12:40:38,224 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 5",
+      "type": "success"
+    },
+    {
+      "time": "12:40",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-15 12:40:36,985 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "12:30",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -1974,52 +2025,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-15 12:19:34,478 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "12:09",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-15 12:09:03,134 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "11:58",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-15 11:58:32,579 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "11:48",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-15 11:48:01,324 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "11:37",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-15 11:37:30,370 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "11:26",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-15 11:26:59,258 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "11:16",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-15 11:16:18,923 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "Mesaj tradus: And the amount of the municipal tax?...\"\n2026-12-15 10:23:41,930 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-15 10:23:41,930 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 10:23:42,965 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-15 10:23:43,887 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Gonzalez (Magheru 29B -2BR)]: \"Hello Andrea! 🌟 The city tax (municipal tax) is 10 RON per person per night, as per local legislation. Since your reservation is on Airbnb, we will send you the payment request and link directly through the Airbnb platform (Resolution Center) so you can pay easily right here. Thank you! 💳\"\n2026-12-15 10:23:43,890 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-15 10:34:14,383 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 10:34:14,579 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 1\n2026-12-15 10:34:14,615 [INFO] 🧠 Mesaj NOU #28500 (1 lipite) de la Vlad Roytman (Magheru 29A -2BR): \"Thank you...\"\n2026-12-15 10:34:14,616 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-15 10:34:14,616 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 10:34:15,758 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-15 10:34:16,255 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Vlad Roytman (Magheru 29A -2BR)]: \"You're very welcome, Vlad! If you need anything else before your arrival, please don't hesitate to let us know. Have a wonderful day! 😊\"\n2026-12-15 10:44:46,776 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 10:44:47,002 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-15 10:55:17,651 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 10:55:17,850 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-15 11:05:47,830 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 11:05:48,011 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-15 11:16:18,729 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 11:16:18,923 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-15 11:26:58,957 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 11:26:59,258 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-15 11:37:30,150 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 11:37:30,370 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-15 11:48:01,121 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 11:48:01,324 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-15 11:58:32,387 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 11:58:32,579 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-15 12:09:02,914 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 12:09:03,134 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-15 12:19:34,308 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 12:19:34,478 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-15 12:30:05,158 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 12:30:05,358 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-15 12:40:06",
+  "raw_logs": "2026-12-15 11:26:59,258 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-15 11:37:30,150 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 11:37:30,370 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-15 11:48:01,121 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 11:48:01,324 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-15 11:58:32,387 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 11:58:32,579 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-15 12:09:02,914 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 12:09:03,134 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-15 12:19:34,308 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 12:19:34,478 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-15 12:30:05,158 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 12:30:05,358 [INFO] 📊 Conversatii verificate: 65 | Rezervari cu mesaje NOI: 0\n2026-12-15 12:40:36,780 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 12:40:36,985 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 1\n2026-12-15 12:40:37,023 [INFO] 🧠 Mesaj NOU #28527 (1 lipite) de la Augustin Billat (Campineanu22 A): \"Hello, we just arrived in Bucarest, is it possible to arrive at the apartment a bit earlier please ?...\"\n2026-12-15 12:40:37,024 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-15 12:40:37,024 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 12:40:38,208 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-15 12:40:38,224 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-15 12:40:38,224 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-15 12:40:38,224 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 12:40:38,323 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-15 12:40:38,324 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-15 12:40:38,324 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-15 12:40:38,324 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 12:40:38,416 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-15 12:40:38,416 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-15 12:40:38,416 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-15 12:40:38,417 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 12:40:55,027 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-15 12:40:55,850 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Augustin Billat (Campineanu22 A)]: \"Hello Augustin, welcome to Bucharest! 😊\nStandard check-in starts at 3:00 PM (15:00). While we cannot guarantee early check-in at 1:30 - 2:00 PM because our cleaning team may still be preparing the apartment, we will do our best to be ready before 3:00 PM and will let you know as soon as cleaning is completed.\nIn the meantime, you are welcome to drop off your luggage inside the apartment after 11:00 AM while cleaning takes place, on the condition that the key is placed back inside the lockbox for the cleaners. The exact access instructions will be sent automatically. We will keep you posted!\"\n2026-12-15 12:40:56,432 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+  "last_cloud_sync": "2026-12-15 12:50:58",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
