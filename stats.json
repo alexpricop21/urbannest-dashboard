@@ -1,11 +1,11 @@
 {
-  "updated_at": "13:12:29",
+  "updated_at": "13:23:01",
   "summary": {
     "apartments_count": 13,
     "conversations_monitored": 8,
     "time_saved_str": "42 min",
     "actions_today": 14,
-    "last_check": "13:12"
+    "last_check": "13:23"
   },
   "core_agents": [
     {
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "6 alerte azi",
+      "worked_today": "5 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -224,6 +224,15 @@
       "urgente_mesaje": [],
       "mesaje_trimise": [
         {
+          "date": "2026-12-15 13:13",
+          "time": "13:13",
+          "is_today": true,
+          "guest": "Augustin Billat",
+          "guest_msg": "Thank you so much ! Have a good day too ☺️...",
+          "text": "Thank you, Augustin! Have a wonderful day, and we look forward to welcoming you soon! 😊",
+          "source": "Agent AI"
+        },
+        {
           "date": "2026-12-15 12:40",
           "time": "12:40",
           "is_today": true,
@@ -305,7 +314,7 @@
           "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 2
+      "mesaje_trimise_azi": 3
     },
     {
       "name": "Rigas29 2BR",
@@ -1971,6 +1980,20 @@
   ],
   "feed": [
     {
+      "time": "13:13",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-15 13:13:00,170 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Augustin Billat (Campineanu22 A)]: \"Thank you, Augustin!",
+      "type": "success"
+    },
+    {
+      "time": "13:12",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-15 13:12:58,859 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "13:02",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -2011,24 +2034,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-15 12:51:27,006 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "12:40",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-15 12:40:56,432 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "12:40",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-15 12:40:55,850 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Augustin Billat (Campineanu22 A)]: \"Hello Augustin, welc",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-15 12:40:38,323 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-15 12:40:38,324 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-15 12:40:38,324 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-15 12:40:38,324 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 12:40:38,416 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-15 12:40:38,416 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-15 12:40:38,416 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-15 12:40:38,417 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 12:40:55,027 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-15 12:40:55,850 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Augustin Billat (Campineanu22 A)]: \"Hello Augustin, welcome to Bucharest! 😊\nStandard check-in starts at 3:00 PM (15:00). While we cannot guarantee early check-in at 1:30 - 2:00 PM because our cleaning team may still be preparing the apartment, we will do our best to be ready before 3:00 PM and will let you know as soon as cleaning is completed.\nIn the meantime, you are welcome to drop off your luggage inside the apartment after 11:00 AM while cleaning takes place, on the condition that the key is placed back inside the lockbox for the cleaners. The exact access instructions will be sent automatically. We will keep you posted!\"\n2026-12-15 12:40:56,432 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-15 12:51:26,809 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 12:51:27,006 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-15 13:02:08,086 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 13:02:08,304 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 1\n2026-12-15 13:02:08,340 [INFO] 🧠 Mesaj NOU #28534 (1 lipite) de la Augustin Billat (Campineanu22 A): \"Thank you so much ! Have a good day too ☺️...\"\n2026-12-15 13:02:08,341 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-15 13:02:08,341 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 13:02:08,988 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-15 13:02:08,989 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-15 13:02:08,989 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-15 13:02:08,989 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 13:02:09,083 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-15 13:02:09,085 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-15 13:02:09,085 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-15 13:02:09,086 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 13:02:09,189 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-15 13:02:09,190 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-15 13:02:09,190 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-15 13:02:09,190 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 13:02:28,330 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-15 13:02:28,331 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-15 13:02:28,332 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #28534: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
-  "last_cloud_sync": "2026-12-15 13:12:29",
+  "raw_logs": "2026-12-15 12:40:38,417 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 12:40:55,027 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-15 12:40:55,850 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Augustin Billat (Campineanu22 A)]: \"Hello Augustin, welcome to Bucharest! 😊\nStandard check-in starts at 3:00 PM (15:00). While we cannot guarantee early check-in at 1:30 - 2:00 PM because our cleaning team may still be preparing the apartment, we will do our best to be ready before 3:00 PM and will let you know as soon as cleaning is completed.\nIn the meantime, you are welcome to drop off your luggage inside the apartment after 11:00 AM while cleaning takes place, on the condition that the key is placed back inside the lockbox for the cleaners. The exact access instructions will be sent automatically. We will keep you posted!\"\n2026-12-15 12:40:56,432 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-15 12:51:26,809 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 12:51:27,006 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 0\n2026-12-15 13:02:08,086 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 13:02:08,304 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 1\n2026-12-15 13:02:08,340 [INFO] 🧠 Mesaj NOU #28534 (1 lipite) de la Augustin Billat (Campineanu22 A): \"Thank you so much ! Have a good day too ☺️...\"\n2026-12-15 13:02:08,341 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-15 13:02:08,341 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 13:02:08,988 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-15 13:02:08,989 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-15 13:02:08,989 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-15 13:02:08,989 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 13:02:09,083 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-15 13:02:09,085 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-15 13:02:09,085 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-15 13:02:09,086 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 13:02:09,189 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-15 13:02:09,190 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-15 13:02:09,190 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-15 13:02:09,190 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 13:02:28,330 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-15 13:02:28,331 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-15 13:02:28,332 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #28534: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}\n2026-12-15 13:12:58,656 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 13:12:58,859 [INFO] 📊 Conversatii verificate: 66 | Rezervari cu mesaje NOI: 1\n2026-12-15 13:12:58,890 [INFO] 🧠 Mesaj NOU #28534 (1 lipite) de la Augustin Billat (Campineanu22 A): \"Thank you so much ! Have a good day too ☺️...\"\n2026-12-15 13:12:58,891 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-15 13:12:58,891 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 13:12:59,612 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-15 13:13:00,170 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Augustin Billat (Campineanu22 A)]: \"Thank you, Augustin! Have a wonderful day, and we look forward to welcoming you soon! 😊\"",
+  "last_cloud_sync": "2026-12-15 13:23:01",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
