@@ -1,11 +1,11 @@
 {
-  "updated_at": "18:13:02",
+  "updated_at": "18:23:55",
   "summary": {
     "apartments_count": 15,
-    "conversations_monitored": 11,
+    "conversations_monitored": 12,
     "time_saved_str": "1h 9m",
     "actions_today": 23,
-    "last_check": "18:13"
+    "last_check": "18:23"
   },
   "core_agents": [
     {
@@ -14,7 +14,7 @@
       "role": "Verifică rezervările și mesajele noi din Airbnb & Booking",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "11 discuții azi",
+      "worked_today": "12 discuții azi",
       "metric_label": "Rezervări active azi",
       "metric_value": "7 check-in/out"
     },
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "21 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "27 mesaje"
+      "metric_value": "28 mesaje"
     },
     {
       "id": "clean",
@@ -1323,9 +1323,9 @@
       "tasks_today": 0,
       "tasks_total": 0,
       "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
+      "last_action": "A analizat mesajul oaspetelui",
+      "last_time": "18:11",
+      "status": "working",
       "guest": "Khanh Trinh Quoc (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
@@ -2091,6 +2091,41 @@
   ],
   "feed": [
     {
+      "time": "18:13",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-15 18:13:53,939 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': ",
+      "type": "success"
+    },
+    {
+      "time": "18:13",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-15 18:13:34,748 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'me",
+      "type": "success"
+    },
+    {
+      "time": "18:13",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-15 18:13:34,660 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404",
+      "type": "success"
+    },
+    {
+      "time": "18:13",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-15 18:13:34,567 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 5",
+      "type": "success"
+    },
+    {
+      "time": "18:13",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-15 18:13:32,670 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "18:03",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2110,45 +2145,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-15 17:47:37,497 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "17:37",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-15 17:37:03,922 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "17:26",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-15 17:26:17,702 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "17:15",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-15 17:15:46,552 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Granvillano MariangelaSanfilippo Giada (Old Town Ghica 1",
-      "type": "success"
-    },
-    {
-      "time": "17:15",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-15 17:15:44,413 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "17:05",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-15 17:05:12,610 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, '",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-15 17:05:08,897 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-15 17:05:08,898 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 17:05:10,966 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-15 17:05:10,967 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-15 17:05:10,967 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-15 17:05:10,967 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 17:05:11,069 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-15 17:05:11,070 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-15 17:05:11,070 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-15 17:05:11,070 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 17:05:11,172 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-15 17:05:11,173 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-15 17:05:11,173 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-15 17:05:11,173 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 17:05:12,609 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-15 17:05:12,610 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-15 17:05:12,610 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #28577: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}\n2026-12-15 17:15:44,209 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 17:15:44,413 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 1\n2026-12-15 17:15:44,453 [INFO] 🧠 Mesaj NOU #28577 (1 lipite) de la Granvillano MariangelaSanfilippo Giada (Old Town Ghica 1): \"okay, thank you...\"\n2026-12-15 17:15:44,453 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-15 17:15:44,454 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 17:15:45,696 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-15 17:15:46,552 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Granvillano MariangelaSanfilippo Giada (Old Town Ghica 1)]: \"You're very welcome, Granvillano! If you need anything else during your stay, please feel free to let us know. Have a wonderful time in Bucharest! 😊\"\n2026-12-15 17:26:17,497 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 17:26:17,702 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-15 17:37:03,712 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 17:37:03,922 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-15 17:47:37,304 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 17:47:37,497 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-15 17:57:54,112 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 17:57:54,326 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-15 18:02:48,253 [INFO] 🚀 Serviciul AUTONOM LIVE de mesaje a pornit (Gemini AI + Key Guard Activ | ciclu 10 min).\n2026-12-15 18:02:58,639 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 18:03:00,698 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-15 18:13:02",
+  "raw_logs": "2026-12-15 17:15:44,453 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-15 17:15:44,454 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 17:15:45,696 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-15 17:15:46,552 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Granvillano MariangelaSanfilippo Giada (Old Town Ghica 1)]: \"You're very welcome, Granvillano! If you need anything else during your stay, please feel free to let us know. Have a wonderful time in Bucharest! 😊\"\n2026-12-15 17:26:17,497 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 17:26:17,702 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-15 17:37:03,712 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 17:37:03,922 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-15 17:47:37,304 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 17:47:37,497 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-15 17:57:54,112 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 17:57:54,326 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-15 18:02:48,253 [INFO] 🚀 Serviciul AUTONOM LIVE de mesaje a pornit (Gemini AI + Key Guard Activ | ciclu 10 min).\n2026-12-15 18:02:58,639 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 18:03:00,698 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-15 18:13:32,422 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-15 18:13:32,670 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 1\n2026-12-15 18:13:32,797 [INFO] 🧠 Mesaj NOU #28584 (1 lipite) de la Khanh Trinh Quoc (Kogalniceanu 9 -1BR): \"Hi, I will land in Bucharest at 20h15 tonight, and I will check-out at 11 a.m tomorrow!...\"\n2026-12-15 18:13:32,799 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-15 18:13:32,818 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 18:13:34,565 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-15 18:13:34,567 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-15 18:13:34,567 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash-lite...\n2026-12-15 18:13:34,567 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 18:13:34,659 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-15 18:13:34,660 [INFO] ⚠️ Modelul gemini-2.5-flash-lite nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-15 18:13:34,660 [INFO] 🤖 Analizez mesajul cu gemini-2.5-flash...\n2026-12-15 18:13:34,660 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 18:13:34,747 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent \"HTTP/1.1 404 Not Found\"\n2026-12-15 18:13:34,748 [INFO] ⚠️ Modelul gemini-2.5-flash nu a raspuns (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), incerc urmatorul...\n2026-12-15 18:13:34,748 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-15 18:13:34,748 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-15 18:13:53,938 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-15 18:13:53,939 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-15 18:13:53,939 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #28584: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+  "last_cloud_sync": "2026-12-15 18:23:55",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
