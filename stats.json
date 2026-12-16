@@ -1,11 +1,11 @@
 {
-  "updated_at": "16:20:36",
+  "updated_at": "16:31:10",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 19,
-    "time_saved_str": "2h 27m",
-    "actions_today": 49,
-    "last_check": "16:20"
+    "time_saved_str": "2h 30m",
+    "actions_today": 50,
+    "last_check": "16:31"
   },
   "core_agents": [
     {
@@ -24,9 +24,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "45 răspunsuri azi",
+      "worked_today": "46 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "40 mesaje"
+      "metric_value": "42 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "8 alerte azi",
+      "worked_today": "9 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -150,7 +150,7 @@
           "time": "07:34",
           "is_today": false,
           "guest": "George Tsabikos Makris",
-          "guest_msg": "Μόλις φυγαμε\n Mesaj tradus: We just left...",
+          "guest_msg": "",
           "text": "Thank you for letting us know, George! We have noted that you have checked out. When leaving, please remember to place the keys back inside the lockbox and scramble the code. We wish you a safe and pleasant journey back! 🙏",
           "source": "Agent AI"
         },
@@ -213,16 +213,25 @@
     },
     {
       "name": "Kogalniceanu 9B",
-      "tasks_today": 7,
-      "tasks_total": 7,
-      "manual_minutes": 21,
+      "tasks_today": 8,
+      "tasks_total": 8,
+      "manual_minutes": 24,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "16:08",
+      "last_time": "16:12",
       "status": "working",
       "guest": "Paula Popescu (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-16 16:21",
+          "time": "16:21",
+          "is_today": true,
+          "guest": "Paula Popescu",
+          "guest_msg": "Ok\n Mesaj tradus: OK | Este ok prin Airbnb rezolution\n Mesaj tradus: It's okay via Airbnb Resolution...",
+          "text": "Thank you for understanding, Paula! 😊 I have sent the payment link for the city tax through the Airbnb Resolution Center. Let us know if you need any further assistance with your stay. Have a wonderful time in Bucharest! 🌟",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-16 16:10",
           "time": "16:10",
@@ -314,7 +323,7 @@
           "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 8
+      "mesaje_trimise_azi": 9
     },
     {
       "name": "Kogalniceanu 9 1BR",
@@ -2127,6 +2136,27 @@
   ],
   "feed": [
     {
+      "time": "16:21",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-16 16:21:08,537 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "16:21",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-16 16:21:08,333 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Paula Popescu (Kogalniceanu 9B)]: \"Thank you for underst",
+      "type": "success"
+    },
+    {
+      "time": "16:21",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-16 16:21:06,764 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "16:10",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -2160,31 +2190,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-16 15:58:12,864 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': ",
       "type": "success"
-    },
-    {
-      "time": "15:55",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-16 15:55:53,935 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 5",
-      "type": "success"
-    },
-    {
-      "time": "15:55",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-16 15:55:42,258 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "15:45",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-16 15:45:09,329 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrei Marius Todiras (Old Town Tonitza 11 B)]: \"You're ",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-16 15:55:46,930 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-16 15:55:46,945 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 6s (încercarea 3/3)...\n2026-12-16 15:55:52,946 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:55:53,925 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-16 15:55:53,935 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-16 15:55:53,935 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-16 15:55:53,936 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:56:38,394 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-16 15:56:38,410 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash), reîncerc în 3s (încercarea 2/3)...\n2026-12-16 15:56:41,411 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:57:22,185 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-16 15:57:22,187 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash), reîncerc în 6s (încercarea 3/3)...\n2026-12-16 15:57:28,188 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:58:12,860 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-16 15:58:12,864 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-16 15:58:12,864 [INFO] 🤖 Analizez mesajul cu gemini-3.8-flash...\n2026-12-16 15:58:12,865 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:58:15,628 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-16 15:58:15,645 [INFO] ⏳ Eroare temporară Google (gemini-3.8-flash), reîncerc în 3s (încercarea 2/3)...\n2026-12-16 15:58:18,646 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:59:02,293 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-16 15:59:02,294 [INFO] ⏳ Eroare temporară Google (gemini-3.8-flash), reîncerc în 6s (încercarea 3/3)...\n2026-12-16 15:59:08,295 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:59:52,303 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-16 15:59:52,314 [INFO] ⚠️ Modelul gemini-3.8-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-16 15:59:52,314 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #28783: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}\n2026-12-16 16:10:25,644 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 16:10:26,255 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-16 16:10:26,291 [INFO] 🧠 Mesaj NOU #28787 (5 lipite) de la Paula Popescu (Kogalniceanu 9B): \"Ok😊 | Totuși nu pot cash? Nu aș dori să apăs pe link de la un host chit ca i în cadrul aplicației\nM...\"\n2026-12-16 16:10:26,292 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 16:10:26,292 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 16:10:31,539 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 16:10:33,758 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Paula Popescu (Kogalniceanu 9B)]: \"Hi Paula! 😊 For Airbnb reservations, the city tax is securely handled exclusively through the official Airbnb Resolution Center link within the app. Don't worry, the link is completely safe and generated directly inside the Airbnb platform for your protection. If you prefer not to use the link, we completely understand, and we will let our manager know about your preference! Let us know if you need any other help with your stay. 🌟\"\n2026-12-16 16:10:33,945 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
-  "last_cloud_sync": "2026-12-16 16:20:36",
+  "raw_logs": "2026-12-16 15:57:22,185 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-16 15:57:22,187 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash), reîncerc în 6s (încercarea 3/3)...\n2026-12-16 15:57:28,188 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:58:12,860 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-16 15:58:12,864 [INFO] ⚠️ Modelul gemini-3.5-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-16 15:58:12,864 [INFO] 🤖 Analizez mesajul cu gemini-3.8-flash...\n2026-12-16 15:58:12,865 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:58:15,628 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-16 15:58:15,645 [INFO] ⏳ Eroare temporară Google (gemini-3.8-flash), reîncerc în 3s (încercarea 2/3)...\n2026-12-16 15:58:18,646 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:59:02,293 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-16 15:59:02,294 [INFO] ⏳ Eroare temporară Google (gemini-3.8-flash), reîncerc în 6s (încercarea 3/3)...\n2026-12-16 15:59:08,295 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:59:52,303 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent \"HTTP/1.1 504 Gateway Timeout\"\n2026-12-16 15:59:52,314 [INFO] ⚠️ Modelul gemini-3.8-flash nu a raspuns (504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}), incerc urmatorul...\n2026-12-16 15:59:52,314 [INFO] ⚠️ Eroare analiza/trimitere pt mesajul #28783: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}\n2026-12-16 16:10:25,644 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 16:10:26,255 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-16 16:10:26,291 [INFO] 🧠 Mesaj NOU #28787 (5 lipite) de la Paula Popescu (Kogalniceanu 9B): \"Ok😊 | Totuși nu pot cash? Nu aș dori să apăs pe link de la un host chit ca i în cadrul aplicației\nM...\"\n2026-12-16 16:10:26,292 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 16:10:26,292 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 16:10:31,539 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 16:10:33,758 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Paula Popescu (Kogalniceanu 9B)]: \"Hi Paula! 😊 For Airbnb reservations, the city tax is securely handled exclusively through the official Airbnb Resolution Center link within the app. Don't worry, the link is completely safe and generated directly inside the Airbnb platform for your protection. If you prefer not to use the link, we completely understand, and we will let our manager know about your preference! Let us know if you need any other help with your stay. 🌟\"\n2026-12-16 16:10:33,945 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-16 16:21:06,477 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 16:21:06,764 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-16 16:21:06,802 [INFO] 🧠 Mesaj NOU #28790 (2 lipite) de la Paula Popescu (Kogalniceanu 9B): \"Ok\nMesaj tradus: OK | Este ok prin Airbnb rezolution\nMesaj tradus: It's okay via Airbnb Resolution...\"\n2026-12-16 16:21:06,802 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 16:21:06,803 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 16:21:07,712 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 16:21:08,333 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Paula Popescu (Kogalniceanu 9B)]: \"Thank you for understanding, Paula! 😊 I have sent the payment link for the city tax through the Airbnb Resolution Center. Let us know if you need any further assistance with your stay. Have a wonderful time in Bucharest! 🌟\"\n2026-12-16 16:21:08,537 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+  "last_cloud_sync": "2026-12-16 16:31:10",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
