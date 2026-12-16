@@ -1,11 +1,11 @@
 {
-  "updated_at": "13:46:30",
+  "updated_at": "13:57:10",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 19,
     "time_saved_str": "1h 57m",
     "actions_today": 39,
-    "last_check": "13:46"
+    "last_check": "13:57"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "35 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "23 mesaje"
+      "metric_value": "24 mesaje"
     },
     {
       "id": "clean",
@@ -777,7 +777,7 @@
           "time": "22:01",
           "is_today": false,
           "guest": "Suat Neval",
-          "guest_msg": "Hello!\nWe’re going to arrive between 15 and 16 o’clock. I actually didn’t know that I can pay with c...",
+          "guest_msg": "",
           "text": "Hello Suat,\n\nThank you for reaching out!\n\nArriving between 15:00 and 16:00 is perfect, as standard self check-in starts at 15:00. Detailed check-in instructions and access details will be sent to you automatically 1 day before your arrival date.\n\nRegarding the payment:\n• The accommodation payment for your booking is processed automatically through Booking.com.\n• For the city tax (10 RON / person / night, which equals 20 RON total for your stay), leaving cash inside the apartment on the table during your stay before check-out is completely fine! There is no need to meet or pay before check-in.\n\nWe look forward to welcoming you!",
           "source": "Agent AI"
         },
@@ -949,12 +949,21 @@
       "tasks_total": 3,
       "manual_minutes": 9,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "12:43",
+      "last_time": "13:37",
       "status": "working",
       "guest": "Paula Popescu (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-16 13:47",
+          "time": "13:47",
+          "is_today": true,
+          "guest": "Oana Militaru",
+          "guest_msg": "Mulțumesc\n Mesaj tradus: Thank you...",
+          "text": "You're very welcome, Oana! 😊 If you need anything else before your arrival tomorrow, please feel off to let us know. Have a wonderful day!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-16 12:43",
           "time": "12:43",
@@ -1001,7 +1010,7 @@
           "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 3
+      "mesaje_trimise_azi": 4
     },
     {
       "name": "Old Town Victoriei 25",
@@ -2064,6 +2073,20 @@
   ],
   "feed": [
     {
+      "time": "13:47",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-16 13:47:07,781 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oana Militaru (Kogalniceanu 9B)]: \"You're very welcome, ",
+      "type": "success"
+    },
+    {
+      "time": "13:47",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-16 13:47:02,317 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "13:36",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2104,24 +2127,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-16 13:04:27,688 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 1",
       "type": "info"
-    },
-    {
-      "time": "12:53",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-16 12:53:55,250 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "12:53",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-16 12:53:54,879 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrei Marius Todiras (Old Town Tonitza 11 B)]: \"Hello A",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-16 12:43:13,281 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 12:43:13,281 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 12:43:15,186 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 12:43:15,817 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Paula Popescu (Kogalniceanu 9B)]: \"You're very welcome, Paula! 😊 Let us know if you need anything else. Have a wonderful stay!\"\n2026-12-16 12:53:47,249 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 12:53:47,454 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 1\n2026-12-16 12:53:47,501 [INFO] 🧠 Mesaj NOU #28739 (1 lipite) de la Andrei Marius Todiras (Old Town Tonitza 11 B): \"Bună, eu am ajuns deja prin București, deci aș putea merge la ora care este gata, mersi\nMesaj trad...\"\n2026-12-16 12:53:47,502 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 12:53:47,502 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 12:53:54,284 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 12:53:54,879 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrei Marius Todiras (Old Town Tonitza 11 B)]: \"Hello Andrei! 😊 Thank you for letting us know. Standard check-in starts at 3:00 PM (15:00), but we will do our best to have the apartment ready for you even earlier! We will notify you as soon as the cleaning team finishes. If you arrive after 11:00 AM, you are also welcome to drop off your luggage inside the apartment while cleaning is in progress, provided you leave the key back in the lockbox for our cleaning crew. Have a wonderful time in Bucharest until then!\"\n2026-12-16 12:53:55,250 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-16 13:04:27,482 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 13:04:27,688 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 1\n2026-12-16 13:04:27,719 [INFO] 🧠 Mesaj NOU #28743 (1 lipite) de la Jordan Griffin (Rigas29 -2BR): \"Hey Alexandru, we are on our way from the airport now. We would be aiming for 1500, please let me kn...\"\n2026-12-16 13:04:27,720 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 13:04:27,720 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 13:04:35,012 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 13:04:35,550 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Jordan Griffin (Rigas29 -2BR)]: \"Hello Jordan! 😊 Safe travels from the airport! There is no problem at all to check in anytime after 3:00 PM (15:00) via self check-in. Your exact access instructions will be sent to you automatically. See you soon!\"\n2026-12-16 13:15:08,143 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 13:15:08,351 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-16 13:25:40,818 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 13:25:41,060 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 1\n2026-12-16 13:25:41,101 [INFO] 🧠 Mesaj NOU #28745 (1 lipite) de la Andrei Marius Todiras (Old Town Tonitza 11 B): \"Perfecto, muchas gracias, espero su mensaje para saber si está listo antes\nMesaj tradus: Perfect, t...\"\n2026-12-16 13:25:41,102 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 13:25:41,102 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 13:25:41,833 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-16 13:25:41,848 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 3s (încercarea 2/3)...\n2026-12-16 13:25:44,849 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 13:25:49,935 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 13:25:50,589 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrei Marius Todiras (Old Town Tonitza 11 B)]: \"You're very welcome, Andrei! 😊 We will notify you as soon as the cleaning team finishes and the apartment is ready for you. Have a wonderful time in Bucharest until then!\"\n2026-12-16 13:36:23,109 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 13:36:23,355 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-16 13:46:30",
+  "raw_logs": "2026-12-16 12:53:47,502 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 12:53:47,502 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 12:53:54,284 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 12:53:54,879 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrei Marius Todiras (Old Town Tonitza 11 B)]: \"Hello Andrei! 😊 Thank you for letting us know. Standard check-in starts at 3:00 PM (15:00), but we will do our best to have the apartment ready for you even earlier! We will notify you as soon as the cleaning team finishes. If you arrive after 11:00 AM, you are also welcome to drop off your luggage inside the apartment while cleaning is in progress, provided you leave the key back in the lockbox for our cleaning crew. Have a wonderful time in Bucharest until then!\"\n2026-12-16 12:53:55,250 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-16 13:04:27,482 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 13:04:27,688 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 1\n2026-12-16 13:04:27,719 [INFO] 🧠 Mesaj NOU #28743 (1 lipite) de la Jordan Griffin (Rigas29 -2BR): \"Hey Alexandru, we are on our way from the airport now. We would be aiming for 1500, please let me kn...\"\n2026-12-16 13:04:27,720 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 13:04:27,720 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 13:04:35,012 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 13:04:35,550 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Jordan Griffin (Rigas29 -2BR)]: \"Hello Jordan! 😊 Safe travels from the airport! There is no problem at all to check in anytime after 3:00 PM (15:00) via self check-in. Your exact access instructions will be sent to you automatically. See you soon!\"\n2026-12-16 13:15:08,143 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 13:15:08,351 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-16 13:25:40,818 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 13:25:41,060 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 1\n2026-12-16 13:25:41,101 [INFO] 🧠 Mesaj NOU #28745 (1 lipite) de la Andrei Marius Todiras (Old Town Tonitza 11 B): \"Perfecto, muchas gracias, espero su mensaje para saber si está listo antes\nMesaj tradus: Perfect, t...\"\n2026-12-16 13:25:41,102 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 13:25:41,102 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 13:25:41,833 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-16 13:25:41,848 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 3s (încercarea 2/3)...\n2026-12-16 13:25:44,849 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 13:25:49,935 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 13:25:50,589 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrei Marius Todiras (Old Town Tonitza 11 B)]: \"You're very welcome, Andrei! 😊 We will notify you as soon as the cleaning team finishes and the apartment is ready for you. Have a wonderful time in Bucharest until then!\"\n2026-12-16 13:36:23,109 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 13:36:23,355 [INFO] 📊 Conversatii verificate: 72 | Rezervari cu mesaje NOI: 0\n2026-12-16 13:47:02,052 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 13:47:02,317 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-16 13:47:02,365 [INFO] 🧠 Mesaj NOU #28748 (1 lipite) de la Oana Militaru (Kogalniceanu 9B): \"Mulțumesc\nMesaj tradus: Thank you...\"\n2026-12-16 13:47:02,366 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 13:47:02,366 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 13:47:07,270 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 13:47:07,781 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oana Militaru (Kogalniceanu 9B)]: \"You're very welcome, Oana! 😊 If you need anything else before your arrival tomorrow, please feel off to let us know. Have a wonderful day!\"",
+  "last_cloud_sync": "2026-12-16 13:57:10",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
