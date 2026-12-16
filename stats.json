@@ -1,11 +1,11 @@
 {
-  "updated_at": "23:34:18",
+  "updated_at": "23:44:28",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 27,
     "time_saved_str": "3h 45m",
     "actions_today": 75,
-    "last_check": "23:34"
+    "last_check": "23:44"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "67 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "54 mesaje"
+      "metric_value": "55 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "7 alerte azi",
+      "worked_today": "6 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -1558,12 +1558,21 @@
       "tasks_total": 2,
       "manual_minutes": 6,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "23:01",
+      "last_time": "23:24",
       "status": "working",
       "guest": "Iulia Maria",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-16 23:34",
+          "time": "23:34",
+          "is_today": true,
+          "guest": "Iulia Maria",
+          "guest_msg": "Thank you for letting me know, I’m looking forward to it!...",
+          "text": "You're very welcome, Iulia! We are looking forward to welcoming you tomorrow at Kogalniceanu 9C. Safe travels! ✨",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-16 23:01",
           "time": "23:01",
@@ -1646,7 +1655,7 @@
           "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 2
+      "mesaje_trimise_azi": 3
     },
     {
       "name": "Magheru 29A 2BR",
@@ -2262,6 +2271,20 @@
   ],
   "feed": [
     {
+      "time": "23:34",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-16 23:34:26,688 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Iulia Maria (Kogalniceanu 9C)]: \"You're very welcome, Iu",
+      "type": "success"
+    },
+    {
+      "time": "23:34",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-16 23:34:24,842 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "23:24",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2302,24 +2325,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-16 23:01:23,888 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Granvillano MariangelaSanfilippo Giada (Old Town Ghica 1",
       "type": "success"
-    },
-    {
-      "time": "23:01",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-16 23:01:22,106 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 3",
-      "type": "info"
-    },
-    {
-      "time": "22:51",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-16 22:51:13,979 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-16 22:30:57,077 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 22:30:57,077 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 22:30:57,998 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 22:30:59,687 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Vladislav Starodub (Old Town Carada 5)]: \"Hi Vladislav! That's no problem at all. You can check in anytime after 3:00 PM (15:00) using our self check-in system. All the exact access instructions and lockbox details will be sent to you automatically 1 day before your arrival. Have a safe trip, and we're looking forward to welcoming you tomorrow! 🔑\"\n2026-12-16 22:41:06,794 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 22:41:07,027 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-12-16 22:51:13,790 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 22:51:13,979 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-12-16 23:01:21,860 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 23:01:22,106 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 3\n2026-12-16 23:01:22,176 [INFO] 🧠 Mesaj NOU #28849 (1 lipite) de la Granvillano MariangelaSanfilippo Giada (Old Town Ghica 1): \"yes of course, thank you...\"\n2026-12-16 23:01:22,178 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 23:01:22,178 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 23:01:23,002 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 23:01:23,888 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Granvillano MariangelaSanfilippo Giada (Old Town Ghica 1)]: \"You're very welcome, Granvillano! Have a safe and pleasant journey home, and we hope to welcome you back again in the future! 😊\"\n2026-12-16 23:01:23,893 [INFO] 🧠 Mesaj NOU #28850 (1 lipite) de la Oana Militaru (Kogalniceanu 9B): \"Bună seara\nProbabil ca vom ajunge în intervalul 20.00-21.00\nMesaj tradus: Good evening\nWe will p...\"\n2026-12-16 23:01:23,895 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 23:01:23,895 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 23:01:25,026 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 23:01:25,505 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oana Militaru (Kogalniceanu 9B)]: \"Good evening Oana! Thank you for letting us know your estimated arrival time. Since you will be arriving after 3:00 PM, you can check in easily anytime using our self check-in system. All exact check-in instructions and access details will be sent to you automatically tomorrow. Have a safe trip, and we look forward to welcoming you!\"\n2026-12-16 23:01:25,509 [INFO] 🧠 Mesaj NOU #28848 (1 lipite) de la Iulia Maria (Kogalniceanu 9C): \"Hello! I’m going to arrive around 16:30-17 tomorrow.  I know I made the reservation for 2 people, bu...\"\n2026-12-16 23:01:25,511 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 23:01:25,512 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 23:01:31,637 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 23:01:32,220 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Iulia Maria (Kogalniceanu 9C)]: \"Hi Iulia! Thank you for letting us know your arrival time. No problem at all to arrive between 16:30 and 17:00 tomorrow via self check-in, and thank you for the update regarding the number of guests. We are looking forward to welcoming you to Kogalniceanu 9C! All exact check-in instructions and access details will be sent to you automatically tomorrow, 1 day before your arrival. Safe travels!\"\n2026-12-16 23:11:41,324 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 23:11:41,522 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-12-16 23:21:52,408 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 23:21:52,664 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-12-16 23:24:03,754 [INFO] 🚀 Serviciul AUTONOM LIVE de mesaje a pornit (Gemini AI + Key Guard Activ | ciclu 10 min).\n2026-12-16 23:24:15,497 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 23:24:16,857 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-16 23:34:18",
+  "raw_logs": "2026-12-16 22:51:13,979 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-12-16 23:01:21,860 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 23:01:22,106 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 3\n2026-12-16 23:01:22,176 [INFO] 🧠 Mesaj NOU #28849 (1 lipite) de la Granvillano MariangelaSanfilippo Giada (Old Town Ghica 1): \"yes of course, thank you...\"\n2026-12-16 23:01:22,178 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 23:01:22,178 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 23:01:23,002 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 23:01:23,888 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Granvillano MariangelaSanfilippo Giada (Old Town Ghica 1)]: \"You're very welcome, Granvillano! Have a safe and pleasant journey home, and we hope to welcome you back again in the future! 😊\"\n2026-12-16 23:01:23,893 [INFO] 🧠 Mesaj NOU #28850 (1 lipite) de la Oana Militaru (Kogalniceanu 9B): \"Bună seara\nProbabil ca vom ajunge în intervalul 20.00-21.00\nMesaj tradus: Good evening\nWe will p...\"\n2026-12-16 23:01:23,895 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 23:01:23,895 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 23:01:25,026 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 23:01:25,505 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oana Militaru (Kogalniceanu 9B)]: \"Good evening Oana! Thank you for letting us know your estimated arrival time. Since you will be arriving after 3:00 PM, you can check in easily anytime using our self check-in system. All exact check-in instructions and access details will be sent to you automatically tomorrow. Have a safe trip, and we look forward to welcoming you!\"\n2026-12-16 23:01:25,509 [INFO] 🧠 Mesaj NOU #28848 (1 lipite) de la Iulia Maria (Kogalniceanu 9C): \"Hello! I’m going to arrive around 16:30-17 tomorrow.  I know I made the reservation for 2 people, bu...\"\n2026-12-16 23:01:25,511 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 23:01:25,512 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 23:01:31,637 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 23:01:32,220 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Iulia Maria (Kogalniceanu 9C)]: \"Hi Iulia! Thank you for letting us know your arrival time. No problem at all to arrive between 16:30 and 17:00 tomorrow via self check-in, and thank you for the update regarding the number of guests. We are looking forward to welcoming you to Kogalniceanu 9C! All exact check-in instructions and access details will be sent to you automatically tomorrow, 1 day before your arrival. Safe travels!\"\n2026-12-16 23:11:41,324 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 23:11:41,522 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-12-16 23:21:52,408 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 23:21:52,664 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-12-16 23:24:03,754 [INFO] 🚀 Serviciul AUTONOM LIVE de mesaje a pornit (Gemini AI + Key Guard Activ | ciclu 10 min).\n2026-12-16 23:24:15,497 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 23:24:16,857 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 0\n2026-12-16 23:34:24,584 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 23:34:24,842 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 1\n2026-12-16 23:34:24,956 [INFO] 🧠 Mesaj NOU #28863 (1 lipite) de la Iulia Maria (Kogalniceanu 9C): \"Thank you for letting me know, I’m looking forward to it!...\"\n2026-12-16 23:34:24,957 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 23:34:24,977 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 23:34:26,034 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 23:34:26,688 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Iulia Maria (Kogalniceanu 9C)]: \"You're very welcome, Iulia! We are looking forward to welcoming you tomorrow at Kogalniceanu 9C. Safe travels! ✨\"",
+  "last_cloud_sync": "2026-12-16 23:44:28",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
