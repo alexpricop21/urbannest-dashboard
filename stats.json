@@ -1,11 +1,11 @@
 {
-  "updated_at": "15:33:27",
+  "updated_at": "15:44:03",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 19,
     "time_saved_str": "2h 18m",
     "actions_today": 46,
-    "last_check": "15:33"
+    "last_check": "15:44"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "42 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "31 mesaje"
+      "metric_value": "33 mesaje"
     },
     {
       "id": "clean",
@@ -367,12 +367,21 @@
       "tasks_total": 5,
       "manual_minutes": 15,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "15:02",
+      "last_time": "15:33",
       "status": "working",
       "guest": "Paula Popescu (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-16 15:34",
+          "time": "15:34",
+          "is_today": true,
+          "guest": "Paula Popescu",
+          "guest_msg": "Bună, nu știți în cat timp ar fi gata?😊\n Mesaj tradus: Hi, do you know how long it will take to be r...",
+          "text": "Hi Paula! 😊 Our standard check-in starts at 3:00 PM (15:00), but we are checking with the cleaning team right now and we will notify you the exact moment the apartment is ready for you! Have a wonderful time exploring Bucharest in the meantime! 🌟",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-16 15:02",
           "time": "15:02",
@@ -437,7 +446,7 @@
           "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 5
+      "mesaje_trimise_azi": 6
     },
     {
       "name": "Tonitza 11 A with terrace",
@@ -2100,6 +2109,27 @@
   ],
   "feed": [
     {
+      "time": "15:34",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-16 15:34:00,920 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "15:34",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-16 15:34:00,444 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Paula Popescu (Kogalniceanu 9B)]: \"Hi Paula! 😊 Our stand",
+      "type": "success"
+    },
+    {
+      "time": "15:33",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-16 15:33:58,189 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "15:23",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2133,31 +2163,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-16 15:01:43,517 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1",
       "type": "info"
-    },
-    {
-      "time": "14:51",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-16 14:51:11,306 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "14:40",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-16 14:40:39,266 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrei Marius Todiras (Old Town Tonitza 11 B)]: \"You're ",
-      "type": "success"
-    },
-    {
-      "time": "14:40",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-16 14:40:36,341 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-16 14:29:59,369 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 14:30:03,234 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 14:30:03,834 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrei Marius Todiras (Old Town Tonitza 11 B)]: \"Hello Andrei! 😊 Standard check-in starts at 3:00 PM (15:00), but we will do our best to have the apartment ready for you even earlier! We will notify you as soon as the cleaning team finishes. If you arrive after 11:00 AM, you are also welcome to drop off your luggage inside the apartment while cleaning is in progress, provided you leave the key back in the lockbox for our cleaning crew. Have a wonderful time in Bucharest until then!\"\n2026-12-16 14:30:04,046 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-16 14:40:36,106 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 14:40:36,341 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-16 14:40:36,373 [INFO] 🧠 Mesaj NOU #28763 (1 lipite) de la Andrei Marius Todiras (Old Town Tonitza 11 B): \"Mulțumesc\nMesaj tradus: Thanks...\"\n2026-12-16 14:40:36,374 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 14:40:36,374 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 14:40:38,634 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 14:40:39,266 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrei Marius Todiras (Old Town Tonitza 11 B)]: \"You're very welcome, Andrei! 😊 Have a wonderful time in Bucharest, and we will keep you posted as soon as the apartment is ready. Let us know if you need anything else in the meantime!\"\n2026-12-16 14:51:11,049 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 14:51:11,306 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 0\n2026-12-16 15:01:43,278 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 15:01:43,517 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-16 15:01:43,549 [INFO] 🧠 Mesaj NOU #28766 (1 lipite) de la Paula Popescu (Kogalniceanu 9B): \"Ok, thank you!!...\"\n2026-12-16 15:01:43,550 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 15:01:43,550 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:01:44,298 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-16 15:01:44,318 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 3s (încercarea 2/3)...\n2026-12-16 15:01:47,318 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:01:47,924 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-16 15:01:47,938 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 6s (încercarea 3/3)...\n2026-12-16 15:01:53,939 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:01:54,438 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-16 15:01:54,439 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-16 15:01:54,439 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-16 15:01:54,440 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:02:20,012 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 15:02:20,612 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Paula Popescu (Kogalniceanu 9B)]: \"You're very welcome, Paula! 😊 Enjoy exploring Bucharest, and we will message you the moment the apartment is ready for you!\"\n2026-12-16 15:12:52,582 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 15:12:52,772 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 0\n2026-12-16 15:23:25,233 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 15:23:25,439 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-16 15:33:27",
+  "raw_logs": "2026-12-16 14:40:36,374 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 14:40:38,634 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 14:40:39,266 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrei Marius Todiras (Old Town Tonitza 11 B)]: \"You're very welcome, Andrei! 😊 Have a wonderful time in Bucharest, and we will keep you posted as soon as the apartment is ready. Let us know if you need anything else in the meantime!\"\n2026-12-16 14:51:11,049 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 14:51:11,306 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 0\n2026-12-16 15:01:43,278 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 15:01:43,517 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-16 15:01:43,549 [INFO] 🧠 Mesaj NOU #28766 (1 lipite) de la Paula Popescu (Kogalniceanu 9B): \"Ok, thank you!!...\"\n2026-12-16 15:01:43,550 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 15:01:43,550 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:01:44,298 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-16 15:01:44,318 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 3s (încercarea 2/3)...\n2026-12-16 15:01:47,318 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:01:47,924 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-16 15:01:47,938 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 6s (încercarea 3/3)...\n2026-12-16 15:01:53,939 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:01:54,438 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-16 15:01:54,439 [INFO] ⚠️ Modelul gemini-3.5-flash-lite nu a raspuns (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), incerc urmatorul...\n2026-12-16 15:01:54,439 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash...\n2026-12-16 15:01:54,440 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:02:20,012 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 15:02:20,612 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Paula Popescu (Kogalniceanu 9B)]: \"You're very welcome, Paula! 😊 Enjoy exploring Bucharest, and we will message you the moment the apartment is ready for you!\"\n2026-12-16 15:12:52,582 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 15:12:52,772 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 0\n2026-12-16 15:23:25,233 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 15:23:25,439 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 0\n2026-12-16 15:33:57,949 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-16 15:33:58,189 [INFO] 📊 Conversatii verificate: 73 | Rezervari cu mesaje NOI: 1\n2026-12-16 15:33:58,233 [INFO] 🧠 Mesaj NOU #28773 (2 lipite) de la Paula Popescu (Kogalniceanu 9B): \"Bună, nu știți în cat timp ar fi gata?😊\nMesaj tradus: Hi, do you know how long it will take to be r...\"\n2026-12-16 15:33:58,233 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-16 15:33:58,234 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-16 15:33:59,873 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-16 15:34:00,444 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Paula Popescu (Kogalniceanu 9B)]: \"Hi Paula! 😊 Our standard check-in starts at 3:00 PM (15:00), but we are checking with the cleaning team right now and we will notify you the exact moment the apartment is ready for you! Have a wonderful time exploring Bucharest in the meantime! 🌟\"\n2026-12-16 15:34:00,920 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+  "last_cloud_sync": "2026-12-16 15:44:03",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
