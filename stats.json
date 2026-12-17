@@ -1,11 +1,11 @@
 {
-  "updated_at": "23:22:48",
+  "updated_at": "23:32:54",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 23,
-    "time_saved_str": "2h 18m",
-    "actions_today": 46,
-    "last_check": "23:22"
+    "time_saved_str": "2h 21m",
+    "actions_today": 47,
+    "last_check": "23:32"
   },
   "core_agents": [
     {
@@ -24,7 +24,7 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "43 răspunsuri azi",
+      "worked_today": "44 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
       "metric_value": "42 mesaje"
     },
@@ -186,7 +186,7 @@
           "time": "10:55",
           "is_today": false,
           "guest": "Giovanni Altieri",
-          "guest_msg": "Good morning , we are in city , thank you for the informations. We can leave the bags until the 15 p...",
+          "guest_msg": "",
           "text": "Good morning, Giovanni! Since your check-in is today, you are welcome to drop off your luggage inside the apartment after 11:00 AM (once the previous guests check out), on the strict condition that you place the key back inside the lockbox immediately after leaving your bags so our cleaning team can enter. We will message you as soon as the apartment is clean and ready for you!",
           "source": "Agent AI"
         },
@@ -363,11 +363,11 @@
     },
     {
       "name": "Magheru 29A 2BR",
-      "tasks_today": 5,
-      "tasks_total": 5,
-      "manual_minutes": 15,
+      "tasks_today": 6,
+      "tasks_total": 6,
+      "manual_minutes": 18,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "23:09",
+      "last_time": "23:12",
       "status": "working",
       "guest": "Vlad Roytman",
       "urgenta_azi": false,
@@ -2280,6 +2280,13 @@
   ],
   "feed": [
     {
+      "time": "23:22",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-17 23:22:53,548 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
+    {
       "time": "23:12",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -2327,17 +2334,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-17 22:42:19,676 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
       "type": "success"
-    },
-    {
-      "time": "22:42",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-17 22:42:19,469 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Vlad Roytman (Magheru 29A -2BR)]: \"Hello Vlad! I am terr",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-17 22:21:56,788 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0\n2026-12-17 22:32:03,013 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-17 22:32:03,245 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-17 22:32:03,274 [INFO] 🧠 Mesaj NOU #29068 (1 lipite) de la Vlad Roytman (Magheru 29A -2BR): \"Any update on hot water? As of now still impossible to shower...\"\n2026-12-17 22:32:03,275 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-17 22:32:03,275 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-17 22:32:10,425 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-17 22:32:11,838 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Vlad Roytman (Magheru 29A -2BR)]: \"Hello Vlad! I am terribly sorry that the hot water is still not working. I am immediately following up with our property manager and technical team right now to get this sorted out for you as a top priority. Thank you so much for your ongoing patience, and we will update you very shortly!\"\n2026-12-17 22:32:12,068 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-17 22:42:17,615 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-17 22:42:17,885 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-17 22:42:17,917 [INFO] 🧠 Mesaj NOU #29072 (1 lipite) de la Vlad Roytman (Magheru 29A -2BR): \"As of now, the water is totally cold...\"\n2026-12-17 22:42:17,918 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-17 22:42:17,918 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-17 22:42:18,855 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-17 22:42:19,469 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Vlad Roytman (Magheru 29A -2BR)]: \"Hello Vlad! I am terribly sorry that the water is still completely cold. I am escalating this to our property manager and technical team as an absolute emergency right now to get this fixed for you immediately. Thank you so much for your continued patience!\"\n2026-12-17 22:42:19,676 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-17 22:52:25,317 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-17 22:52:25,501 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-17 22:52:25,532 [INFO] 🧠 Mesaj NOU #29074 (1 lipite) de la Vlad Roytman (Magheru 29A -2BR): \"Ok\nMesaj tradus: OK...\"\n2026-12-17 22:52:25,533 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-17 22:52:25,533 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-17 22:52:26,675 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-17 22:52:27,169 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Vlad Roytman (Magheru 29A -2BR)]: \"Thank you for your patience, Vlad! Our property manager and technical team are actively working on the hot water issue right now as a top priority. We will keep you updated and let you know as soon as it is fixed. Thank you so much for understanding!\"\n2026-12-17 22:52:27,362 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-17 23:02:33,074 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-17 23:02:33,285 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0\n2026-12-17 23:12:38,977 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-17 23:12:39,203 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-17 23:12:39,233 [INFO] 🧠 Mesaj NOU #29079 (1 lipite) de la Vlad Roytman (Magheru 29A -2BR): \"Thank you very much, that worked...\"\n2026-12-17 23:12:39,234 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-17 23:12:39,234 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-17 23:12:46,932 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-17 23:12:47,557 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Vlad Roytman (Magheru 29A -2BR)]: \"You're very welcome, Vlad! I'm so glad to hear that everything is working now. If you need anything else during your stay, just let us know. Have a wonderful time!\"",
-  "last_cloud_sync": "2026-12-17 23:22:48",
+  "raw_logs": "2026-12-17 22:32:03,245 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-17 22:32:03,274 [INFO] 🧠 Mesaj NOU #29068 (1 lipite) de la Vlad Roytman (Magheru 29A -2BR): \"Any update on hot water? As of now still impossible to shower...\"\n2026-12-17 22:32:03,275 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-17 22:32:03,275 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-17 22:32:10,425 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-17 22:32:11,838 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Vlad Roytman (Magheru 29A -2BR)]: \"Hello Vlad! I am terribly sorry that the hot water is still not working. I am immediately following up with our property manager and technical team right now to get this sorted out for you as a top priority. Thank you so much for your ongoing patience, and we will update you very shortly!\"\n2026-12-17 22:32:12,068 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-17 22:42:17,615 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-17 22:42:17,885 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-17 22:42:17,917 [INFO] 🧠 Mesaj NOU #29072 (1 lipite) de la Vlad Roytman (Magheru 29A -2BR): \"As of now, the water is totally cold...\"\n2026-12-17 22:42:17,918 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-17 22:42:17,918 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-17 22:42:18,855 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-17 22:42:19,469 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Vlad Roytman (Magheru 29A -2BR)]: \"Hello Vlad! I am terribly sorry that the water is still completely cold. I am escalating this to our property manager and technical team as an absolute emergency right now to get this fixed for you immediately. Thank you so much for your continued patience!\"\n2026-12-17 22:42:19,676 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-17 22:52:25,317 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-17 22:52:25,501 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-17 22:52:25,532 [INFO] 🧠 Mesaj NOU #29074 (1 lipite) de la Vlad Roytman (Magheru 29A -2BR): \"Ok\nMesaj tradus: OK...\"\n2026-12-17 22:52:25,533 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-17 22:52:25,533 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-17 22:52:26,675 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-17 22:52:27,169 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Vlad Roytman (Magheru 29A -2BR)]: \"Thank you for your patience, Vlad! Our property manager and technical team are actively working on the hot water issue right now as a top priority. We will keep you updated and let you know as soon as it is fixed. Thank you so much for understanding!\"\n2026-12-17 22:52:27,362 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-17 23:02:33,074 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-17 23:02:33,285 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0\n2026-12-17 23:12:38,977 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-17 23:12:39,203 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 1\n2026-12-17 23:12:39,233 [INFO] 🧠 Mesaj NOU #29079 (1 lipite) de la Vlad Roytman (Magheru 29A -2BR): \"Thank you very much, that worked...\"\n2026-12-17 23:12:39,234 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-17 23:12:39,234 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-17 23:12:46,932 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-17 23:12:47,557 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Vlad Roytman (Magheru 29A -2BR)]: \"You're very welcome, Vlad! I'm so glad to hear that everything is working now. If you need anything else during your stay, just let us know. Have a wonderful time!\"\n2026-12-17 23:22:53,310 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-17 23:22:53,548 [INFO] 📊 Conversatii verificate: 78 | Rezervari cu mesaje NOI: 0",
+  "last_cloud_sync": "2026-12-17 23:32:54",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
