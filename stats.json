@@ -1,11 +1,11 @@
 {
-  "updated_at": "17:44:31",
+  "updated_at": "17:54:39",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 7,
     "time_saved_str": "30 min",
     "actions_today": 10,
-    "last_check": "17:44"
+    "last_check": "17:54"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "10 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "6 mesaje"
+      "metric_value": "7 mesaje"
     },
     {
       "id": "clean",
@@ -903,13 +903,22 @@
       "tasks_today": 0,
       "tasks_total": 0,
       "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
-      "guest": "Fără urgențe",
+      "last_action": "A analizat mesajul oaspetelui",
+      "last_time": "17:39",
+      "status": "working",
+      "guest": "Elina Cantea",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-18 17:44",
+          "time": "17:44",
+          "is_today": true,
+          "guest": "Elina Cantea",
+          "guest_msg": "Thank you!...",
+          "text": "You're very welcome, Elina! If you need anything else before your arrival tomorrow, please let us know. Have a wonderful trip to Bucharest! 🌟",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-17 10:52",
           "time": "10:52",
@@ -1035,18 +1044,9 @@
           "guest_msg": "Ok😊...",
           "text": "Thank you, Paula! 😊 Let me know if you have any other questions. We look forward to hosting you!",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-14 18:15",
-          "time": "18:15",
-          "is_today": false,
-          "guest": "Paula Popescu",
-          "guest_msg": "Bună Alexandru, legat de taxă pot achita totuși cash?\n Mesaj tradus: Hi Alexandru, regarding the fee...",
-          "text": "Hello Paula! Regarding the city tax for Airbnb reservations, we kindly request and process all payments directly through the Airbnb platform (Resolution Center) for your convenience and security. Therefore, cash payments are unfortunately not accepted. Let me know if you would like me to send the payment request through Airbnb! 😊",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 0
+      "mesaje_trimise_azi": 1
     },
     {
       "name": "Kogalniceanu 9C",
@@ -2244,6 +2244,20 @@
   ],
   "feed": [
     {
+      "time": "17:44",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-18 17:44:38,478 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Elina Cantea (Kogalniceanu 9B)]: \"You're very welcome, E",
+      "type": "success"
+    },
+    {
+      "time": "17:44",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-18 17:44:36,781 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "17:34",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2284,24 +2298,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-18 16:53:59,901 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1",
       "type": "info"
-    },
-    {
-      "time": "16:43",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-18 16:43:53,824 [INFO] 📲 Alerta WhatsApp [SOSIRE_TARZIE] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "16:43",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-18 16:43:53,592 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andreea Olga (Old Town Victoriei 25)]: \"Hi Andreea! 🌸 No",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-18 15:53:16,433 [INFO] 📊 Conversatii verificate: 75 | Rezervari cu mesaje NOI: 0\n2026-12-18 16:03:22,184 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 16:03:22,388 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-18 16:13:28,854 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 16:13:29,625 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-18 16:23:35,619 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 16:23:35,832 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-18 16:33:41,744 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 16:33:41,949 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-18 16:43:47,756 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 16:43:47,948 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-18 16:43:47,991 [INFO] 🧠 Mesaj NOU #29191 (1 lipite) de la Andreea Olga (Old Town Victoriei 25): \"hey,i ll arrive a little bit later today 😆 i should be there by 18...\"\n2026-12-18 16:43:47,992 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-18 16:43:47,993 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-18 16:43:48,910 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-18 16:43:48,912 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 3s (încercarea 2/3)...\n2026-12-18 16:43:51,912 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-18 16:43:53,069 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-18 16:43:53,592 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andreea Olga (Old Town Victoriei 25)]: \"Hi Andreea! 🌸 No worries at all about arriving around 18:00! Since our check-in starts at 15:00 and you can check in anytime via self check-in, that works great. 😊 Just a quick reminder that exact access instructions will be sent automatically 1 day before your arrival. Have a safe trip and see you later! ✨\"\n2026-12-18 16:43:53,824 [INFO] 📲 Alerta WhatsApp [SOSIRE_TARZIE] trimisa!\n2026-12-18 16:53:59,708 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 16:53:59,901 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-18 16:53:59,943 [INFO] 🧠 Mesaj NOU #29196 (1 lipite) de la Andreea Olga (Old Town Victoriei 25): \"😻😻...\"\n2026-12-18 16:53:59,943 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-18 16:53:59,944 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-18 16:54:04,965 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-18 16:54:05,501 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andreea Olga (Old Town Victoriei 25)]: \"😊🌸 We are looking forward to welcoming you later today, Andreea! Have a safe trip and let us know if you need anything else! ✨\"\n2026-12-18 17:04:11,714 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 17:04:11,916 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-18 17:14:18,583 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 17:14:18,797 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-18 17:24:24,546 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 17:24:24,753 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-18 17:34:30,515 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 17:34:30,710 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-18 17:44:31",
+  "raw_logs": "2026-12-18 16:33:41,744 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 16:33:41,949 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-18 16:43:47,756 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 16:43:47,948 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-18 16:43:47,991 [INFO] 🧠 Mesaj NOU #29191 (1 lipite) de la Andreea Olga (Old Town Victoriei 25): \"hey,i ll arrive a little bit later today 😆 i should be there by 18...\"\n2026-12-18 16:43:47,992 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-18 16:43:47,993 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-18 16:43:48,910 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-18 16:43:48,912 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 3s (încercarea 2/3)...\n2026-12-18 16:43:51,912 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-18 16:43:53,069 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-18 16:43:53,592 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andreea Olga (Old Town Victoriei 25)]: \"Hi Andreea! 🌸 No worries at all about arriving around 18:00! Since our check-in starts at 15:00 and you can check in anytime via self check-in, that works great. 😊 Just a quick reminder that exact access instructions will be sent automatically 1 day before your arrival. Have a safe trip and see you later! ✨\"\n2026-12-18 16:43:53,824 [INFO] 📲 Alerta WhatsApp [SOSIRE_TARZIE] trimisa!\n2026-12-18 16:53:59,708 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 16:53:59,901 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 1\n2026-12-18 16:53:59,943 [INFO] 🧠 Mesaj NOU #29196 (1 lipite) de la Andreea Olga (Old Town Victoriei 25): \"😻😻...\"\n2026-12-18 16:53:59,943 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-18 16:53:59,944 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-18 16:54:04,965 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-18 16:54:05,501 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andreea Olga (Old Town Victoriei 25)]: \"😊🌸 We are looking forward to welcoming you later today, Andreea! Have a safe trip and let us know if you need anything else! ✨\"\n2026-12-18 17:04:11,714 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 17:04:11,916 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-18 17:14:18,583 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 17:14:18,797 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-18 17:24:24,546 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 17:24:24,753 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-18 17:34:30,515 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 17:34:30,710 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-18 17:44:36,585 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-18 17:44:36,781 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 1\n2026-12-18 17:44:36,816 [INFO] 🧠 Mesaj NOU #29203 (1 lipite) de la Elina Cantea (Kogalniceanu 9B): \"Thank you!...\"\n2026-12-18 17:44:36,817 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-18 17:44:36,817 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-18 17:44:37,894 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-18 17:44:38,478 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Elina Cantea (Kogalniceanu 9B)]: \"You're very welcome, Elina! If you need anything else before your arrival tomorrow, please let us know. Have a wonderful trip to Bucharest! 🌟\"",
+  "last_cloud_sync": "2026-12-18 17:54:39",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
