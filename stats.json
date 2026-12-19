@@ -1,11 +1,11 @@
 {
-  "updated_at": "10:05:19",
+  "updated_at": "10:15:29",
   "summary": {
     "apartments_count": 15,
-    "conversations_monitored": 9,
+    "conversations_monitored": 10,
     "time_saved_str": "27 min",
     "actions_today": 9,
-    "last_check": "10:05"
+    "last_check": "10:15"
   },
   "core_agents": [
     {
@@ -14,7 +14,7 @@
       "role": "Verifică rezervările și mesajele noi din Airbnb & Booking",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "9 discuții azi",
+      "worked_today": "10 discuții azi",
       "metric_label": "Rezervări active azi",
       "metric_value": "9 check-in/out"
     },
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "8 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "2 mesaje"
+      "metric_value": "5 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "4 alerte azi",
+      "worked_today": "5 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -224,6 +224,15 @@
       "urgente_mesaje": [],
       "mesaje_trimise": [
         {
+          "date": "2026-12-19 10:05",
+          "time": "10:05",
+          "is_today": true,
+          "guest": "Angelos Bekris",
+          "guest_msg": "Hello Denisa and Alex! Thank you for your information! | If the room is ready earlier than 15:00 cou...",
+          "text": "Hello Angelos! 👋 Thank you for your message! Standard check-in starts at 3:00 PM (15:00), but we will do our best to have the apartment ready for you earlier if possible. We will let you know as soon as the cleaning team finishes! Also, please note that since your check-in is today, if you arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment as long as you leave the key back in the lockbox for the cleaners. Have a wonderful trip! 🧳✨",
+          "source": "Agent AI"
+        },
+        {
           "date": "2026-12-19 02:10",
           "time": "02:10",
           "is_today": true,
@@ -278,21 +287,21 @@
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-14 09:39",
-          "time": "09:39",
-          "is_today": false,
-          "guest": "Stefan Stefanov",
-          "guest_msg": "",
-          "text": "You're very welcome, Stefan! Thank you for letting us know. Please make sure to place the keys back inside the lockbox and scramble the code when leaving. We wish you a wonderful day and a safe journey!",
-          "source": "Agent AI"
-        },
-        {
           "date": "16 Dec 2026 22:2",
           "time": "22:24",
           "is_today": false,
           "guest": "Irina Purice",
           "guest_msg": "",
           "text": "Hi Irina! We're looking forward to welcoming you tomorrow at Biserica Amzei 27. Could you please let us know your estimated arrival time? Tomorrow is a very busy day for our team, so knowing roughly when you plan to arrive helps us organize everything smoothly for your check-in. Thank you!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "14 Dec 2026 09:3",
+          "time": "09:39",
+          "is_today": false,
+          "guest": "Stefan Stefanov",
+          "guest_msg": "",
+          "text": "You're very welcome, Stefan! Thank you for letting us know. Please make sure to place the keys back inside the lockbox and scramble the code when leaving. We wish you a wonderful day and a safe journey!",
           "source": "5StarDesk"
         },
         {
@@ -348,18 +357,9 @@
           "guest_msg": "",
           "text": "Hi Stefan! 👋 Standard check-in starts at 3:00 PM (15:00). We will do our best to have the apartment ready for you before 3:00 PM, and we will let you know as soon as the cleaning team finishes! If you arrive after 11:00 AM, you are welcome to drop off your luggage in the apartment while cleaning is in progress, provided you leave the key back in the lockbox for the cleaners. Let us know if you need anything else! 🧳✨",
           "source": "5StarDesk"
-        },
-        {
-          "date": "13 Dec 2026 11:5",
-          "time": "11:58",
-          "is_today": false,
-          "guest": "Stefan Stefanov",
-          "guest_msg": "",
-          "text": "Hello Stefan! 👋 That sounds great. There is no problem at all to check in anytime after 3:00 PM (15:00) via self check-in. All exact access instructions and self check-in details will be sent to you automatically 1 day before your arrival. Let us know if you need anything else in the meantime! 🧳✨",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 1
+      "mesaje_trimise_azi": 2
     },
     {
       "name": "Old Town Ghica 1",
@@ -1503,13 +1503,22 @@
       "tasks_today": 0,
       "tasks_total": 0,
       "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
+      "last_action": "A analizat mesajul oaspetelui",
+      "last_time": "10:04",
+      "status": "working",
       "guest": "Bianca-Claudia Puhacel (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-19 10:05",
+          "time": "10:05",
+          "is_today": true,
+          "guest": "Bianca-Claudia Puhacel",
+          "guest_msg": "Bună dimineața! Noi ajungem mai repede decât ne-am fi așteptat și voiam să vă întrebam dacă e vreo p...",
+          "text": "Good morning, Bianca-claudia! ☀️ Standard check-in starts at 3:00 PM (15:00), but we will do our best to have the apartment ready for you a bit earlier and we will let you know as soon as the cleaning team finishes! Also, if you arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment while cleaning is in progress, on the condition that you place the key back in the lockbox for the cleaning team right after. Have a safe trip!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-18 18:25",
           "time": "18:25",
@@ -1565,7 +1574,7 @@
           "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 0
+      "mesaje_trimise_azi": 1
     },
     {
       "name": "Magheru 29C 2BR",
@@ -2199,6 +2208,41 @@
   ],
   "feed": [
     {
+      "time": "10:05",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-19 10:05:28,829 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "10:05",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-19 10:05:28,661 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Bianca-Claudia Puhacel (Magheru 29B -2BR)]: \"Good mornin",
+      "type": "success"
+    },
+    {
+      "time": "10:05",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-19 10:05:27,169 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "10:05",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-19 10:05:26,832 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angelos Bekris (Biserica Amzei 27)]: \"Hello Angelos! 👋 T",
+      "type": "success"
+    },
+    {
+      "time": "10:05",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-19 10:05:25,093 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 2",
+      "type": "info"
+    },
+    {
       "time": "09:55",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2218,45 +2262,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-19 09:35:05,201 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "09:24",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-19 09:24:58,463 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "09:14",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-19 09:14:49,519 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "09:04",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-19 09:04:42,917 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "08:54",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-19 08:54:36,489 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "08:44",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-19 08:44:30,084 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "Could you please help arrange my reservation?\nI have a booking from January 24 to January 26,...\"\n2026-12-19 07:33:41,008 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-19 07:33:41,008 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-19 07:33:42,110 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-19 07:33:42,936 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #114987 (Apartament UrbanNest)]: \"Hello Miyuki! 👋 Thank you for reaching out. I have immediately informed the manager about your request to extend your stay with an additional night and keep the same apartment, and he will get back to you in the shortest time possible to let you know how we can arrange this! 😊\"\n2026-12-19 07:33:43,169 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-19 07:43:49,558 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 07:43:49,764 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 0\n2026-12-19 07:53:55,952 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 07:53:56,151 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 0\n2026-12-19 08:04:03,099 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 08:04:03,309 [INFO] 📊 Conversatii verificate: 74 | Rezervari cu mesaje NOI: 0\n2026-12-19 08:14:09,678 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 08:14:09,865 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 08:24:16,927 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 08:24:17,116 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 08:34:23,493 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 08:34:23,703 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 08:44:29,854 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 08:44:30,084 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 08:54:36,302 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 08:54:36,489 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 09:04:42,683 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 09:04:42,917 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 09:14:49,353 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 09:14:49,519 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 09:24:55,779 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 09:24:58,463 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 09:35:05,009 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 09:35:05,201 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 09:45:11,737 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 09:45:11,928 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 09:55:18,441 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 09:55:18,649 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-19 10:05:19",
+  "raw_logs": "2026-12-19 08:14:09,865 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 08:24:16,927 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 08:24:17,116 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 08:34:23,493 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 08:34:23,703 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 08:44:29,854 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 08:44:30,084 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 08:54:36,302 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 08:54:36,489 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 09:04:42,683 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 09:04:42,917 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 09:14:49,353 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 09:14:49,519 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 09:24:55,779 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 09:24:58,463 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 09:35:05,009 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 09:35:05,201 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 09:45:11,737 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 09:45:11,928 [INFO] 📊 Conversatii verificate: 76 | Rezervari cu mesaje NOI: 0\n2026-12-19 09:55:18,441 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 09:55:18,649 [INFO] 📊 Conversatii verificate: 77 | Rezervari cu mesaje NOI: 0\n2026-12-19 10:05:24,894 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 10:05:25,093 [INFO] 📊 Conversatii verificate: 79 | Rezervari cu mesaje NOI: 2\n2026-12-19 10:05:25,133 [INFO] 🧠 Mesaj NOU #29291 (2 lipite) de la Angelos Bekris (Biserica Amzei 27): \"Hello Denisa and Alex! Thank you for your information! | If the room is ready earlier than 15:00 cou...\"\n2026-12-19 10:05:25,134 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-19 10:05:25,134 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-19 10:05:26,344 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-19 10:05:26,832 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angelos Bekris (Biserica Amzei 27)]: \"Hello Angelos! 👋 Thank you for your message! Standard check-in starts at 3:00 PM (15:00), but we will do our best to have the apartment ready for you earlier if possible. We will let you know as soon as the cleaning team finishes! Also, please note that since your check-in is today, if you arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment as long as you leave the key back in the lockbox for the cleaners. Have a wonderful trip! 🧳✨\"\n2026-12-19 10:05:27,169 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-19 10:05:27,169 [INFO] 🧠 Mesaj NOU #29295 (1 lipite) de la Bianca-Claudia Puhacel (Magheru 29B -2BR): \"Bună dimineața! Noi ajungem mai repede decât ne-am fi așteptat și voiam să vă întrebam dacă e vreo p...\"\n2026-12-19 10:05:27,170 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-19 10:05:27,171 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-19 10:05:28,159 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-19 10:05:28,661 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Bianca-Claudia Puhacel (Magheru 29B -2BR)]: \"Good morning, Bianca-claudia! ☀️ Standard check-in starts at 3:00 PM (15:00), but we will do our best to have the apartment ready for you a bit earlier and we will let you know as soon as the cleaning team finishes! Also, if you arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment while cleaning is in progress, on the condition that you place the key back in the lockbox for the cleaning team right after. Have a safe trip!\"\n2026-12-19 10:05:28,829 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+  "last_cloud_sync": "2026-12-19 10:15:30",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
