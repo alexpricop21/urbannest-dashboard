@@ -1,11 +1,11 @@
 {
-  "updated_at": "11:46:42",
+  "updated_at": "11:56:54",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 12,
     "time_saved_str": "51 min",
     "actions_today": 17,
-    "last_check": "11:46"
+    "last_check": "11:56"
   },
   "core_agents": [
     {
@@ -26,7 +26,7 @@
       "state": "error",
       "worked_today": "15 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "8 mesaje"
+      "metric_value": "10 mesaje"
     },
     {
       "id": "clean",
@@ -55,7 +55,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "5 alerte azi",
+      "worked_today": "6 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -224,6 +224,15 @@
       "urgente_mesaje": [],
       "mesaje_trimise": [
         {
+          "date": "2026-12-19 11:46",
+          "time": "11:46",
+          "is_today": true,
+          "guest": "Angelos Bekris",
+          "guest_msg": "We are currently at the apartment. We are planning to leave our luggage inside the room and put the ...",
+          "text": "Hello Angelos! 👋 Yes, it is completely safe to leave your luggage inside once the cleaners finish or if the apartment is open, but since the key was not in the keybox, the cleaning team is most likely still inside finishing up! Thank you so much for understanding and coming back later. We will message you the moment the apartment is fully ready and waiting for you! ✨🧳",
+          "source": "Agent AI"
+        },
+        {
           "date": "2026-12-19 10:05",
           "time": "10:05",
           "is_today": true,
@@ -348,18 +357,9 @@
           "guest_msg": "",
           "text": "Hello Irina! Thank you for reaching out. Let me check with the manager right now regarding the towels, and he will get back to you in the shortest time possible with all the details!",
           "source": "5StarDesk"
-        },
-        {
-          "date": "13 Dec 2026 12:0",
-          "time": "12:08",
-          "is_today": false,
-          "guest": "Stefan Stefanov",
-          "guest_msg": "",
-          "text": "Hi Stefan! 👋 Standard check-in starts at 3:00 PM (15:00). We will do our best to have the apartment ready for you before 3:00 PM, and we will let you know as soon as the cleaning team finishes! If you arrive after 11:00 AM, you are welcome to drop off your luggage in the apartment while cleaning is in progress, provided you leave the key back in the lockbox for the cleaners. Let us know if you need anything else! 🧳✨",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 2
+      "mesaje_trimise_azi": 3
     },
     {
       "name": "Campineanu22 B",
@@ -2226,6 +2226,27 @@
   ],
   "feed": [
     {
+      "time": "11:46",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-19 11:46:53,886 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "11:46",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-19 11:46:52,836 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angelos Bekris (Biserica Amzei 27)]: \"Hello Angelos! 👋 Y",
+      "type": "success"
+    },
+    {
+      "time": "11:46",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-19 11:46:46,830 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "11:36",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2259,31 +2280,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-19 10:56:06,844 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "10:46",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-19 10:46:00,405 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "10:35",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-19 10:35:53,684 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "10:25",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-19 10:25:47,191 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-19 10:15:36,887 [INFO] 🧠 Mesaj NOU #29300 (1 lipite) de la Roberto Bercea (Magheru 29C -2BR): \"Vă mulțumesc frumos!\nMesaj tradus: Thank you very much!...\"\n2026-12-19 10:15:36,888 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-19 10:15:36,889 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-19 10:15:37,696 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-19 10:15:38,192 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Roberto Bercea (Magheru 29C -2BR)]: \"You're very welcome, Roberto! 😊 If you need anything else before your arrival tomorrow, please let us know. Have a wonderful day!\"\n2026-12-19 10:25:45,007 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 10:25:45,192 [INFO] 📊 Conversatii verificate: 80 | Rezervari cu mesaje NOI: 1\n2026-12-19 10:25:45,252 [INFO] 🧠 Mesaj NOU #29304 (1 lipite) de la Janine Turkis (Rigas29 -2BR): \"Hello!\nWe will be leaving shortly before 11:00 AM and will put the key back in the lockbox.\nRegard...\"\n2026-12-19 10:25:45,252 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-19 10:25:45,253 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-19 10:25:46,504 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-19 10:25:47,179 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Janine Turkis (Rigas29 -2BR)]: \"Dear Janine,\nThank you for letting us know! That sounds great, leaving €15 in cash inside the apartment is completely fine with us.\nWe kindly remind you to place the keys back in the lockbox and scramble the code upon your departure.\nThank you once again for staying with us, and we wish you a wonderful journey home! ✈️\"\n2026-12-19 10:25:47,191 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-19 10:35:53,460 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 10:35:53,684 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 10:46:00,194 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 10:46:00,405 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 10:56:06,667 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 10:56:06,844 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:06:13,313 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:06:13,491 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:16:19,743 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:16:19,909 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:24:55,195 [INFO] 🚀 Serviciul AUTONOM LIVE de mesaje a pornit (Gemini AI + Key Guard Activ | ciclu 10 min).\n2026-12-19 11:26:24,683 [INFO] 🚀 Serviciul AUTONOM LIVE de mesaje a pornit (Gemini AI + Key Guard Activ | ciclu 10 min).\n2026-12-19 11:26:31,529 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:26:32,657 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:36:40,623 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:36:41,219 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-19 11:46:42",
+  "raw_logs": "2026-12-19 10:25:45,252 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-19 10:25:45,253 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-19 10:25:46,504 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-19 10:25:47,179 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Janine Turkis (Rigas29 -2BR)]: \"Dear Janine,\nThank you for letting us know! That sounds great, leaving €15 in cash inside the apartment is completely fine with us.\nWe kindly remind you to place the keys back in the lockbox and scramble the code upon your departure.\nThank you once again for staying with us, and we wish you a wonderful journey home! ✈️\"\n2026-12-19 10:25:47,191 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-19 10:35:53,460 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 10:35:53,684 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 10:46:00,194 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 10:46:00,405 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 10:56:06,667 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 10:56:06,844 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:06:13,313 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:06:13,491 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:16:19,743 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:16:19,909 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:24:55,195 [INFO] 🚀 Serviciul AUTONOM LIVE de mesaje a pornit (Gemini AI + Key Guard Activ | ciclu 10 min).\n2026-12-19 11:26:24,683 [INFO] 🚀 Serviciul AUTONOM LIVE de mesaje a pornit (Gemini AI + Key Guard Activ | ciclu 10 min).\n2026-12-19 11:26:31,529 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:26:32,657 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:36:40,623 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:36:41,219 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:46:46,638 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:46:46,830 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 1\n2026-12-19 11:46:46,950 [INFO] 🧠 Mesaj NOU #29329 (2 lipite) de la Angelos Bekris (Biserica Amzei 27): \"We are currently at the apartment. We are planning to leave our luggage inside the room and put the ...\"\n2026-12-19 11:46:46,953 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-19 11:46:46,977 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-19 11:46:48,025 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-19 11:46:48,027 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 3s (încercarea 2/3)...\n2026-12-19 11:46:51,028 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-19 11:46:52,272 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-19 11:46:52,836 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angelos Bekris (Biserica Amzei 27)]: \"Hello Angelos! 👋 Yes, it is completely safe to leave your luggage inside once the cleaners finish or if the apartment is open, but since the key was not in the keybox, the cleaning team is most likely still inside finishing up! Thank you so much for understanding and coming back later. We will message you the moment the apartment is fully ready and waiting for you! ✨🧳\"\n2026-12-19 11:46:53,886 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+  "last_cloud_sync": "2026-12-19 11:56:54",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
