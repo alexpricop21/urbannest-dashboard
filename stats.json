@@ -1,11 +1,13 @@
 {
-  "updated_at": "11:56:54",
+  "updated_at": "12:01:25",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 12,
     "time_saved_str": "51 min",
     "actions_today": 17,
-    "last_check": "11:56"
+    "city_tax_today": 0,
+    "city_tax_ron_today": 0,
+    "last_check": "12:01"
   },
   "core_agents": [
     {
@@ -37,6 +39,16 @@
       "worked_today": "2 update-uri azi",
       "metric_label": "Google Sheets",
       "metric_value": "Live Dark UI"
+    },
+    {
+      "id": "city_tax",
+      "name": "Roboțelul Taxă de Oraș (Airbnb)",
+      "role": "Solicită automat taxa de oraș (10 RON/adult/noapte) pe Airbnb la ora 17:00",
+      "status": "Atenție (Eroare Watchdog)",
+      "state": "error",
+      "worked_today": "0 cereri azi",
+      "metric_label": "Total solicitat",
+      "metric_value": "0 cereri (0 RON)"
     },
     {
       "id": "reviews",
@@ -2224,6 +2236,12 @@
       "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1831772631591108700"
     }
   ],
+  "city_tax_summary": {
+    "today_count": 0,
+    "today_ron": 0,
+    "total_count": 0,
+    "total_ron": 0
+  },
   "feed": [
     {
       "time": "11:46",
@@ -2282,8 +2300,8 @@
       "type": "info"
     }
   ],
-  "raw_logs": "2026-12-19 10:25:45,252 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-19 10:25:45,253 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-19 10:25:46,504 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-19 10:25:47,179 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Janine Turkis (Rigas29 -2BR)]: \"Dear Janine,\nThank you for letting us know! That sounds great, leaving €15 in cash inside the apartment is completely fine with us.\nWe kindly remind you to place the keys back in the lockbox and scramble the code upon your departure.\nThank you once again for staying with us, and we wish you a wonderful journey home! ✈️\"\n2026-12-19 10:25:47,191 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-19 10:35:53,460 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 10:35:53,684 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 10:46:00,194 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 10:46:00,405 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 10:56:06,667 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 10:56:06,844 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:06:13,313 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:06:13,491 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:16:19,743 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:16:19,909 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:24:55,195 [INFO] 🚀 Serviciul AUTONOM LIVE de mesaje a pornit (Gemini AI + Key Guard Activ | ciclu 10 min).\n2026-12-19 11:26:24,683 [INFO] 🚀 Serviciul AUTONOM LIVE de mesaje a pornit (Gemini AI + Key Guard Activ | ciclu 10 min).\n2026-12-19 11:26:31,529 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:26:32,657 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:36:40,623 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:36:41,219 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:46:46,638 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:46:46,830 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 1\n2026-12-19 11:46:46,950 [INFO] 🧠 Mesaj NOU #29329 (2 lipite) de la Angelos Bekris (Biserica Amzei 27): \"We are currently at the apartment. We are planning to leave our luggage inside the room and put the ...\"\n2026-12-19 11:46:46,953 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-19 11:46:46,977 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-19 11:46:48,025 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-19 11:46:48,027 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 3s (încercarea 2/3)...\n2026-12-19 11:46:51,028 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-19 11:46:52,272 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-19 11:46:52,836 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angelos Bekris (Biserica Amzei 27)]: \"Hello Angelos! 👋 Yes, it is completely safe to leave your luggage inside once the cleaners finish or if the apartment is open, but since the key was not in the keybox, the cleaning team is most likely still inside finishing up! Thank you so much for understanding and coming back later. We will message you the moment the apartment is fully ready and waiting for you! ✨🧳\"\n2026-12-19 11:46:53,886 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
-  "last_cloud_sync": "2026-12-19 11:56:54",
+  "raw_logs": "2026-12-19 10:25:46,504 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-19 10:25:47,179 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Janine Turkis (Rigas29 -2BR)]: \"Dear Janine,\nThank you for letting us know! That sounds great, leaving €15 in cash inside the apartment is completely fine with us.\nWe kindly remind you to place the keys back in the lockbox and scramble the code upon your departure.\nThank you once again for staying with us, and we wish you a wonderful journey home! ✈️\"\n2026-12-19 10:25:47,191 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-19 10:35:53,460 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 10:35:53,684 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 10:46:00,194 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 10:46:00,405 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 10:56:06,667 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 10:56:06,844 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:06:13,313 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:06:13,491 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:16:19,743 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:16:19,909 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:24:55,195 [INFO] 🚀 Serviciul AUTONOM LIVE de mesaje a pornit (Gemini AI + Key Guard Activ | ciclu 10 min).\n2026-12-19 11:26:24,683 [INFO] 🚀 Serviciul AUTONOM LIVE de mesaje a pornit (Gemini AI + Key Guard Activ | ciclu 10 min).\n2026-12-19 11:26:31,529 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:26:32,657 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:36:40,623 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:36:41,219 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 0\n2026-12-19 11:46:46,638 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-19 11:46:46,830 [INFO] 📊 Conversatii verificate: 81 | Rezervari cu mesaje NOI: 1\n2026-12-19 11:46:46,950 [INFO] 🧠 Mesaj NOU #29329 (2 lipite) de la Angelos Bekris (Biserica Amzei 27): \"We are currently at the apartment. We are planning to leave our luggage inside the room and put the ...\"\n2026-12-19 11:46:46,953 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-19 11:46:46,977 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-19 11:46:48,025 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-19 11:46:48,027 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 3s (încercarea 2/3)...\n2026-12-19 11:46:51,028 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-19 11:46:52,272 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-19 11:46:52,836 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Angelos Bekris (Biserica Amzei 27)]: \"Hello Angelos! 👋 Yes, it is completely safe to leave your luggage inside once the cleaners finish or if the apartment is open, but since the key was not in the keybox, the cleaning team is most likely still inside finishing up! Thank you so much for understanding and coming back later. We will message you the moment the apartment is fully ready and waiting for you! ✨🧳\"\n2026-12-19 11:46:53,886 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-19 11:56:59,091 [INFO] 🚀 Serviciul AUTONOM LIVE de mesaje a pornit (Gemini AI + Key Guard Activ | ciclu 10 min).\n2026-12-19 12:01:24,597 [INFO] 🚀 Serviciul AUTONOM LIVE de mesaje a pornit (Gemini AI + Key Guard Activ | ciclu 10 min).",
+  "last_cloud_sync": "2026-12-19 12:01:26",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
