@@ -1,5 +1,5 @@
 {
-  "updated_at": "16:10:20",
+  "updated_at": "16:20:24",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 18,
@@ -10,7 +10,7 @@
     "city_tax_month_ron": 1430,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 22,
-    "last_check": "16:10"
+    "last_check": "16:20"
   },
   "core_agents": [
     {
@@ -1229,19 +1229,19 @@
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-15 20:21",
-          "time": "20:21",
-          "is_today": false,
-          "guest": "Κωνσταντίνος Δέδες",
-          "guest_msg": "",
-          "text": "You're very welcome, Κωνσταντίνος! 😊 We're so glad everything is fine and that you had a wonderful stay with us. Have a safe and pleasant journey back home, and we hope to welcome you again in Bucharest! 🌆✨",
-          "source": "Agent AI"
-        },
-        {
           "date": "19 Dec 2026 12:3",
           "time": "12:36",
           "is_today": false,
           "guest": "Damian Delinschi",
+          "guest_msg": "",
+          "text": "Hello, I asked for the payment of city tax now, via AirBNB, you should have the request on your email. Thank you!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "19 Dec 2026 12:2",
+          "time": "12:26",
+          "is_today": false,
+          "guest": "Κωνσταντίνος Δέδες",
           "guest_msg": "",
           "text": "Hello, I asked for the payment of city tax now, via AirBNB, you should have the request on your email. Thank you!",
           "source": "5StarDesk"
@@ -1434,7 +1434,7 @@
           "time": "20:21",
           "is_today": false,
           "guest": "Augustin Billat",
-          "guest_msg": "No worries, it doesn’t bother me at all, it was just for you to know in case other people would say ...",
+          "guest_msg": "",
           "text": "Thank you so much for understanding, Augustin! We truly appreciate you letting us know. If you need anything else during your stay, please don't hesitate to reach out. Have a wonderful time in Bucharest! 😊",
           "source": "Agent AI"
         },
@@ -2298,6 +2298,13 @@
   },
   "feed": [
     {
+      "time": "16:10",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-20 16:10:23,864 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
+    {
       "time": "16:00",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2345,17 +2352,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-20 15:09:54,049 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "14:59",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-20 14:59:49,351 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Lucia Kupper (Old Town Carada 5)]: \"You are very welcome",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-20 14:59:43,910 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-20 14:59:43,911 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-20 14:59:44,916 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-20 14:59:45,662 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #114987 (Apartament UrbanNest)]: \"Thank you for letting us know and for booking the additional night! I have immediately informed the manager about your request to link the two reservations and regarding the cleaning fee adjustment, and he will review everything and get back to you shortly.\"\n2026-12-20 14:59:45,950 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-20 14:59:45,950 [INFO] 🧠 Mesaj NOU #29641 (1 lipite) de la Oaspete #108597 (Apartament UrbanNest): \"Καλησπέρα τα πλήρωσα! Καλή συνέχεια .\nMesaj tradus: Good evening. I paid them! All the best....\"\n2026-12-20 14:59:45,951 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-20 14:59:45,951 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-20 14:59:46,823 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-20 14:59:47,824 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #108597 (Apartament UrbanNest)]: \"Hello! Thank you so much for letting us know and for completing the payment. We really appreciate it! Wishing you a wonderful continuation of your day and all the best! 🌟😊\"\n2026-12-20 14:59:47,972 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-20 14:59:47,973 [INFO] 🧠 Mesaj NOU #29640 (1 lipite) de la Lucia Kupper (Old Town Carada 5): \"Thank you so much!...\"\n2026-12-20 14:59:47,974 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-20 14:59:47,975 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-20 14:59:48,709 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-20 14:59:49,351 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Lucia Kupper (Old Town Carada 5)]: \"You are very welcome, Lucia! 😊 Have a safe trip, and we look forward to hosting you tomorrow!\"\n2026-12-20 15:09:53,854 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 15:09:54,049 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0\n2026-12-20 15:19:58,731 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 15:19:58,928 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 1\n2026-12-20 15:19:58,959 [INFO] 🧠 Mesaj NOU #29650 (1 lipite) de la Roberto Bercea (Magheru 29C -2BR): \"Bună ziua! Am efectuat check in-ul, vă mulțumesc frumos pentru găzduire!\nMesaj tradus: Hello there...\"\n2026-12-20 15:19:58,961 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-20 15:19:58,961 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-20 15:19:59,758 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-20 15:20:00,273 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Roberto Bercea (Magheru 29C -2BR)]: \"You're very welcome, Roberto! 😊 We're so glad you've arrived safely. If you need anything during your stay, please don't hesitate to reach out. Have a wonderful time!\"\n2026-12-20 15:30:04,834 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 15:30:05,049 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0\n2026-12-20 15:40:09,690 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 15:40:09,897 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0\n2026-12-20 15:50:14,433 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 15:50:14,632 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0\n2026-12-20 16:00:19,028 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 16:00:19,223 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-20 16:10:20",
+  "raw_logs": "2026-12-20 14:59:44,916 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-20 14:59:45,662 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #114987 (Apartament UrbanNest)]: \"Thank you for letting us know and for booking the additional night! I have immediately informed the manager about your request to link the two reservations and regarding the cleaning fee adjustment, and he will review everything and get back to you shortly.\"\n2026-12-20 14:59:45,950 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-20 14:59:45,950 [INFO] 🧠 Mesaj NOU #29641 (1 lipite) de la Oaspete #108597 (Apartament UrbanNest): \"Καλησπέρα τα πλήρωσα! Καλή συνέχεια .\nMesaj tradus: Good evening. I paid them! All the best....\"\n2026-12-20 14:59:45,951 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-20 14:59:45,951 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-20 14:59:46,823 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-20 14:59:47,824 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #108597 (Apartament UrbanNest)]: \"Hello! Thank you so much for letting us know and for completing the payment. We really appreciate it! Wishing you a wonderful continuation of your day and all the best! 🌟😊\"\n2026-12-20 14:59:47,972 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-20 14:59:47,973 [INFO] 🧠 Mesaj NOU #29640 (1 lipite) de la Lucia Kupper (Old Town Carada 5): \"Thank you so much!...\"\n2026-12-20 14:59:47,974 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-20 14:59:47,975 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-20 14:59:48,709 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-20 14:59:49,351 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Lucia Kupper (Old Town Carada 5)]: \"You are very welcome, Lucia! 😊 Have a safe trip, and we look forward to hosting you tomorrow!\"\n2026-12-20 15:09:53,854 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 15:09:54,049 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0\n2026-12-20 15:19:58,731 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 15:19:58,928 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 1\n2026-12-20 15:19:58,959 [INFO] 🧠 Mesaj NOU #29650 (1 lipite) de la Roberto Bercea (Magheru 29C -2BR): \"Bună ziua! Am efectuat check in-ul, vă mulțumesc frumos pentru găzduire!\nMesaj tradus: Hello there...\"\n2026-12-20 15:19:58,961 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-20 15:19:58,961 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-20 15:19:59,758 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-20 15:20:00,273 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Roberto Bercea (Magheru 29C -2BR)]: \"You're very welcome, Roberto! 😊 We're so glad you've arrived safely. If you need anything during your stay, please don't hesitate to reach out. Have a wonderful time!\"\n2026-12-20 15:30:04,834 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 15:30:05,049 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0\n2026-12-20 15:40:09,690 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 15:40:09,897 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0\n2026-12-20 15:50:14,433 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 15:50:14,632 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0\n2026-12-20 16:00:19,028 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 16:00:19,223 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0\n2026-12-20 16:10:23,649 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 16:10:23,864 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0",
+  "last_cloud_sync": "2026-12-20 16:20:24",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
