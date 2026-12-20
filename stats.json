@@ -1,16 +1,16 @@
 {
-  "updated_at": "10:07:07",
+  "updated_at": "10:17:14",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 14,
-    "time_saved_str": "42 min",
-    "actions_today": 14,
+    "time_saved_str": "45 min",
+    "actions_today": 15,
     "city_tax_today": 0,
     "city_tax_ron_today": 0,
     "city_tax_month_ron": 1430,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 22,
-    "last_check": "10:07"
+    "last_check": "10:17"
   },
   "core_agents": [
     {
@@ -29,9 +29,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "13 răspunsuri azi",
+      "worked_today": "14 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "12 mesaje"
+      "metric_value": "13 mesaje"
     },
     {
       "id": "clean",
@@ -228,9 +228,9 @@
     },
     {
       "name": "Old Town Victoriei 25",
-      "tasks_today": 4,
-      "tasks_total": 4,
-      "manual_minutes": 12,
+      "tasks_today": 5,
+      "tasks_total": 5,
+      "manual_minutes": 15,
       "last_action": "Check-out înregistrat la ora 11:00 + Sync Tabel",
       "last_time": "09:57",
       "status": "working",
@@ -1968,10 +1968,10 @@
       "tasks_today": 0,
       "tasks_total": 0,
       "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
-      "guest": "Fără urgențe",
+      "last_action": "A analizat mesajul oaspetelui",
+      "last_time": "10:03",
+      "status": "working",
+      "guest": "Cecilia Beltramone",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
@@ -2289,6 +2289,27 @@
   },
   "feed": [
     {
+      "time": "10:07",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-20 10:07:13,877 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "10:07",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-20 10:07:13,649 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #108877 (Apartament UrbanNest)]: \"Thank you for ",
+      "type": "success"
+    },
+    {
+      "time": "10:07",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-20 10:07:11,455 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "09:57",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -2322,31 +2343,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-20 09:46:59,170 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andreea Olga (Old Town Victoriei 25)]: \"Hi Andreea! 🌸 Th",
       "type": "success"
-    },
-    {
-      "time": "09:46",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-20 09:46:57,678 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "09:36",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-20 09:36:52,844 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "09:26",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-20 09:26:48,168 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-20 08:36:21,054 [INFO] ☀️ [RAPORT MATINAL 08:30] Trimit rezumatul zilnic către Admin pe WhatsApp...\n2026-12-20 08:46:26,044 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 08:46:26,222 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 1\n2026-12-20 08:46:26,254 [INFO] 🧠 Mesaj NOU #29549 (1 lipite) de la Marika De Marco (Old Town Ghica 1): \"La chiave sta nella cassetta, grazie ancora ❤️...\"\n2026-12-20 08:46:26,255 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-20 08:46:26,256 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-20 08:46:29,247 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-20 08:46:29,845 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Marika De Marco (Old Town Ghica 1)]: \"Thank you so much, Marika! We are so glad everything went smoothly. Have a wonderful and safe journey back home, and we hope to welcome you again soon! 🌟\"\n2026-12-20 08:56:34,248 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 08:56:34,471 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 0\n2026-12-20 09:06:38,855 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 09:06:39,034 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 0\n2026-12-20 09:16:43,445 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 09:16:43,616 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 0\n2026-12-20 09:26:47,988 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 09:26:48,168 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 0\n2026-12-20 09:36:52,653 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 09:36:52,844 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 0\n2026-12-20 09:46:57,503 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 09:46:57,678 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 1\n2026-12-20 09:46:57,712 [INFO] 🧠 Mesaj NOU #29568 (3 lipite) de la Andreea Olga (Old Town Victoriei 25): \"hey, sorry I just saw the message\nI know check out it’s at 11 and I can leave by than but it will be...\"\n2026-12-20 09:46:57,713 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-20 09:46:57,714 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-20 09:46:58,653 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-20 09:46:59,170 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andreea Olga (Old Town Victoriei 25)]: \"Hi Andreea! 🌸 Thank you so much for your kind words! We are thrilled that you loved the apartment and enjoyed your stay with us! 😊 Regarding your request for a 12:00 PM check-out, I want to let you know that standard check-out is by 11:00 AM because our cleaning team is scheduled to prepare the apartment. I cannot confirm a late check-out right now, but I am checking with the property manager and cleaning team right away and will get back to you shortly! Also, please remember that upon leaving, the keys must be placed back inside the lockbox. Thank you for your understanding! ✨\"\n2026-12-20 09:46:59,435 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-20 09:57:04,284 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 09:57:04,465 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 1\n2026-12-20 09:57:04,497 [INFO] 🧠 Mesaj NOU #29573 (4 lipite) de la Andreea Olga (Old Town Victoriei 25): \"okaay no problem | i will be gone by 11 | it’s just that i didn’t wanna carry my bags around until 1...\"\n2026-12-20 09:57:04,497 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-20 09:57:04,498 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-20 09:57:05,830 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-20 09:57:06,530 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andreea Olga (Old Town Victoriei 25)]: \"Thank you for understanding, Andreea! 🌸 Have a safe and wonderful trip back home, and we hope to welcome you again soon at UrbanNest Bucharest! ✨ Don't forget to place the keys back inside the lockbox upon leaving. Safe travels! 🌟\"\n2026-12-20 09:57:06,849 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
-  "last_cloud_sync": "2026-12-20 10:07:07",
+  "raw_logs": "2026-12-20 08:56:34,471 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 0\n2026-12-20 09:06:38,855 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 09:06:39,034 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 0\n2026-12-20 09:16:43,445 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 09:16:43,616 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 0\n2026-12-20 09:26:47,988 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 09:26:48,168 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 0\n2026-12-20 09:36:52,653 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 09:36:52,844 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 0\n2026-12-20 09:46:57,503 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 09:46:57,678 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 1\n2026-12-20 09:46:57,712 [INFO] 🧠 Mesaj NOU #29568 (3 lipite) de la Andreea Olga (Old Town Victoriei 25): \"hey, sorry I just saw the message\nI know check out it’s at 11 and I can leave by than but it will be...\"\n2026-12-20 09:46:57,713 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-20 09:46:57,714 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-20 09:46:58,653 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-20 09:46:59,170 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andreea Olga (Old Town Victoriei 25)]: \"Hi Andreea! 🌸 Thank you so much for your kind words! We are thrilled that you loved the apartment and enjoyed your stay with us! 😊 Regarding your request for a 12:00 PM check-out, I want to let you know that standard check-out is by 11:00 AM because our cleaning team is scheduled to prepare the apartment. I cannot confirm a late check-out right now, but I am checking with the property manager and cleaning team right away and will get back to you shortly! Also, please remember that upon leaving, the keys must be placed back inside the lockbox. Thank you for your understanding! ✨\"\n2026-12-20 09:46:59,435 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-20 09:57:04,284 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 09:57:04,465 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 1\n2026-12-20 09:57:04,497 [INFO] 🧠 Mesaj NOU #29573 (4 lipite) de la Andreea Olga (Old Town Victoriei 25): \"okaay no problem | i will be gone by 11 | it’s just that i didn’t wanna carry my bags around until 1...\"\n2026-12-20 09:57:04,497 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-20 09:57:04,498 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-20 09:57:05,830 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-20 09:57:06,530 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andreea Olga (Old Town Victoriei 25)]: \"Thank you for understanding, Andreea! 🌸 Have a safe and wonderful trip back home, and we hope to welcome you again soon at UrbanNest Bucharest! ✨ Don't forget to place the keys back inside the lockbox upon leaving. Safe travels! 🌟\"\n2026-12-20 09:57:06,849 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-20 10:07:11,261 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-20 10:07:11,455 [INFO] 📊 Conversatii verificate: 84 | Rezervari cu mesaje NOI: 1\n2026-12-20 10:07:11,485 [INFO] 🧠 Mesaj NOU #29584 (1 lipite) de la Oaspete #108877 (Apartament UrbanNest): \"Ho pagato ieri grazie\nMesaj tradus: I paid yesterday. Thanks....\"\n2026-12-20 10:07:11,486 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-20 10:07:11,486 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-20 10:07:12,336 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-20 10:07:13,649 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Oaspete #108877 (Apartament UrbanNest)]: \"Thank you for confirming! We have received your payment. Have a wonderful day, and please let us know if you need anything else before your stay! 🌟\"\n2026-12-20 10:07:13,877 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+  "last_cloud_sync": "2026-12-20 10:17:14",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
