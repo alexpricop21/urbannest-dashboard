@@ -1,16 +1,16 @@
 {
-  "updated_at": "11:31:15",
+  "updated_at": "11:41:21",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 20,
-    "time_saved_str": "51 min",
-    "actions_today": 17,
+    "time_saved_str": "57 min",
+    "actions_today": 19,
     "city_tax_today": 0,
     "city_tax_ron_today": 0,
     "city_tax_month_ron": 1580,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 20,
-    "last_check": "11:31"
+    "last_check": "11:41"
   },
   "core_agents": [
     {
@@ -29,9 +29,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "14 răspunsuri azi",
+      "worked_today": "16 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "9 mesaje"
+      "metric_value": "10 mesaje"
     },
     {
       "id": "clean",
@@ -78,11 +78,11 @@
   "apartments": [
     {
       "name": "Rigas29 2BR",
-      "tasks_today": 6,
-      "tasks_total": 6,
-      "manual_minutes": 18,
+      "tasks_today": 7,
+      "tasks_total": 7,
+      "manual_minutes": 21,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "11:14",
+      "last_time": "11:21",
       "status": "working",
       "guest": "Georgiana Vranceanu (Check-in azi)",
       "urgenta_azi": false,
@@ -492,7 +492,7 @@
           "time": "14:40",
           "is_today": false,
           "guest": "Andrei Marius Todiras",
-          "guest_msg": "Mulțumesc\n Mesaj tradus: Thanks...",
+          "guest_msg": "",
           "text": "You're very welcome, Andrei! 😊 Have a wonderful time in Bucharest, and we will keep you posted as soon as the apartment is ready. Let us know if you need anything else in the meantime!",
           "source": "Agent AI"
         },
@@ -678,9 +678,9 @@
     },
     {
       "name": "Old Town Carada 5",
-      "tasks_today": 1,
-      "tasks_total": 1,
-      "manual_minutes": 3,
+      "tasks_today": 2,
+      "tasks_total": 2,
+      "manual_minutes": 6,
       "last_action": "Check-out înregistrat la ora 11:00 + Sync Tabel",
       "last_time": "11:21",
       "status": "working",
@@ -688,6 +688,15 @@
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-21 11:31",
+          "time": "11:31",
+          "is_today": true,
+          "guest": "Konstantinos Konstantinou",
+          "guest_msg": "Thank you so much for your hospitality!...",
+          "text": "You are very welcome, Konstantinos! 😊 Thank you once again for staying with us. We wish you a safe journey home and hope to welcome you back to UrbanNest Bucharest in the future! Have a wonderful day! 🌟",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-21 11:21",
           "time": "11:21",
@@ -813,18 +822,9 @@
           "guest_msg": "",
           "text": "Thank you for confirming! We have received your payment. Have a wonderful day, and please let us know if you need anything else before your stay! 🌟",
           "source": "5StarDesk"
-        },
-        {
-          "date": "19 Dec 2026 20:0",
-          "time": "20:00",
-          "is_today": false,
-          "guest": "Arpad Pakucs",
-          "guest_msg": "",
-          "text": "Yes, that is correct! The city tax is 20 RON total for your reservation. You can pay via Wise, Revolut, PayPal, or Bank Transfer using the details provided earlier. Please let us know once you have completed the payment. Thank you! 💳",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 1
+      "mesaje_trimise_azi": 2
     },
     {
       "name": "Biserica Amzei 27",
@@ -2325,6 +2325,20 @@
   },
   "feed": [
     {
+      "time": "11:31",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-21 11:31:20,787 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Konstantinos Konstantinou (Old Town Carada 5)]: \"You are",
+      "type": "success"
+    },
+    {
+      "time": "11:31",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-21 11:31:19,228 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "11:21",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -2365,24 +2379,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-21 11:11:02,662 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
       "type": "success"
-    },
-    {
-      "time": "11:11",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-21 11:11:02,378 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Bianca-Claudia Puhacel (Magheru 29B -2BR)]: \"Thank you s",
-      "type": "success"
-    },
-    {
-      "time": "11:11",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-21 11:11:00,923 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-21 11:10:58,462 [INFO] 🧠 Mesaj NOU #29812 (1 lipite) de la Horea Pop (Rigas29 -2BR): \"Customer's request for Rigas29 - UrbanNest Bucharest, booking reference 6112648152\n͏‌  ͏‌  ͏‌  ͏‌  ...\"\n2026-12-21 11:10:58,463 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-21 11:10:58,464 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-21 11:10:59,987 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-21 11:11:00,737 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Horea Pop (Rigas29 -2BR)]: \"Hello Horea,\nThank you for letting us know! You can send the 10 RON (approx. 2 EUR) city tax via PayPal using this link: https://www.paypal.me/pricopalexandrumihai\nThank you so much for your stay with us at UrbanNest Bucharest, and we wish you a wonderful trip back! 🌟\"\n2026-12-21 11:11:00,923 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-21 11:11:00,923 [INFO] 🧠 Mesaj NOU #29808 (1 lipite) de la Bianca-Claudia Puhacel (Magheru 29B -2BR): \"Bună! Noi am plecat acum, am lăsat cheia în casetă. Am strâns tot, din păcate nu am știut unde este ...\"\n2026-12-21 11:11:00,924 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-21 11:11:00,924 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-21 11:11:01,878 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-21 11:11:02,378 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Bianca-Claudia Puhacel (Magheru 29B -2BR)]: \"Thank you so much for staying with us, Bianca-claudia! We hope you had a wonderful time in Bucharest. Have a safe and pleasant journey back home, and we look forward to hosting you again!\"\n2026-12-21 11:11:02,662 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-21 11:21:07,185 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-21 11:21:07,403 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 2\n2026-12-21 11:21:07,435 [INFO] 🧠 Mesaj NOU #29815 (1 lipite) de la Konstantinos Konstantinou (Old Town Carada 5): \"Hello we left from the apartment. I just want to let you know that the towels are in the washing mac...\"\n2026-12-21 11:21:07,436 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-21 11:21:07,436 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-21 11:21:08,315 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-21 11:21:08,317 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 3s (încercarea 2/3)...\n2026-12-21 11:21:11,317 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-21 11:21:12,220 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-21 11:21:12,771 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Konstantinos Konstantinou (Old Town Carada 5)]: \"Thank you so much for letting us know, Konstantinos, and especially for putting the towels in the washing machine! 😊 We hope you had a wonderful stay with us at UrbanNest Bucharest and a safe journey home. We would love to welcome you back anytime!\"\n2026-12-21 11:21:13,031 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-21 11:21:13,032 [INFO] 🧠 Mesaj NOU #29816 (1 lipite) de la Horea Pop (Rigas29 -2BR): \"Customer's request for Rigas29 - UrbanNest Bucharest, booking reference 6112648152\n͏‌  ͏‌  ͏‌  ͏‌  ...\"\n2026-12-21 11:21:13,033 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-21 11:21:13,033 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-21 11:21:13,918 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-21 11:21:14,389 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Horea Pop (Rigas29 -2BR)]: \"Hello Horea,\nThank you so much! You can easily send the 10 RON city tax via PayPal using this link: https://www.paypal.me/pricopalexandrumihai\nThank you again for staying with us at UrbanNest Bucharest, and we wish you a very safe and pleasant journey back! 🌟\"\n2026-12-21 11:21:14,580 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
-  "last_cloud_sync": "2026-12-21 11:31:15",
+  "raw_logs": "Thank you so much for your stay with us at UrbanNest Bucharest, and we wish you a wonderful trip back! 🌟\"\n2026-12-21 11:11:00,923 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-21 11:11:00,923 [INFO] 🧠 Mesaj NOU #29808 (1 lipite) de la Bianca-Claudia Puhacel (Magheru 29B -2BR): \"Bună! Noi am plecat acum, am lăsat cheia în casetă. Am strâns tot, din păcate nu am știut unde este ...\"\n2026-12-21 11:11:00,924 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-21 11:11:00,924 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-21 11:11:01,878 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-21 11:11:02,378 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Bianca-Claudia Puhacel (Magheru 29B -2BR)]: \"Thank you so much for staying with us, Bianca-claudia! We hope you had a wonderful time in Bucharest. Have a safe and pleasant journey back home, and we look forward to hosting you again!\"\n2026-12-21 11:11:02,662 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-21 11:21:07,185 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-21 11:21:07,403 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 2\n2026-12-21 11:21:07,435 [INFO] 🧠 Mesaj NOU #29815 (1 lipite) de la Konstantinos Konstantinou (Old Town Carada 5): \"Hello we left from the apartment. I just want to let you know that the towels are in the washing mac...\"\n2026-12-21 11:21:07,436 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-21 11:21:07,436 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-21 11:21:08,315 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-21 11:21:08,317 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 3s (încercarea 2/3)...\n2026-12-21 11:21:11,317 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-21 11:21:12,220 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-21 11:21:12,771 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Konstantinos Konstantinou (Old Town Carada 5)]: \"Thank you so much for letting us know, Konstantinos, and especially for putting the towels in the washing machine! 😊 We hope you had a wonderful stay with us at UrbanNest Bucharest and a safe journey home. We would love to welcome you back anytime!\"\n2026-12-21 11:21:13,031 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-21 11:21:13,032 [INFO] 🧠 Mesaj NOU #29816 (1 lipite) de la Horea Pop (Rigas29 -2BR): \"Customer's request for Rigas29 - UrbanNest Bucharest, booking reference 6112648152\n͏‌  ͏‌  ͏‌  ͏‌  ...\"\n2026-12-21 11:21:13,033 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-21 11:21:13,033 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-21 11:21:13,918 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-21 11:21:14,389 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Horea Pop (Rigas29 -2BR)]: \"Hello Horea,\nThank you so much! You can easily send the 10 RON city tax via PayPal using this link: https://www.paypal.me/pricopalexandrumihai\nThank you again for staying with us at UrbanNest Bucharest, and we wish you a very safe and pleasant journey back! 🌟\"\n2026-12-21 11:21:14,580 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-21 11:31:19,011 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-21 11:31:19,228 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 1\n2026-12-21 11:31:19,259 [INFO] 🧠 Mesaj NOU #29819 (1 lipite) de la Konstantinos Konstantinou (Old Town Carada 5): \"Thank you so much for your hospitality!...\"\n2026-12-21 11:31:19,260 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-21 11:31:19,260 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-21 11:31:20,232 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-21 11:31:20,787 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Konstantinos Konstantinou (Old Town Carada 5)]: \"You are very welcome, Konstantinos! 😊 Thank you once again for staying with us. We wish you a safe journey home and hope to welcome you back to UrbanNest Bucharest in the future! Have a wonderful day! 🌟\"",
+  "last_cloud_sync": "2026-12-21 11:41:21",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
