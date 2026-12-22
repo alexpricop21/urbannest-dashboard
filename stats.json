@@ -1,16 +1,16 @@
 {
-  "updated_at": "08:35:21",
+  "updated_at": "08:45:26",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 17,
-    "time_saved_str": "39 min",
-    "actions_today": 13,
+    "time_saved_str": "42 min",
+    "actions_today": 14,
     "city_tax_today": 0,
     "city_tax_ron_today": 0,
     "city_tax_month_ron": 1860,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 25,
-    "last_check": "08:35"
+    "last_check": "08:45"
   },
   "core_agents": [
     {
@@ -29,7 +29,7 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "12 răspunsuri azi",
+      "worked_today": "13 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
       "metric_value": "10 mesaje"
     },
@@ -70,7 +70,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "9 alerte azi",
+      "worked_today": "8 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -528,9 +528,9 @@
     },
     {
       "name": "Kogalniceanu 9C",
-      "tasks_today": 1,
-      "tasks_total": 1,
-      "manual_minutes": 3,
+      "tasks_today": 2,
+      "tasks_total": 2,
+      "manual_minutes": 6,
       "last_action": "Check-out înregistrat la ora 08:25 + Sync Tabel",
       "last_time": "08:25",
       "status": "working",
@@ -2352,6 +2352,20 @@
   },
   "feed": [
     {
+      "time": "08:35",
+      "icon": "📲",
+      "title": "Notificare WhatsApp & Sincronizare",
+      "desc": "2026-12-22 08:35:25,626 [INFO] ☀️ [RAPORT MATINAL 08:30] Trimit rezumatul zilnic către Admin pe WhatsApp...",
+      "type": "warning"
+    },
+    {
+      "time": "08:35",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-22 08:35:25,624 [INFO] 📊 Conversatii verificate: 89 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
+    {
       "time": "08:25",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -2392,24 +2406,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-22 07:55:00,498 [INFO] 📊 Conversatii verificate: 88 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "07:44",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-22 07:44:55,830 [INFO] 📊 Conversatii verificate: 88 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "07:34",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-22 07:34:51,122 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Maria Popescu (Campineanu22 B)]: \"You're very welcome, M",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-22 06:44:20,375 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0\n2026-12-22 06:54:24,801 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 06:54:24,987 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0\n2026-12-22 07:04:29,719 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 07:04:29,922 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0\n2026-12-22 07:14:35,584 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 07:14:35,792 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0\n2026-12-22 07:24:40,274 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 07:24:40,476 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0\n2026-12-22 07:34:44,933 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 07:34:45,168 [INFO] 📊 Conversatii verificate: 88 | Rezervari cu mesaje NOI: 1\n2026-12-22 07:34:45,202 [INFO] 🧠 Mesaj NOU #29950 (1 lipite) de la Maria Popescu (Campineanu22 B): \"Thank you !...\"\n2026-12-22 07:34:45,202 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-22 07:34:45,203 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-22 07:34:46,121 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-22 07:34:46,121 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 3s (încercarea 2/3)...\n2026-12-22 07:34:49,122 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-22 07:34:50,284 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-22 07:34:51,122 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Maria Popescu (Campineanu22 B)]: \"You're very welcome, Maria! If you need anything else before your arrival, please don't hesitate to ask. Have a wonderful day! 😊\"\n2026-12-22 07:44:55,621 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 07:44:55,830 [INFO] 📊 Conversatii verificate: 88 | Rezervari cu mesaje NOI: 0\n2026-12-22 07:55:00,266 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 07:55:00,498 [INFO] 📊 Conversatii verificate: 88 | Rezervari cu mesaje NOI: 0\n2026-12-22 08:05:05,388 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 08:05:05,625 [INFO] 📊 Conversatii verificate: 88 | Rezervari cu mesaje NOI: 0\n2026-12-22 08:15:10,080 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 08:15:10,290 [INFO] 📊 Conversatii verificate: 89 | Rezervari cu mesaje NOI: 0\n2026-12-22 08:25:14,874 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 08:25:15,091 [INFO] 📊 Conversatii verificate: 89 | Rezervari cu mesaje NOI: 1\n2026-12-22 08:25:15,126 [INFO] 🧠 Mesaj NOU #29959 (2 lipite) de la Iulia Maria (Kogalniceanu 9C): \"Hello! I checked out a l | Hello! I checked out a little earlier. I followed the instructions and I ...\"\n2026-12-22 08:25:15,127 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-22 08:25:15,127 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-22 08:25:19,882 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-22 08:25:20,457 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Iulia Maria (Kogalniceanu 9C)]: \"Hello Iulia! Thank you so much for letting us know and for leaving the key in the lockbox. We hope you had a wonderful stay at Kogalniceanu 9C and we look forward to hosting you again in the future! Have a safe journey home! ✨\"\n2026-12-22 08:25:20,710 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
-  "last_cloud_sync": "2026-12-22 08:35:21",
+  "raw_logs": "2026-12-22 07:04:29,719 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 07:04:29,922 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0\n2026-12-22 07:14:35,584 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 07:14:35,792 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0\n2026-12-22 07:24:40,274 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 07:24:40,476 [INFO] 📊 Conversatii verificate: 87 | Rezervari cu mesaje NOI: 0\n2026-12-22 07:34:44,933 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 07:34:45,168 [INFO] 📊 Conversatii verificate: 88 | Rezervari cu mesaje NOI: 1\n2026-12-22 07:34:45,202 [INFO] 🧠 Mesaj NOU #29950 (1 lipite) de la Maria Popescu (Campineanu22 B): \"Thank you !...\"\n2026-12-22 07:34:45,202 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-22 07:34:45,203 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-22 07:34:46,121 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-22 07:34:46,121 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 3s (încercarea 2/3)...\n2026-12-22 07:34:49,122 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-22 07:34:50,284 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-22 07:34:51,122 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Maria Popescu (Campineanu22 B)]: \"You're very welcome, Maria! If you need anything else before your arrival, please don't hesitate to ask. Have a wonderful day! 😊\"\n2026-12-22 07:44:55,621 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 07:44:55,830 [INFO] 📊 Conversatii verificate: 88 | Rezervari cu mesaje NOI: 0\n2026-12-22 07:55:00,266 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 07:55:00,498 [INFO] 📊 Conversatii verificate: 88 | Rezervari cu mesaje NOI: 0\n2026-12-22 08:05:05,388 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 08:05:05,625 [INFO] 📊 Conversatii verificate: 88 | Rezervari cu mesaje NOI: 0\n2026-12-22 08:15:10,080 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 08:15:10,290 [INFO] 📊 Conversatii verificate: 89 | Rezervari cu mesaje NOI: 0\n2026-12-22 08:25:14,874 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 08:25:15,091 [INFO] 📊 Conversatii verificate: 89 | Rezervari cu mesaje NOI: 1\n2026-12-22 08:25:15,126 [INFO] 🧠 Mesaj NOU #29959 (2 lipite) de la Iulia Maria (Kogalniceanu 9C): \"Hello! I checked out a l | Hello! I checked out a little earlier. I followed the instructions and I ...\"\n2026-12-22 08:25:15,127 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-22 08:25:15,127 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-22 08:25:19,882 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-22 08:25:20,457 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Iulia Maria (Kogalniceanu 9C)]: \"Hello Iulia! Thank you so much for letting us know and for leaving the key in the lockbox. We hope you had a wonderful stay at Kogalniceanu 9C and we look forward to hosting you again in the future! Have a safe journey home! ✨\"\n2026-12-22 08:25:20,710 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-22 08:35:25,412 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 08:35:25,624 [INFO] 📊 Conversatii verificate: 89 | Rezervari cu mesaje NOI: 0\n2026-12-22 08:35:25,626 [INFO] ☀️ [RAPORT MATINAL 08:30] Trimit rezumatul zilnic către Admin pe WhatsApp...",
+  "last_cloud_sync": "2026-12-22 08:45:26",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
