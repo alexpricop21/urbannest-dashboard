@@ -1,16 +1,16 @@
 {
-  "updated_at": "21:04:46",
+  "updated_at": "21:15:18",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 21,
-    "time_saved_str": "3h 17m",
-    "actions_today": 61,
+    "time_saved_str": "3h 20m",
+    "actions_today": 62,
     "city_tax_today": 7,
     "city_tax_ron_today": 420,
     "city_tax_month_ron": 2280,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 17,
-    "last_check": "21:04"
+    "last_check": "21:15"
   },
   "core_agents": [
     {
@@ -29,9 +29,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "47 răspunsuri azi",
+      "worked_today": "48 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "47 mesaje"
+      "metric_value": "48 mesaje"
     },
     {
       "id": "clean",
@@ -78,11 +78,11 @@
   "apartments": [
     {
       "name": "Campineanu22 A",
-      "tasks_today": 8,
-      "tasks_total": 8,
-      "manual_minutes": 24,
+      "tasks_today": 9,
+      "tasks_total": 9,
+      "manual_minutes": 27,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "20:47",
+      "last_time": "20:57",
       "status": "working",
       "guest": "Giovanni Gargano (Check-in azi)",
       "urgenta_azi": false,
@@ -96,6 +96,15 @@
           "guest_msg": "",
           "text": "Hello, I asked for the payment of city tax now, via AirBNB, you should have the request on your email. Thank you!",
           "source": "5StarDesk"
+        },
+        {
+          "date": "2026-12-22 21:05",
+          "time": "21:05",
+          "is_today": true,
+          "guest": "Giovanni Gargano",
+          "guest_msg": "Ho lasciato le chiavi nella cassetta. Andiamo a mangiare qualcosa e torniamo presto. Siamo un po' st...",
+          "text": "Hello Giovanni, I completely understand your frustration and I am so sorry for this stressful experience. I have escalated this right away to the manager, and he is checking on it urgently and will get back to you shortly. Thank you for your patience.",
+          "source": "Agent AI"
         },
         {
           "date": "2026-12-22 20:54",
@@ -213,18 +222,9 @@
           "guest_msg": "Boa noite interrogo se seria possível de alguma maneira o check out ser mais tarde?\n Mesaj tradus: G...",
           "text": "Hello Ivo! Good evening! Standard check-out is by 11:00 AM because our cleaning team is scheduled to prepare the apartment. I cannot confirm a late check-out right now, but I am checking immediately with the property manager and will get back to you shortly to let you know if it's possible. Upon leaving, please remember to place the keys back inside the lockbox. Thank you for understanding!",
           "source": "Agent AI"
-        },
-        {
-          "date": "19 Dec 2026 12:3",
-          "time": "12:32",
-          "is_today": false,
-          "guest": "Elly Gulu",
-          "guest_msg": "",
-          "text": "Hello! I apologize for any confusion. As mentioned, we kindly requested the payment for the city tax via the payment request sent to your email. Please let us know if you need any assistance with it or have any questions! 😊",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 9
+      "mesaje_trimise_azi": 10
     },
     {
       "name": "Old Town Ghica 1",
@@ -2389,36 +2389,36 @@
       "type": "success"
     },
     {
+      "time": "21:05",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-22 21:05:16,692 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "21:05",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-22 21:05:16,500 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Gargano (Campineanu22 A)]: \"Hello Giovanni, I c",
+      "type": "success"
+    },
+    {
+      "time": "21:05",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-22 21:05:10,477 [INFO] 📊 Conversatii verificate: 94 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "20:54",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-22 20:54:45,833 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
       "type": "success"
-    },
-    {
-      "time": "20:54",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-22 20:54:45,643 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Gargano (Campineanu22 A)]: \"Hello Giovanni! I a",
-      "type": "success"
-    },
-    {
-      "time": "20:54",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-22 20:54:44,001 [INFO] 📊 Conversatii verificate: 94 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "20:44",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-22 20:44:39,267 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Gargano (Campineanu22 A)]: \"Hello Giovanni! 🍽️ ",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-22 20:34:21,343 [INFO] 📊 Conversatii verificate: 94 | Rezervari cu mesaje NOI: 1\n2026-12-22 20:34:21,376 [INFO] 🧠 Mesaj NOU #30101 (3 lipite) de la Giovanni Gargano (Campineanu22 A): \"Ho provato più volte\nMesaj tradus: I've tried several times. | È bloccato\nMesaj tradus: It's block...\"\n2026-12-22 20:34:21,377 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-22 20:34:21,377 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-22 20:34:26,054 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-22 20:34:26,745 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Gargano (Campineanu22 A)]: \"Hello Giovanni! I am so glad you finally managed to open it, even though it was difficult and stuck. I am very sorry for the trouble with the keybox! Please go inside and get settled comfortably, and I have just informed the manager right now to check the keybox so it doesn't cause any further issues. Have a wonderful stay!\"\n2026-12-22 20:34:26,957 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-22 20:44:31,642 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 20:44:31,849 [INFO] 📊 Conversatii verificate: 94 | Rezervari cu mesaje NOI: 2\n2026-12-22 20:44:31,879 [INFO] 🧠 Mesaj NOU #30104 (1 lipite) de la Andrea Glomazic (Old Town Tonitza 11 B): \"Re: You have a message from Old Town Tonitza 11 B - UrbanNest Bucharest\nHello,\nIs it okay to leave...\"\n2026-12-22 20:44:31,881 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-22 20:44:31,881 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-22 20:44:36,765 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-22 20:44:37,307 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Glomazic (Old Town Tonitza 11 B)]: \"Hello Andrea! 🏙️ As mentioned earlier, for your Booking.com reservation, the local city tax of 20 RON (approx. 4 EUR) can be easily paid online via Bank transfer in EUR, Revolut, Wise, or PayPal. Please let us know which of these online payment methods you prefer, and we will send you the exact details right away! Thank you so much! 😊\"\n2026-12-22 20:44:37,512 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-22 20:44:37,513 [INFO] 🧠 Mesaj NOU #30105 (1 lipite) de la Giovanni Gargano (Campineanu22 A): \"Potresti indicarci un posto per mangiare qui vicino? Grazie\nMesaj tradus: Could you recommend a pla...\"\n2026-12-22 20:44:37,514 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-22 20:44:37,514 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-22 20:44:38,705 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-22 20:44:39,267 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Gargano (Campineanu22 A)]: \"Hello Giovanni! 🍽️ There are plenty of fantastic restaurants and cafes right near University Square and the Old Town, which is just a short walk away from the apartment. Some great local recommendations include Caru' cu Bere (traditional Romanian cuisine), Origo (for amazing coffee), and Stadio - The Restaurant. Enjoy exploring the vibrant culinary scene nearby!\"\n2026-12-22 20:54:43,774 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 20:54:44,001 [INFO] 📊 Conversatii verificate: 94 | Rezervari cu mesaje NOI: 1\n2026-12-22 20:54:44,033 [INFO] 🧠 Mesaj NOU #30111 (3 lipite) de la Giovanni Gargano (Campineanu22 A): \"Anche locale\nMesaj tradus: Local too | Grazie\nMesaj tradus: Thank you | Le pulizie sono state fatt...\"\n2026-12-22 20:54:44,033 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-22 20:54:44,033 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-22 20:54:44,905 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-22 20:54:45,643 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Gargano (Campineanu22 A)]: \"Hello Giovanni! I am so sorry for your concern about the bed sheets. Thank you for letting me know! I have immediately informed the manager about this, and he will get back to you in the shortest time possible.\"\n2026-12-22 20:54:45,833 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
-  "last_cloud_sync": "2026-12-22 21:04:46",
+  "raw_logs": "2026-12-22 20:34:26,957 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!\n2026-12-22 20:44:31,642 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 20:44:31,849 [INFO] 📊 Conversatii verificate: 94 | Rezervari cu mesaje NOI: 2\n2026-12-22 20:44:31,879 [INFO] 🧠 Mesaj NOU #30104 (1 lipite) de la Andrea Glomazic (Old Town Tonitza 11 B): \"Re: You have a message from Old Town Tonitza 11 B - UrbanNest Bucharest\nHello,\nIs it okay to leave...\"\n2026-12-22 20:44:31,881 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-22 20:44:31,881 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-22 20:44:36,765 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-22 20:44:37,307 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Glomazic (Old Town Tonitza 11 B)]: \"Hello Andrea! 🏙️ As mentioned earlier, for your Booking.com reservation, the local city tax of 20 RON (approx. 4 EUR) can be easily paid online via Bank transfer in EUR, Revolut, Wise, or PayPal. Please let us know which of these online payment methods you prefer, and we will send you the exact details right away! Thank you so much! 😊\"\n2026-12-22 20:44:37,512 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-22 20:44:37,513 [INFO] 🧠 Mesaj NOU #30105 (1 lipite) de la Giovanni Gargano (Campineanu22 A): \"Potresti indicarci un posto per mangiare qui vicino? Grazie\nMesaj tradus: Could you recommend a pla...\"\n2026-12-22 20:44:37,514 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-22 20:44:37,514 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-22 20:44:38,705 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-22 20:44:39,267 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Gargano (Campineanu22 A)]: \"Hello Giovanni! 🍽️ There are plenty of fantastic restaurants and cafes right near University Square and the Old Town, which is just a short walk away from the apartment. Some great local recommendations include Caru' cu Bere (traditional Romanian cuisine), Origo (for amazing coffee), and Stadio - The Restaurant. Enjoy exploring the vibrant culinary scene nearby!\"\n2026-12-22 20:54:43,774 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 20:54:44,001 [INFO] 📊 Conversatii verificate: 94 | Rezervari cu mesaje NOI: 1\n2026-12-22 20:54:44,033 [INFO] 🧠 Mesaj NOU #30111 (3 lipite) de la Giovanni Gargano (Campineanu22 A): \"Anche locale\nMesaj tradus: Local too | Grazie\nMesaj tradus: Thank you | Le pulizie sono state fatt...\"\n2026-12-22 20:54:44,033 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-22 20:54:44,033 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-22 20:54:44,905 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-22 20:54:45,643 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Gargano (Campineanu22 A)]: \"Hello Giovanni! I am so sorry for your concern about the bed sheets. Thank you for letting me know! I have immediately informed the manager about this, and he will get back to you in the shortest time possible.\"\n2026-12-22 20:54:45,833 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-22 21:05:10,261 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 21:05:10,477 [INFO] 📊 Conversatii verificate: 94 | Rezervari cu mesaje NOI: 1\n2026-12-22 21:05:10,511 [INFO] 🧠 Mesaj NOU #30115 (1 lipite) de la Giovanni Gargano (Campineanu22 A): \"Ho lasciato le chiavi nella cassetta. Andiamo a mangiare qualcosa e torniamo presto. Siamo un po' st...\"\n2026-12-22 21:05:10,512 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-22 21:05:10,512 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-22 21:05:15,952 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-22 21:05:16,500 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Gargano (Campineanu22 A)]: \"Hello Giovanni, I completely understand your frustration and I am so sorry for this stressful experience. I have escalated this right away to the manager, and he is checking on it urgently and will get back to you shortly. Thank you for your patience.\"\n2026-12-22 21:05:16,692 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
+  "last_cloud_sync": "2026-12-22 21:15:18",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
