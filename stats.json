@@ -1,5 +1,5 @@
 {
-  "updated_at": "01:18:04",
+  "updated_at": "01:28:16",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 12,
@@ -10,7 +10,7 @@
     "city_tax_month_ron": 2280,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 17,
-    "last_check": "01:18"
+    "last_check": "01:28"
   },
   "core_agents": [
     {
@@ -31,7 +31,7 @@
       "state": "error",
       "worked_today": "2 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "2 mesaje"
+      "metric_value": "3 mesaje"
     },
     {
       "id": "clean",
@@ -70,7 +70,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "16 alerte azi",
+      "worked_today": "17 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -660,18 +660,18 @@
           "time": "10:19",
           "is_today": false,
           "guest": "Vascauteanu Nicoleta",
-          "guest_msg": "Vă trimit un cont, mai este apă în baie. Titular: NICOLETA VASCAUTEANU\nIBAN: RO26RZBR000006001415969...",
+          "guest_msg": "",
           "text": "Dear Vascauteanu, I am terribly sorry for all these severe issues. I have immediately notified our property manager right now about your request and the critical situation, and he is urgently reviewing this matter. He will contact you shortly to assist you directly with the refund and resolution.",
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-18 09:59",
-          "time": "09:59",
+          "date": "20 Dec 2026 08:4",
+          "time": "08:41",
           "is_today": false,
-          "guest": "Vascauteanu Nicoleta",
+          "guest": "nelia boucheboura",
           "guest_msg": "",
-          "text": "Dear Vascauteanu, I am terribly sorry for all these severe inconveniences and for the trouble you experienced with the utilities upon your arrival. I have immediately notified our property manager right now about your request and the critical situation, and he is urgently reviewing this matter. He will contact you shortly to assist you directly.",
-          "source": "Agent AI"
+          "text": "Dear Nelia,\n\n\n🤩 We hope you've been enjoying your stay at Campineanu22 B - UrbanNest Bucharest!  \nTomorrow is your departure day, I wanted to kindly ask about your check-out plans.\n\n\n🧳As our check-out time is at 11 a.m.*, could you please let me know what time you plan to leave the apartment?  This will help us ensure a smooth transition for our cleaning team and any incoming guests. 🛬\n\n\n😃 Thank you for your cooperation. We sincerely hope you've had a wonderful experience with us and would love to welcome you back in the future! \n\n\n😊 If you have a moment, we would greatly appreciate it if you could share your feedback with us, please tell us how you feel about staying in our apartment.\n\n\n🔐 P",
+          "source": "5StarDesk"
         }
       ],
       "mesaje_trimise_azi": 0
@@ -1686,13 +1686,22 @@
       "tasks_today": 0,
       "tasks_total": 0,
       "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
+      "last_action": "A analizat mesajul oaspetelui",
+      "last_time": "01:08",
+      "status": "working",
       "guest": "Stephane Bily Njopgang Passi (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-23 01:18",
+          "time": "01:18",
+          "is_today": true,
+          "guest": "Andrea Glomazic",
+          "guest_msg": "Re: You have a message from Old Town Tonitza 11 B - UrbanNest Bucharest\n\nHello,\nWe already exchange...",
+          "text": "Hello Andrea! 🏙️ Thank you so much for letting us know and for your cooperation with the city tax! We hope you've had a wonderful stay with us at Old Town Tonitza 11 B and we wish you a safe and pleasant journey ahead! 🌟",
+          "source": "Agent AI"
+        },
         {
           "date": "22 Dec 2026 17:0",
           "time": "17:03",
@@ -1818,18 +1827,9 @@
           "guest_msg": "Re: You have a message from Old Town Tonitza 11 B - UrbanNest Bucharest\n\nHello,\nIs it okay to leave...",
           "text": "Hello Andrea! 🏙️ As mentioned earlier, for your Booking.com reservation, the local city tax of 20 RON (approx. 4 EUR) can be easily paid online via Bank transfer in EUR, Revolut, Wise, or PayPal. Please let us know which of these online payment methods you prefer, and we will send you the exact details right away! Thank you so much! 😊",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-22 09:15",
-          "time": "09:15",
-          "is_today": false,
-          "guest": "Andrea Glomazic",
-          "guest_msg": "Re: You have a message from Old Town Tonitza 11 B - UrbanNest Bucharest\n\nHello,\nI checked all inform...",
-          "text": "Hello Andrea!\n\nThank you for letting us know! As previously confirmed by our manager, a check-out at 12:30 is completely fine.\n\nWhen you leave, please remember to place the keys back inside the keybox and scramble the code.\n\nWe hope you had a wonderful stay with us at Old Town Tonitza 11 B and we wish you a safe journey ahead! 🌟",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 0
+      "mesaje_trimise_azi": 1
     },
     {
       "name": "Old Town Victoriei 25",
@@ -2316,6 +2316,27 @@
   },
   "feed": [
     {
+      "time": "01:18",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-23 01:18:15,080 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "01:18",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-23 01:18:14,851 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Glomazic (Old Town Tonitza 11 B)]: \"Hello Andrea!",
+      "type": "success"
+    },
+    {
+      "time": "01:18",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-23 01:18:08,409 [INFO] 📊 Conversatii verificate: 92 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "01:08",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2349,31 +2370,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-23 00:27:44,316 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Magdalena Tihulca (Kogalniceanu 9B)]: \"You're very welco",
       "type": "success"
-    },
-    {
-      "time": "00:27",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-23 00:27:41,327 [INFO] 📊 Conversatii verificate: 92 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "00:17",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-23 00:17:36,580 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "00:17",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-23 00:17:36,292 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Magdalena Tihulca (Kogalniceanu 9B)]: \"Hello Magdalena! ",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-22 23:37:04,682 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-22 23:37:04,683 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-22 23:37:07,309 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-22 23:37:07,879 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Gargano (Campineanu22 A)]: \"Hello Giovanni! Thank you for letting us know, and I am so sorry for the frustration with the kitchen equipment. I have immediately informed the manager about this, and he will get back to you in the shortest time possible.\"\n2026-12-22 23:37:08,076 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-22 23:47:14,699 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 23:47:14,898 [INFO] 📊 Conversatii verificate: 95 | Rezervari cu mesaje NOI: 0\n2026-12-22 23:57:20,340 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-22 23:57:20,566 [INFO] 📊 Conversatii verificate: 95 | Rezervari cu mesaje NOI: 0\n2026-12-23 00:07:25,525 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 00:07:25,731 [INFO] 📊 Conversatii verificate: 91 | Rezervari cu mesaje NOI: 0\n2026-12-23 00:17:31,565 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 00:17:31,788 [INFO] 📊 Conversatii verificate: 92 | Rezervari cu mesaje NOI: 1\n2026-12-23 00:17:31,828 [INFO] 🧠 Mesaj NOU #30135 (1 lipite) de la Magdalena Tihulca (Kogalniceanu 9B): \"buna seara , credeti ca am putea face check in ul mai devreme de ora 3? ajungem in bucuresti pe la 1...\"\n2026-12-23 00:17:31,829 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 00:17:31,829 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 00:17:35,196 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 00:17:36,292 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Magdalena Tihulca (Kogalniceanu 9B)]: \"Hello Magdalena! 👋 Standard check-in starts at 3:00 PM (15:00), but since you will arrive around 10:30 AM, you are welcome to drop off your luggage in the apartment after 11:00 AM once the previous guests check out, on the condition that you place the key back inside the lockbox for our cleaning team. We will also do our best to have the apartment ready for you before 3:00 PM, and we'll notify you as soon as cleaning is finished! Have a safe trip to Bucharest! 🧳✨\"\n2026-12-23 00:17:36,580 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-23 00:27:41,125 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 00:27:41,327 [INFO] 📊 Conversatii verificate: 92 | Rezervari cu mesaje NOI: 1\n2026-12-23 00:27:41,359 [INFO] 🧠 Mesaj NOU #30137 (1 lipite) de la Magdalena Tihulca (Kogalniceanu 9B): \"perfect , mulțumesc frumos!!!\nMesaj tradus: Perfect, thank you so much!!!...\"\n2026-12-23 00:27:41,360 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 00:27:41,360 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 00:27:43,858 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 00:27:44,316 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Magdalena Tihulca (Kogalniceanu 9B)]: \"You're very welcome, Magdalena! Have a wonderful trip to Bucharest, and we look forward to hosting you later today! ✨🧳\"\n2026-12-23 00:37:48,950 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 00:37:49,140 [INFO] 📊 Conversatii verificate: 92 | Rezervari cu mesaje NOI: 0\n2026-12-23 00:47:53,631 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 00:47:53,848 [INFO] 📊 Conversatii verificate: 92 | Rezervari cu mesaje NOI: 0\n2026-12-23 00:57:58,244 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 00:57:58,462 [INFO] 📊 Conversatii verificate: 92 | Rezervari cu mesaje NOI: 0\n2026-12-23 01:08:03,101 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 01:08:03,306 [INFO] 📊 Conversatii verificate: 92 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-23 01:18:04",
+  "raw_logs": "2026-12-23 00:07:25,731 [INFO] 📊 Conversatii verificate: 91 | Rezervari cu mesaje NOI: 0\n2026-12-23 00:17:31,565 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 00:17:31,788 [INFO] 📊 Conversatii verificate: 92 | Rezervari cu mesaje NOI: 1\n2026-12-23 00:17:31,828 [INFO] 🧠 Mesaj NOU #30135 (1 lipite) de la Magdalena Tihulca (Kogalniceanu 9B): \"buna seara , credeti ca am putea face check in ul mai devreme de ora 3? ajungem in bucuresti pe la 1...\"\n2026-12-23 00:17:31,829 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 00:17:31,829 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 00:17:35,196 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 00:17:36,292 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Magdalena Tihulca (Kogalniceanu 9B)]: \"Hello Magdalena! 👋 Standard check-in starts at 3:00 PM (15:00), but since you will arrive around 10:30 AM, you are welcome to drop off your luggage in the apartment after 11:00 AM once the previous guests check out, on the condition that you place the key back inside the lockbox for our cleaning team. We will also do our best to have the apartment ready for you before 3:00 PM, and we'll notify you as soon as cleaning is finished! Have a safe trip to Bucharest! 🧳✨\"\n2026-12-23 00:17:36,580 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-23 00:27:41,125 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 00:27:41,327 [INFO] 📊 Conversatii verificate: 92 | Rezervari cu mesaje NOI: 1\n2026-12-23 00:27:41,359 [INFO] 🧠 Mesaj NOU #30137 (1 lipite) de la Magdalena Tihulca (Kogalniceanu 9B): \"perfect , mulțumesc frumos!!!\nMesaj tradus: Perfect, thank you so much!!!...\"\n2026-12-23 00:27:41,360 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 00:27:41,360 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 00:27:43,858 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 00:27:44,316 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Magdalena Tihulca (Kogalniceanu 9B)]: \"You're very welcome, Magdalena! Have a wonderful trip to Bucharest, and we look forward to hosting you later today! ✨🧳\"\n2026-12-23 00:37:48,950 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 00:37:49,140 [INFO] 📊 Conversatii verificate: 92 | Rezervari cu mesaje NOI: 0\n2026-12-23 00:47:53,631 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 00:47:53,848 [INFO] 📊 Conversatii verificate: 92 | Rezervari cu mesaje NOI: 0\n2026-12-23 00:57:58,244 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 00:57:58,462 [INFO] 📊 Conversatii verificate: 92 | Rezervari cu mesaje NOI: 0\n2026-12-23 01:08:03,101 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 01:08:03,306 [INFO] 📊 Conversatii verificate: 92 | Rezervari cu mesaje NOI: 0\n2026-12-23 01:18:07,998 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 01:18:08,409 [INFO] 📊 Conversatii verificate: 92 | Rezervari cu mesaje NOI: 1\n2026-12-23 01:18:08,450 [INFO] 🧠 Mesaj NOU #30140 (1 lipite) de la Andrea Glomazic (Old Town Tonitza 11 B): \"Re: You have a message from Old Town Tonitza 11 B - UrbanNest Bucharest\nHello,\nWe already exchange...\"\n2026-12-23 01:18:08,452 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 01:18:08,453 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 01:18:14,040 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 01:18:14,851 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrea Glomazic (Old Town Tonitza 11 B)]: \"Hello Andrea! 🏙️ Thank you so much for letting us know and for your cooperation with the city tax! We hope you've had a wonderful stay with us at Old Town Tonitza 11 B and we wish you a safe and pleasant journey ahead! 🌟\"\n2026-12-23 01:18:15,080 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+  "last_cloud_sync": "2026-12-23 01:28:16",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
