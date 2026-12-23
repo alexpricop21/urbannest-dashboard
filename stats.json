@@ -1,8 +1,8 @@
 {
-  "updated_at": "15:39:23",
+  "updated_at": "15:49:29",
   "summary": {
     "apartments_count": 15,
-    "conversations_monitored": 17,
+    "conversations_monitored": 18,
     "time_saved_str": "1h 54m",
     "actions_today": 38,
     "city_tax_today": 0,
@@ -10,7 +10,7 @@
     "city_tax_month_ron": 2280,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 17,
-    "last_check": "15:39"
+    "last_check": "15:49"
   },
   "core_agents": [
     {
@@ -19,7 +19,7 @@
       "role": "Verifică rezervările și mesajele noi din Airbnb & Booking",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "17 discuții azi",
+      "worked_today": "18 discuții azi",
       "metric_label": "Rezervări active azi",
       "metric_value": "14 check-in/out"
     },
@@ -31,7 +31,7 @@
       "state": "error",
       "worked_today": "36 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "37 mesaje"
+      "metric_value": "38 mesaje"
     },
     {
       "id": "clean",
@@ -70,7 +70,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "12 alerte azi",
+      "worked_today": "13 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -1264,12 +1264,21 @@
       "tasks_total": 2,
       "manual_minutes": 6,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "12:17",
+      "last_time": "15:35",
       "status": "working",
       "guest": "Andrei Marius Radu (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-23 15:39",
+          "time": "15:39",
+          "is_today": true,
+          "guest": "Andrei Marius Radu",
+          "guest_msg": "Salut Alex, cum platesc cei 10 lei, taxa de oras?\n Mesaj tradus: Hi Alex, how do I pay the 10 lei ci...",
+          "text": "Hello Andrei! For your reservation on Airbnb, we will send you the payment link directly through the Airbnb platform (Resolution Center) so you can pay easily right inside the Airbnb app. Let me know if you have any questions! 🏙️",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-23 12:17",
           "time": "12:17",
@@ -1395,18 +1404,9 @@
           "guest_msg": "",
           "text": "You're very welcome, Виталий! If you need anything else before your arrival later this evening, just let us know. Have a safe and pleasant trip to Bucharest! 😊",
           "source": "5StarDesk"
-        },
-        {
-          "date": "17 Dec 2026 13:5",
-          "time": "13:54",
-          "is_today": false,
-          "guest": "Виталий Павлов",
-          "guest_msg": "",
-          "text": "Hello Виталий! Thank you for your question. I have immediately informed the manager about this, and he will get back to you in the shortest time possible to confirm!",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 2
+      "mesaje_trimise_azi": 3
     },
     {
       "name": "Campineanu22 B",
@@ -2343,6 +2343,27 @@
   },
   "feed": [
     {
+      "time": "15:39",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-23 15:39:28,889 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "15:39",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-23 15:39:28,655 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrei Marius Radu (Tonitza 11 A with terrace)]: \"Hello ",
+      "type": "success"
+    },
+    {
+      "time": "15:39",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-23 15:39:27,167 [INFO] 📊 Conversatii verificate: 100 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "15:29",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2376,31 +2397,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-23 15:09:02,755 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!",
       "type": "success"
-    },
-    {
-      "time": "15:09",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-23 15:09:02,558 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Metaxia Kirpitzi (Old Town Victoriei 25)]: \"Hello Metaxi",
-      "type": "success"
-    },
-    {
-      "time": "15:08",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-23 15:08:58,826 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Adam Arnan (Kogalniceanu 9C)]: \"Have a safe trip to the ",
-      "type": "success"
-    },
-    {
-      "time": "15:08",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-23 15:08:56,720 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 2",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-23 14:38:40,886 [INFO] 📊 Conversatii verificate: 98 | Rezervari cu mesaje NOI: 0\n2026-12-23 14:48:45,466 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 14:48:45,892 [INFO] 📊 Conversatii verificate: 98 | Rezervari cu mesaje NOI: 0\n2026-12-23 14:58:50,474 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 14:58:50,692 [INFO] 📊 Conversatii verificate: 98 | Rezervari cu mesaje NOI: 0\n2026-12-23 15:08:55,474 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 15:08:56,720 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 2\n2026-12-23 15:08:56,752 [INFO] 🧠 Mesaj NOU #30248 (2 lipite) de la Adam Arnan (Kogalniceanu 9C): \"On my way now | I'm in a taxi...\"\n2026-12-23 15:08:56,753 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 15:08:56,753 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 15:08:58,290 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 15:08:58,826 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Adam Arnan (Kogalniceanu 9C)]: \"Have a safe trip to the apartment, Adam! 🚕 Standard check-in starts at 3:00 PM (15:00) via self check-in, and exact access instructions will be sent to you automatically 1 day before your check-in date. Enjoy your journey!\"\n2026-12-23 15:08:58,829 [INFO] 🧠 Mesaj NOU #30249 (1 lipite) de la Metaxia Kirpitzi (Old Town Victoriei 25): \"From Booking.com: This guest wants to modify their booking. Because of the way this request was sent...\"\n2026-12-23 15:08:58,830 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 15:08:58,831 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 15:09:01,837 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 15:09:02,558 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Metaxia Kirpitzi (Old Town Victoriei 25)]: \"Hello Metaxia! We are so sorry to hear that you are unwell and unable to travel. I have immediately informed the manager about your situation, and he will check the booking details and get back to you as soon as possible. Wishing you a very speedy recovery!\"\n2026-12-23 15:09:02,755 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-23 15:19:07,292 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 15:19:07,645 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 2\n2026-12-23 15:19:07,676 [INFO] 🧠 Mesaj NOU #30254 (1 lipite) de la Adam Arnan (Kogalniceanu 9C): \"Thanks...\"\n2026-12-23 15:19:07,677 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 15:19:07,678 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 15:19:09,044 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 15:19:09,678 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Adam Arnan (Kogalniceanu 9C)]: \"You're very welcome, Adam! Have a wonderful stay, and feel free to reach out if you need anything else. 😊\"\n2026-12-23 15:19:09,681 [INFO] 🧠 Mesaj NOU #30253 (1 lipite) de la Metaxia Kirpitzi (Old Town Victoriei 25): \"Okay then, I’ll keep it until the day of arrival, just in case I get better!...\"\n2026-12-23 15:19:09,682 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 15:19:09,682 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 15:19:10,379 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-23 15:19:10,380 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 3s (încercarea 2/3)...\n2026-12-23 15:19:13,381 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 15:19:15,409 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 15:19:16,971 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Metaxia Kirpitzi (Old Town Victoriei 25)]: \"Hello Metaxia! We completely understand. We are keeping you in our thoughts and hoping you feel much better very soon. Should anything change, please feel free to let us know. Wishing you a speedy recovery!\"\n2026-12-23 15:29:21,512 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 15:29:21,722 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-23 15:39:23",
+  "raw_logs": "2026-12-23 15:08:56,753 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 15:08:58,290 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 15:08:58,826 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Adam Arnan (Kogalniceanu 9C)]: \"Have a safe trip to the apartment, Adam! 🚕 Standard check-in starts at 3:00 PM (15:00) via self check-in, and exact access instructions will be sent to you automatically 1 day before your check-in date. Enjoy your journey!\"\n2026-12-23 15:08:58,829 [INFO] 🧠 Mesaj NOU #30249 (1 lipite) de la Metaxia Kirpitzi (Old Town Victoriei 25): \"From Booking.com: This guest wants to modify their booking. Because of the way this request was sent...\"\n2026-12-23 15:08:58,830 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 15:08:58,831 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 15:09:01,837 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 15:09:02,558 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Metaxia Kirpitzi (Old Town Victoriei 25)]: \"Hello Metaxia! We are so sorry to hear that you are unwell and unable to travel. I have immediately informed the manager about your situation, and he will check the booking details and get back to you as soon as possible. Wishing you a very speedy recovery!\"\n2026-12-23 15:09:02,755 [INFO] 📲 Alerta WhatsApp [URGENTA] trimisa!\n2026-12-23 15:19:07,292 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 15:19:07,645 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 2\n2026-12-23 15:19:07,676 [INFO] 🧠 Mesaj NOU #30254 (1 lipite) de la Adam Arnan (Kogalniceanu 9C): \"Thanks...\"\n2026-12-23 15:19:07,677 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 15:19:07,678 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 15:19:09,044 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 15:19:09,678 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Adam Arnan (Kogalniceanu 9C)]: \"You're very welcome, Adam! Have a wonderful stay, and feel free to reach out if you need anything else. 😊\"\n2026-12-23 15:19:09,681 [INFO] 🧠 Mesaj NOU #30253 (1 lipite) de la Metaxia Kirpitzi (Old Town Victoriei 25): \"Okay then, I’ll keep it until the day of arrival, just in case I get better!...\"\n2026-12-23 15:19:09,682 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 15:19:09,682 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 15:19:10,379 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-23 15:19:10,380 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 3s (încercarea 2/3)...\n2026-12-23 15:19:13,381 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 15:19:15,409 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 15:19:16,971 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Metaxia Kirpitzi (Old Town Victoriei 25)]: \"Hello Metaxia! We completely understand. We are keeping you in our thoughts and hoping you feel much better very soon. Should anything change, please feel free to let us know. Wishing you a speedy recovery!\"\n2026-12-23 15:29:21,512 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 15:29:21,722 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 0\n2026-12-23 15:39:26,937 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 15:39:27,167 [INFO] 📊 Conversatii verificate: 100 | Rezervari cu mesaje NOI: 1\n2026-12-23 15:39:27,202 [INFO] 🧠 Mesaj NOU #30257 (1 lipite) de la Andrei Marius Radu (Tonitza 11 A with terrace): \"Salut Alex, cum platesc cei 10 lei, taxa de oras?\nMesaj tradus: Hi Alex, how do I pay the 10 lei ci...\"\n2026-12-23 15:39:27,203 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 15:39:27,203 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 15:39:28,109 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 15:39:28,655 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andrei Marius Radu (Tonitza 11 A with terrace)]: \"Hello Andrei! For your reservation on Airbnb, we will send you the payment link directly through the Airbnb platform (Resolution Center) so you can pay easily right inside the Airbnb app. Let me know if you have any questions! 🏙️\"\n2026-12-23 15:39:28,889 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+  "last_cloud_sync": "2026-12-23 15:49:29",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
