@@ -1,16 +1,16 @@
 {
-  "updated_at": "21:54:15",
+  "updated_at": "22:04:20",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 25,
-    "time_saved_str": "4h 28m",
-    "actions_today": 84,
+    "time_saved_str": "4h 31m",
+    "actions_today": 85,
     "city_tax_today": 8,
     "city_tax_ron_today": 230,
     "city_tax_month_ron": 2510,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 24,
-    "last_check": "21:54"
+    "last_check": "22:04"
   },
   "core_agents": [
     {
@@ -29,7 +29,7 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "67 răspunsuri azi",
+      "worked_today": "68 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
       "metric_value": "60 mesaje"
     },
@@ -78,11 +78,11 @@
   "apartments": [
     {
       "name": "Old Town Ghica 1",
-      "tasks_today": 21,
-      "tasks_total": 21,
-      "manual_minutes": 63,
+      "tasks_today": 22,
+      "tasks_total": 22,
+      "manual_minutes": 66,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "21:36",
+      "last_time": "21:44",
       "status": "working",
       "guest": "bahareh behnam (Check-in azi)",
       "urgenta_azi": false,
@@ -1674,7 +1674,7 @@
           "time": "13:43",
           "is_today": false,
           "guest": "Angelos Bekris",
-          "guest_msg": "Thank you ! No pressure. We are outside for a walk at the old town...",
+          "guest_msg": "",
           "text": "Enjoy your walk in the Old Town, Angelos! 🏛️✨ We will message you the moment the apartment is fully cleaned and ready for your check-in!",
           "source": "Agent AI"
         },
@@ -2389,6 +2389,13 @@
       "type": "success"
     },
     {
+      "time": "21:54",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-23 21:54:19,285 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
+    {
       "time": "21:44",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -2408,17 +2415,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-23 21:34:06,985 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!",
       "type": "success"
-    },
-    {
-      "time": "21:34",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-23 21:34:06,684 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> bahareh behnam (Old Town Ghica 1)]: \"Hello Bahareh! Than",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-23 21:03:36,157 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 21:03:37,031 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> bahareh behnam (Old Town Ghica 1)]: \"Hello Bahareh! Thank you for checking. Since standard check-out is by 11:00 AM, staying until 22:30 is considered a late check-out into the evening. Because our cleaning team and incoming schedule depend on standard times, I cannot confirm an evening stay right now. I am checking with the property manager and will get back to you shortly!\"\n2026-12-23 21:03:37,260 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-23 21:03:37,260 [INFO] 🧠 Mesaj NOU #30314 (1 lipite) de la Alina Sarb (Old Town Tonitza 11 B): \"Buna seara. Trenul imi ajunge de abea pe la 10 noaptea, e ok daca vin candva pana in 11, sau?\nMesa...\"\n2026-12-23 21:03:37,261 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 21:03:37,261 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 21:03:41,836 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 21:03:42,352 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alina Sarb (Old Town Tonitza 11 B)]: \"Hello Alina! Good evening! 🌙 That is no problem at all. You can check in late after your train arrives, as we provide self check-in so you can access the apartment whenever you get here. All the exact check-in details and access codes will be sent to you automatically one day before your arrival. Have a safe trip, and see you soon! ✨\"\n2026-12-23 21:03:42,357 [INFO] 📲 Alerta WhatsApp [SOSIRE_TARZIE] trimisa!\n2026-12-23 21:13:46,893 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 21:13:47,107 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 1\n2026-12-23 21:13:47,138 [INFO] 🧠 Mesaj NOU #30320 (1 lipite) de la bahareh behnam (Old Town Ghica 1): \"Thank you for checking with the property manager. I completely understand that the standard check-ou...\"\n2026-12-23 21:13:47,138 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 21:13:47,139 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 21:13:48,740 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 21:13:49,295 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> bahareh behnam (Old Town Ghica 1)]: \"Hello Bahareh! Thank you for your kind message and for understanding our standard check-out policy. I have forwarded your request to our property manager to see if any arrangement can be made for this evening, and we will get back to you as soon as possible. Thank you for your patience!\"\n2026-12-23 21:13:49,471 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-23 21:23:54,148 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 21:23:54,350 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 0\n2026-12-23 21:33:58,981 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 21:33:59,204 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 1\n2026-12-23 21:33:59,238 [INFO] 🧠 Mesaj NOU #30326 (2 lipite) de la bahareh behnam (Old Town Ghica 1): \"Thank you for explaining, Alex. I checked Booking.com, but the apartment was fully booked for the fo...\"\n2026-12-23 21:33:59,239 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 21:33:59,239 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 21:34:05,813 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 21:34:06,684 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> bahareh behnam (Old Town Ghica 1)]: \"Hello Bahareh! Thank you for your kind understanding. Unfortunately, because the apartment is fully booked for tonight by incoming guests arriving at 3:00 PM, we truly cannot accommodate a stay until 10:30 PM, as our cleaning and prep schedule must take place in between. Regarding booking an extra night directly, our calendar is managed entirely through Booking.com and is completely blocked for tonight, so we cannot add an extra night outside the platform. We are so glad the luggage storage option is helpful for your evening plans, and we wish you a wonderful and safe journey back home! 🌟\"\n2026-12-23 21:34:06,985 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-23 21:44:12,066 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 21:44:12,264 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 1\n2026-12-23 21:44:12,298 [INFO] 🧠 Mesaj NOU #30328 (1 lipite) de la bahareh behnam (Old Town Ghica 1): \"Thank you for clarifying and for trying to help. I understand the situation. I appreciate your assis...\"\n2026-12-23 21:44:12,298 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 21:44:12,298 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 21:44:13,960 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 21:44:14,477 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> bahareh behnam (Old Town Ghica 1)]: \"Thank you so much, Bahareh! We truly appreciate your understanding and kindness. We wish you a wonderful and Merry Christmas as well, and a safe journey back home! 🌟🎄\"",
-  "last_cloud_sync": "2026-12-23 21:54:15",
+  "raw_logs": "2026-12-23 21:03:37,260 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-23 21:03:37,260 [INFO] 🧠 Mesaj NOU #30314 (1 lipite) de la Alina Sarb (Old Town Tonitza 11 B): \"Buna seara. Trenul imi ajunge de abea pe la 10 noaptea, e ok daca vin candva pana in 11, sau?\nMesa...\"\n2026-12-23 21:03:37,261 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 21:03:37,261 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 21:03:41,836 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 21:03:42,352 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alina Sarb (Old Town Tonitza 11 B)]: \"Hello Alina! Good evening! 🌙 That is no problem at all. You can check in late after your train arrives, as we provide self check-in so you can access the apartment whenever you get here. All the exact check-in details and access codes will be sent to you automatically one day before your arrival. Have a safe trip, and see you soon! ✨\"\n2026-12-23 21:03:42,357 [INFO] 📲 Alerta WhatsApp [SOSIRE_TARZIE] trimisa!\n2026-12-23 21:13:46,893 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 21:13:47,107 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 1\n2026-12-23 21:13:47,138 [INFO] 🧠 Mesaj NOU #30320 (1 lipite) de la bahareh behnam (Old Town Ghica 1): \"Thank you for checking with the property manager. I completely understand that the standard check-ou...\"\n2026-12-23 21:13:47,138 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 21:13:47,139 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 21:13:48,740 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 21:13:49,295 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> bahareh behnam (Old Town Ghica 1)]: \"Hello Bahareh! Thank you for your kind message and for understanding our standard check-out policy. I have forwarded your request to our property manager to see if any arrangement can be made for this evening, and we will get back to you as soon as possible. Thank you for your patience!\"\n2026-12-23 21:13:49,471 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-23 21:23:54,148 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 21:23:54,350 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 0\n2026-12-23 21:33:58,981 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 21:33:59,204 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 1\n2026-12-23 21:33:59,238 [INFO] 🧠 Mesaj NOU #30326 (2 lipite) de la bahareh behnam (Old Town Ghica 1): \"Thank you for explaining, Alex. I checked Booking.com, but the apartment was fully booked for the fo...\"\n2026-12-23 21:33:59,239 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 21:33:59,239 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 21:34:05,813 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 21:34:06,684 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> bahareh behnam (Old Town Ghica 1)]: \"Hello Bahareh! Thank you for your kind understanding. Unfortunately, because the apartment is fully booked for tonight by incoming guests arriving at 3:00 PM, we truly cannot accommodate a stay until 10:30 PM, as our cleaning and prep schedule must take place in between. Regarding booking an extra night directly, our calendar is managed entirely through Booking.com and is completely blocked for tonight, so we cannot add an extra night outside the platform. We are so glad the luggage storage option is helpful for your evening plans, and we wish you a wonderful and safe journey back home! 🌟\"\n2026-12-23 21:34:06,985 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-23 21:44:12,066 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 21:44:12,264 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 1\n2026-12-23 21:44:12,298 [INFO] 🧠 Mesaj NOU #30328 (1 lipite) de la bahareh behnam (Old Town Ghica 1): \"Thank you for clarifying and for trying to help. I understand the situation. I appreciate your assis...\"\n2026-12-23 21:44:12,298 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 21:44:12,298 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 21:44:13,960 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 21:44:14,477 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> bahareh behnam (Old Town Ghica 1)]: \"Thank you so much, Bahareh! We truly appreciate your understanding and kindness. We wish you a wonderful and Merry Christmas as well, and a safe journey back home! 🌟🎄\"\n2026-12-23 21:54:19,067 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 21:54:19,285 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 0",
+  "last_cloud_sync": "2026-12-23 22:04:20",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
