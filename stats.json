@@ -1,16 +1,16 @@
 {
-  "updated_at": "10:35:56",
+  "updated_at": "10:46:03",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 12,
-    "time_saved_str": "51 min",
-    "actions_today": 17,
+    "time_saved_str": "54 min",
+    "actions_today": 18,
     "city_tax_today": 0,
     "city_tax_ron_today": 0,
     "city_tax_month_ron": 2280,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 17,
-    "last_check": "10:35"
+    "last_check": "10:46"
   },
   "core_agents": [
     {
@@ -29,9 +29,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "16 răspunsuri azi",
+      "worked_today": "17 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "14 mesaje"
+      "metric_value": "16 mesaje"
     },
     {
       "id": "clean",
@@ -78,11 +78,11 @@
   "apartments": [
     {
       "name": "Old Town Ghica 1",
-      "tasks_today": 4,
-      "tasks_total": 4,
-      "manual_minutes": 12,
+      "tasks_today": 5,
+      "tasks_total": 5,
+      "manual_minutes": 15,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "10:22",
+      "last_time": "10:32",
       "status": "working",
       "guest": "bahareh behnam (Check-in azi)",
       "urgenta_azi": false,
@@ -105,6 +105,15 @@
           "guest_msg": "",
           "text": "Dear   HUI JU, on Thursday 24 December 2026 is your check-in date and we are looking forward to your stay with us at Old Town Ghica 1 - UrbanNest Bucharest . Please take a minute to go through some simple instructions on how to get into the apartment:\n\n🧳 You can check in at 15:00 (if we haven't agreed to something different before), so you are welcome to arrive at this time or any time after.\n\n🔑 To enter the building please dial 11992 + 📞 green phone button\n\n🏢 The apartment is on the 8th floor and its number is 82. \n\n🔐  The key box access code is 2109 and it is located on the left side of the apartment door, marked with UrbanNest. There you will find the keys to enter the apartment.\n\n📍 The m",
           "source": "5StarDesk"
+        },
+        {
+          "date": "2026-12-23 10:36",
+          "time": "10:36",
+          "is_today": true,
+          "guest": "Livia Melnic",
+          "guest_msg": "Thank you as well! | I transferred the amount for the city tax, hope it arrived...",
+          "text": "Thank you so much, Livia! We've received it. Have a safe and smooth journey back home, and we hope you feel better soon! 😊",
+          "source": "Agent AI"
         },
         {
           "date": "2026-12-23 10:25",
@@ -213,18 +222,9 @@
           "guest_msg": "Preferisco Revolut | Li ho appena mandati, fammi sapere quando arrivano...",
           "text": "Thank you so much, Marika! We have received your payment via Revolut. Have a wonderful and safe journey back home! We would love to welcome you again in the future! 🌟",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-19 23:21",
-          "time": "23:21",
-          "is_today": false,
-          "guest": "Marika De Marco",
-          "guest_msg": "Ciao domani lasciamo l appartamento verso le 8/8:30. Grazie mille per averci accolto è stato un sogg...",
-          "text": "Hello Marika! Thank you so much for your kind words; we are thrilled you had a fantastic stay with us! Regarding the city tax, since your reservation is through Booking.com, you can easily pay by card using one of the following options—please let me know which one you prefer so we can provide the exact details:\n\n- Revolut tag: @alexpricop\n- Wise tag: @alexandrup80 | Link: https://wise.com/pay/me/alexandrup80\n- PayPal: https://www.paypal.me/pricopalexandrumihai\n- Bank transfer (EUR IBAN): RO40REVO0000107967693391 (Holder: Alexandru-Mihai Pricop)\n\nAlso, please remember to leave the keys back inside the lockbox when you depart around 08:30 tomorrow. Have a safe journey back!",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 5
+      "mesaje_trimise_azi": 6
     },
     {
       "name": "Old Town Victoriei 25",
@@ -2316,6 +2316,27 @@
   },
   "feed": [
     {
+      "time": "10:36",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-23 10:36:02,911 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "10:36",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-23 10:36:02,695 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Livia Melnic (Old Town Ghica 1)]: \"Thank you so much, Li",
+      "type": "success"
+    },
+    {
+      "time": "10:36",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-23 10:36:00,606 [INFO] 📊 Conversatii verificate: 95 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "10:25",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -2349,31 +2370,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-23 10:15:45,750 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Livia Melnic (Old Town Ghica 1)]: \"Hello Livia! No probl",
       "type": "success"
-    },
-    {
-      "time": "10:15",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-23 10:15:44,113 [INFO] 📊 Conversatii verificate: 95 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "10:05",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-23 10:05:39,320 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "10:05",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-23 10:05:38,998 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Livia Melnic (Old Town Ghica 1)]: \"Hello Livia! Yes, abs",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-23 09:55:16,761 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 09:55:16,993 [INFO] 📊 Conversatii verificate: 95 | Rezervari cu mesaje NOI: 1\n2026-12-23 09:55:17,066 [INFO] 🧠 Mesaj NOU #30172 (1 lipite) de la christina maria (Old Town Victoriei 25): \"Hello ! We are going to leave the apartment at 10:30...\"\n2026-12-23 09:55:17,068 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 09:55:17,082 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 09:55:19,587 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 09:55:20,121 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> christina maria (Old Town Victoriei 25)]: \"Hello Christina! Thank you for letting us know. Have a safe and pleasant journey back home! Please remember to place the keys back into the lockbox and scramble the code when you leave. We would love to welcome you back again in the future! 🌟\"\n2026-12-23 09:55:20,138 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-23 10:05:31,085 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 10:05:31,360 [INFO] 📊 Conversatii verificate: 95 | Rezervari cu mesaje NOI: 1\n2026-12-23 10:05:31,427 [INFO] 🧠 Mesaj NOU #30174 (1 lipite) de la Livia Melnic (Old Town Ghica 1): \"Good morning, would it be okay to pay the city tax by card?...\"\n2026-12-23 10:05:31,428 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 10:05:31,429 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 10:05:38,207 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 10:05:38,998 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Livia Melnic (Old Town Ghica 1)]: \"Hello Livia! Yes, absolutely! For your Booking.com reservation, you can pay the city tax via Revolut, Wise, or PayPal. Please let us know which option you prefer and we will send you the exact payment details right away. Thank you! 😊\"\n2026-12-23 10:05:39,320 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-23 10:15:43,872 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 10:15:44,113 [INFO] 📊 Conversatii verificate: 95 | Rezervari cu mesaje NOI: 1\n2026-12-23 10:15:44,148 [INFO] 🧠 Mesaj NOU #30182 (2 lipite) de la Livia Melnic (Old Town Ghica 1): \"Via revolut please | Would it be possible to make a transfer via Raiffeisen (ron) or BCR (eur)? My r...\"\n2026-12-23 10:15:44,148 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 10:15:44,149 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 10:15:45,273 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 10:15:45,750 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Livia Melnic (Old Town Ghica 1)]: \"Hello Livia! No problem at all! For your Booking.com reservation, you can transfer the city tax in EUR via our EUR IBAN:\nAccount holder: Alexandru-Mihai Pricop\nEUR IBAN: RO40REVO0000107967693391\nPlease let us know once you have completed the transfer. Thank you so much! 😊\"\n2026-12-23 10:15:45,940 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-23 10:25:50,535 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 10:25:50,771 [INFO] 📊 Conversatii verificate: 95 | Rezervari cu mesaje NOI: 1\n2026-12-23 10:25:50,803 [INFO] 🧠 Mesaj NOU #30186 (2 lipite) de la Livia Melnic (Old Town Ghica 1): \"Ok sorry, now I can pay with revolut | Sorry for the late notice but would you kindly let us check o...\"\n2026-12-23 10:25:50,803 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 10:25:50,804 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 10:25:54,227 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 10:25:55,070 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Livia Melnic (Old Town Ghica 1)]: \"Hello Livia! I'm so sorry to hear that you caught a cold, I hope you feel better soon! Regarding the check-out time, standard check-out is by 11:00 AM because our cleaning team is scheduled to prepare the apartment. I cannot confirm a late check-out right now, so I am checking with our property manager and will get back to you shortly to let you know if it is possible. Also, regarding the city tax, since you are able to use Revolut now, here is our Revolut tag: @alexpricop. Thank you so much!\"\n2026-12-23 10:25:55,275 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!",
-  "last_cloud_sync": "2026-12-23 10:35:56",
+  "raw_logs": "2026-12-23 10:05:31,085 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 10:05:31,360 [INFO] 📊 Conversatii verificate: 95 | Rezervari cu mesaje NOI: 1\n2026-12-23 10:05:31,427 [INFO] 🧠 Mesaj NOU #30174 (1 lipite) de la Livia Melnic (Old Town Ghica 1): \"Good morning, would it be okay to pay the city tax by card?...\"\n2026-12-23 10:05:31,428 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 10:05:31,429 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 10:05:38,207 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 10:05:38,998 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Livia Melnic (Old Town Ghica 1)]: \"Hello Livia! Yes, absolutely! For your Booking.com reservation, you can pay the city tax via Revolut, Wise, or PayPal. Please let us know which option you prefer and we will send you the exact payment details right away. Thank you! 😊\"\n2026-12-23 10:05:39,320 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-23 10:15:43,872 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 10:15:44,113 [INFO] 📊 Conversatii verificate: 95 | Rezervari cu mesaje NOI: 1\n2026-12-23 10:15:44,148 [INFO] 🧠 Mesaj NOU #30182 (2 lipite) de la Livia Melnic (Old Town Ghica 1): \"Via revolut please | Would it be possible to make a transfer via Raiffeisen (ron) or BCR (eur)? My r...\"\n2026-12-23 10:15:44,148 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 10:15:44,149 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 10:15:45,273 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 10:15:45,750 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Livia Melnic (Old Town Ghica 1)]: \"Hello Livia! No problem at all! For your Booking.com reservation, you can transfer the city tax in EUR via our EUR IBAN:\nAccount holder: Alexandru-Mihai Pricop\nEUR IBAN: RO40REVO0000107967693391\nPlease let us know once you have completed the transfer. Thank you so much! 😊\"\n2026-12-23 10:15:45,940 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-23 10:25:50,535 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 10:25:50,771 [INFO] 📊 Conversatii verificate: 95 | Rezervari cu mesaje NOI: 1\n2026-12-23 10:25:50,803 [INFO] 🧠 Mesaj NOU #30186 (2 lipite) de la Livia Melnic (Old Town Ghica 1): \"Ok sorry, now I can pay with revolut | Sorry for the late notice but would you kindly let us check o...\"\n2026-12-23 10:25:50,803 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 10:25:50,804 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 10:25:54,227 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 10:25:55,070 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Livia Melnic (Old Town Ghica 1)]: \"Hello Livia! I'm so sorry to hear that you caught a cold, I hope you feel better soon! Regarding the check-out time, standard check-out is by 11:00 AM because our cleaning team is scheduled to prepare the apartment. I cannot confirm a late check-out right now, so I am checking with our property manager and will get back to you shortly to let you know if it is possible. Also, regarding the city tax, since you are able to use Revolut now, here is our Revolut tag: @alexpricop. Thank you so much!\"\n2026-12-23 10:25:55,275 [INFO] 📲 Alerta WhatsApp [LATE_CHECKOUT_CERERE] trimisa!\n2026-12-23 10:36:00,013 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-23 10:36:00,606 [INFO] 📊 Conversatii verificate: 95 | Rezervari cu mesaje NOI: 1\n2026-12-23 10:36:00,639 [INFO] 🧠 Mesaj NOU #30191 (2 lipite) de la Livia Melnic (Old Town Ghica 1): \"Thank you as well! | I transferred the amount for the city tax, hope it arrived...\"\n2026-12-23 10:36:00,640 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-23 10:36:00,640 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-23 10:36:01,771 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-23 10:36:02,695 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Livia Melnic (Old Town Ghica 1)]: \"Thank you so much, Livia! We've received it. Have a safe and smooth journey back home, and we hope you feel better soon! 😊\"\n2026-12-23 10:36:02,911 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
+  "last_cloud_sync": "2026-12-23 10:46:03",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
