@@ -1,16 +1,16 @@
 {
-  "updated_at": "10:51:15",
+  "updated_at": "11:01:26",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 21,
-    "time_saved_str": "45 min",
-    "actions_today": 15,
+    "time_saved_str": "54 min",
+    "actions_today": 18,
     "city_tax_today": 0,
     "city_tax_ron_today": 0,
     "city_tax_month_ron": 2510,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 24,
-    "last_check": "10:51"
+    "last_check": "11:01"
   },
   "core_agents": [
     {
@@ -29,9 +29,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "13 răspunsuri azi",
+      "worked_today": "15 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "13 mesaje"
+      "metric_value": "14 mesaje"
     },
     {
       "id": "clean",
@@ -39,7 +39,7 @@
       "role": "Actualizează Google Sheets și anunță echipa la check-out / bagaje",
       "status": "Activ (Sync 15m)",
       "state": "working",
-      "worked_today": "2 update-uri azi",
+      "worked_today": "3 update-uri azi",
       "metric_label": "Google Sheets",
       "metric_value": "Live Dark UI"
     },
@@ -78,11 +78,11 @@
   "apartments": [
     {
       "name": "Old Town Ghica 1",
-      "tasks_today": 4,
-      "tasks_total": 4,
-      "manual_minutes": 12,
-      "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "10:37",
+      "tasks_today": 6,
+      "tasks_total": 6,
+      "manual_minutes": 18,
+      "last_action": "Check-out înregistrat la ora 10:51 + Sync Tabel",
+      "last_time": "10:51",
       "status": "working",
       "guest": "Yoana Gonzalez Villaverde (Check-in azi)",
       "urgenta_azi": false,
@@ -114,6 +114,15 @@
           "guest_msg": "",
           "text": "Request approved",
           "source": "5StarDesk"
+        },
+        {
+          "date": "2026-12-24 10:51",
+          "time": "10:51",
+          "is_today": true,
+          "guest": "bahareh behnam",
+          "guest_msg": "I've just checked out and placed the key back inside the lockbox, as requested. Thank you so much fo...",
+          "text": "Thank you so much for your kind words, Bahareh! We are so glad you enjoyed your stay with us. Thank you for leaving the key back in the lockbox. We wish you a wonderful and Merry Christmas, and a safe journey back home! 🎄🌟",
+          "source": "Agent AI"
         },
         {
           "date": "2026-12-24 10:41",
@@ -213,18 +222,159 @@
           "guest_msg": "",
           "text": "Dear   Bahareh, on Wednesday 23 December 2026 is your check-in date and we are looking forward to your stay with us at Old Town Ghica 1 - UrbanNest Bucharest . Please take a minute to go through some simple instructions on how to get into the apartment:\n\n🧳 You can check in at 15:00 (if we haven't agreed to something different before), so you are welcome to arrive at this time or any time after.\n\n🔑 To enter the building please dial 11992 + 📞 green phone button\n\n🏢 The apartment is on the 8th floor and its number is 82. \n\n🔐  The key box access code is 2109 and it is located on the left side of the apartment door, marked with UrbanNest. There you will find the keys to enter the apartment.\n\n📍 The",
           "source": "5StarDesk"
-        },
-        {
-          "date": "22 Dec 2026 07:2",
-          "time": "07:24",
-          "is_today": false,
-          "guest": "Cristina Lopez Saiz",
-          "guest_msg": "",
-          "text": "Good morning, thank you for the payment, it is confirmed",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 5
+      "mesaje_trimise_azi": 6
+    },
+    {
+      "name": "Campineanu22 B",
+      "tasks_today": 3,
+      "tasks_total": 3,
+      "manual_minutes": 9,
+      "last_action": "A trimis răspuns automat oaspetelui",
+      "last_time": "10:41",
+      "status": "working",
+      "guest": "Montoya Guillermo (Check-in azi)",
+      "urgenta_azi": false,
+      "urgente_mesaje": [],
+      "mesaje_trimise": [
+        {
+          "date": "24 Dec 2026 08:1",
+          "time": "08:12",
+          "is_today": true,
+          "guest": "Montoya Guillermo",
+          "guest_msg": "",
+          "text": "Dear Montoya, on Thursday 24 December 2026\n is your check-in date and we are looking forward to your stay with us at Campineanu22 B - UrbanNest Bucharest. Please take a minute to go through some simple instructions on how to get into the apartment:\n\n\n🧳 You can check-in at 15:00 (if we haven't agreed to something different before), so you are welcome to arrive at this time or any time after.\n\n\n🔑 To enter the building please use the blue tag attached to the keys.\n\n\n🏢 The apartment is on the 2nd floor and its number is 11. \n\n\n🔐  The key box access code is 2111 and it is located on the right side of the building entrance door, marked with B letter and \"UrbanNest\". There you will find the keys to",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "2026-12-24 10:41",
+          "time": "10:41",
+          "is_today": true,
+          "guest": "Maria Popescu",
+          "guest_msg": "Hello! We have checked out. Thank you so much for everything!\n\nI wanted to ask if I can pay via the ...",
+          "text": "Hello Maria! Thank you so much for staying with us at UrbanNest Bucharest! We are so glad you enjoyed your stay. Yes, absolutely! You can use the same Revolut tag (@alexpricop) to cover the coffee. Thank you once again, and we hope to welcome you back soon! 😊",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-24 09:40",
+          "time": "09:40",
+          "is_today": true,
+          "guest": "Montoya Guillermo",
+          "guest_msg": "Thank you for the information. If, by any chance, the apartment becomes available before 3:00 PM, I ...",
+          "text": "Hello Montoya! 🌟 Thank you for your message. Standard check-in starts at 3:00 PM (15:00), but we have noted your preference. We are checking with our cleaning team and will do our best to have the apartment ready for you ahead of schedule, and we will notify you as soon as it is ready! Have a wonderful trip to Bucharest!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "23 Dec 2026 08:5",
+          "time": "08:53",
+          "is_today": false,
+          "guest": "Maria Popescu",
+          "guest_msg": "",
+          "text": "Dear Maria,\n\n\n🤩 We hope you've been enjoying your stay at Campineanu22 B - UrbanNest Bucharest!  \nTomorrow is your departure day, I wanted to kindly ask about your check-out plans.\n\n\n🧳As our check-out time is at 11 a.m.*, could you please let me know what time you plan to leave the apartment?  This will help us ensure a smooth transition for our cleaning team and any incoming guests. 🛬\n\n\n😃 Thank you for your cooperation. We sincerely hope you've had a wonderful experience with us and would love to welcome you back in the future! \n\n\n😊 If you have a moment, we would greatly appreciate it if you could share your feedback with us, please tell us how you feel about staying in our apartment.\n\n\n🔐 P",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "22 Dec 2026 21:4",
+          "time": "21:49",
+          "is_today": false,
+          "guest": "Montoya Guillermo",
+          "guest_msg": "",
+          "text": "🔖 Dear Montoya, we're glad that you chose to stay with us!  \n\n\n📑 Prior to your arrival we will provide you with a more detailed Welcome Guide, where you can find more informations about the apartment and the city. \n\n\n🔐 We have self check-in at the apartment, so you can arrive at any time after check-in hour 15:00.\n\n\n🗽 As the new city regulation requires, you have to pay 10 RON/ person/ night. The total amount for your stay  has to be paid directly in AirBNB and you pay by card - we will send you a request for it. Cash is accepted too but not preferred 😊",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "22 Dec 2026 17:0",
+          "time": "17:03",
+          "is_today": false,
+          "guest": "Maria Popescu",
+          "guest_msg": "",
+          "text": "Hello! As a quick note, Bucharest has a mandatory local city tax of 10 RON per adult per night. For your stay (2 adults × 2 nights), the total is 40 RON (approx. 8 EUR). You can pay via Bank transfer in EUR, Revolut, Wise, or PayPal — please let us know which option you prefer and we will send you the exact payment details right away. Thank you!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "22 Dec 2026 08:0",
+          "time": "08:03",
+          "is_today": false,
+          "guest": "Maria Popescu",
+          "guest_msg": "",
+          "text": "Dear Maria, on Tuesday 22 December 2026\n is your check-in date and we are looking forward to your stay with us at Campineanu22 B - UrbanNest Bucharest. Please take a minute to go through some simple instructions on how to get into the apartment:\n\n\n🧳 You can check-in at 15:00 (if we haven't agreed to something different before), so you are welcome to arrive at this time or any time after.\n\n\n🔑 To enter the building please use the blue tag attached to the keys.\n\n\n🏢 The apartment is on the 2nd floor and its number is 11. \n\n\n🔐  The key box access code is 2111 and it is located on the right side of the building entrance door, marked with B letter and \"UrbanNest\". There you will find the keys to en",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "21 Dec 2026 17:0",
+          "time": "17:07",
+          "is_today": false,
+          "guest": "Nilaksha saranga",
+          "guest_msg": "",
+          "text": "Hello! As a quick note, Bucharest has a mandatory local city tax of 10 RON per adult per night. For your stay (2 adults × 1 night), the total is 20 RON (approx. 4 EUR). You can pay via Bank transfer in EUR, Revolut, Wise, or PayPal — please let us know which option you prefer and we will send you the exact payment details right away. Thank you!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "21 Dec 2026 08:4",
+          "time": "08:42",
+          "is_today": false,
+          "guest": "Nilaksha saranga",
+          "guest_msg": "",
+          "text": "Dear Nilaksha,\n\n\n🤩 We hope you've been enjoying your stay at Campineanu22 B - UrbanNest Bucharest!  \nTomorrow is your departure day, I wanted to kindly ask about your check-out plans.\n\n\n🧳As our check-out time is at 11 a.m.*, could you please let me know what time you plan to leave the apartment?  This will help us ensure a smooth transition for our cleaning team and any incoming guests. 🛬\n\n\n😃 Thank you for your cooperation. We sincerely hope you've had a wonderful experience with us and would love to welcome you back in the future! \n\n\n😊 If you have a moment, we would greatly appreciate it if you could share your feedback with us, please tell us how you feel about staying in our apartment.\n\n\n",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "21 Dec 2026 08:2",
+          "time": "08:21",
+          "is_today": false,
+          "guest": "Nilaksha saranga",
+          "guest_msg": "",
+          "text": "Dear Nilaksha, on Monday 21 December 2026\n is your check-in date and we are looking forward to your stay with us at Campineanu22 B - UrbanNest Bucharest. Please take a minute to go through some simple instructions on how to get into the apartment:\n\n\n🧳 You can check-in at 15:00 (if we haven't agreed to something different before), so you are welcome to arrive at this time or any time after.\n\n\n🔑 To enter the building please use the blue tag attached to the keys.\n\n\n🏢 The apartment is on the 2nd floor and its number is 11. \n\n\n🔐  The key box access code is 2111 and it is located on the right side of the building entrance door, marked with B letter and \"UrbanNest\". There you will find the keys to ",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "2026-12-22 21:45",
+          "time": "21:45",
+          "is_today": false,
+          "guest": "Maria Popescu",
+          "guest_msg": "Done! Please let me know once you receive it.😊...",
+          "text": "Thank you so much, Maria! We've received your transfer. Have a wonderful stay with us at UrbanNest Bucharest! 😊",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-22 21:45",
+          "time": "21:45",
+          "is_today": false,
+          "guest": "Montoya Guillermo",
+          "guest_msg": "Hello, good afternoon!\n\nI have just made a reservation for December 24th. I would like to ask for in...",
+          "text": "Hello Montoya! 🌟 Thank you so much for your reservation! Regarding your access instructions, they will be sent to you automatically via a dedicated message 1 day before your arrival (on December 23rd).\n\nAs for dropping off your luggage at 07:00 AM, unfortunately, since our standard check-in starts at 3:00 PM (15:00) and the previous guests will only check out at 11:00 AM, we cannot accommodate an early drop-off at 7:00 AM as the apartment will still be occupied. However, you are very welcome to drop off your luggage inside the apartment on your check-in day after 11:00 AM, as long as you place the key back in the lockbox for our cleaning team!\n\nLet me know if you have any other questions. Ha",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-22 21:15",
+          "time": "21:15",
+          "is_today": false,
+          "guest": "Maria Popescu",
+          "guest_msg": "I’d prefer to pay via Revolut, if it ok...",
+          "text": "That's perfect, Maria! You can easily pay the city tax via Revolut using the following tag: @alexpricop. Thank you very much, and please let us know once you've completed the transfer. Have a wonderful evening! 😊",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-22 07:34",
+          "time": "07:34",
+          "is_today": false,
+          "guest": "Maria Popescu",
+          "guest_msg": "Thank you !...",
+          "text": "You're very welcome, Maria! If you need anything else before your arrival, please don't hesitate to ask. Have a wonderful day! 😊",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-21 17:14",
+          "time": "17:14",
+          "is_today": false,
+          "guest": "Nilaksha saranga",
+          "guest_msg": "bank transfer...",
+          "text": "Dear Nilaksha, thank you for letting us know! For your Booking.com reservation, you can pay the tourist tax via bank transfer using the EUR account details below:\n\n• Bank account (EUR IBAN): RO40REVO0000107967693391 (Account holder: Alexandru-Mihai Pricop)\n\nPlease let us know once you have completed the transfer. Thank you very much!",
+          "source": "Agent AI"
+        }
+      ],
+      "mesaje_trimise_azi": 3
     },
     {
       "name": "Old Town Victoriei 25",
@@ -375,156 +525,6 @@
         }
       ],
       "mesaje_trimise_azi": 2
-    },
-    {
-      "name": "Campineanu22 B",
-      "tasks_today": 2,
-      "tasks_total": 2,
-      "manual_minutes": 6,
-      "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "10:39",
-      "status": "working",
-      "guest": "Montoya Guillermo (Check-in azi)",
-      "urgenta_azi": false,
-      "urgente_mesaje": [],
-      "mesaje_trimise": [
-        {
-          "date": "24 Dec 2026 08:1",
-          "time": "08:12",
-          "is_today": true,
-          "guest": "Montoya Guillermo",
-          "guest_msg": "",
-          "text": "Dear Montoya, on Thursday 24 December 2026\n is your check-in date and we are looking forward to your stay with us at Campineanu22 B - UrbanNest Bucharest. Please take a minute to go through some simple instructions on how to get into the apartment:\n\n\n🧳 You can check-in at 15:00 (if we haven't agreed to something different before), so you are welcome to arrive at this time or any time after.\n\n\n🔑 To enter the building please use the blue tag attached to the keys.\n\n\n🏢 The apartment is on the 2nd floor and its number is 11. \n\n\n🔐  The key box access code is 2111 and it is located on the right side of the building entrance door, marked with B letter and \"UrbanNest\". There you will find the keys to",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "2026-12-24 10:41",
-          "time": "10:41",
-          "is_today": true,
-          "guest": "Maria Popescu",
-          "guest_msg": "Hello! We have checked out. Thank you so much for everything!\n\nI wanted to ask if I can pay via the ...",
-          "text": "Hello Maria! Thank you so much for staying with us at UrbanNest Bucharest! We are so glad you enjoyed your stay. Yes, absolutely! You can use the same Revolut tag (@alexpricop) to cover the coffee. Thank you once again, and we hope to welcome you back soon! 😊",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-24 09:40",
-          "time": "09:40",
-          "is_today": true,
-          "guest": "Montoya Guillermo",
-          "guest_msg": "Thank you for the information. If, by any chance, the apartment becomes available before 3:00 PM, I ...",
-          "text": "Hello Montoya! 🌟 Thank you for your message. Standard check-in starts at 3:00 PM (15:00), but we have noted your preference. We are checking with our cleaning team and will do our best to have the apartment ready for you ahead of schedule, and we will notify you as soon as it is ready! Have a wonderful trip to Bucharest!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "23 Dec 2026 08:5",
-          "time": "08:53",
-          "is_today": false,
-          "guest": "Maria Popescu",
-          "guest_msg": "",
-          "text": "Dear Maria,\n\n\n🤩 We hope you've been enjoying your stay at Campineanu22 B - UrbanNest Bucharest!  \nTomorrow is your departure day, I wanted to kindly ask about your check-out plans.\n\n\n🧳As our check-out time is at 11 a.m.*, could you please let me know what time you plan to leave the apartment?  This will help us ensure a smooth transition for our cleaning team and any incoming guests. 🛬\n\n\n😃 Thank you for your cooperation. We sincerely hope you've had a wonderful experience with us and would love to welcome you back in the future! \n\n\n😊 If you have a moment, we would greatly appreciate it if you could share your feedback with us, please tell us how you feel about staying in our apartment.\n\n\n🔐 P",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "22 Dec 2026 21:4",
-          "time": "21:49",
-          "is_today": false,
-          "guest": "Montoya Guillermo",
-          "guest_msg": "",
-          "text": "🔖 Dear Montoya, we're glad that you chose to stay with us!  \n\n\n📑 Prior to your arrival we will provide you with a more detailed Welcome Guide, where you can find more informations about the apartment and the city. \n\n\n🔐 We have self check-in at the apartment, so you can arrive at any time after check-in hour 15:00.\n\n\n🗽 As the new city regulation requires, you have to pay 10 RON/ person/ night. The total amount for your stay  has to be paid directly in AirBNB and you pay by card - we will send you a request for it. Cash is accepted too but not preferred 😊",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "22 Dec 2026 17:0",
-          "time": "17:03",
-          "is_today": false,
-          "guest": "Maria Popescu",
-          "guest_msg": "",
-          "text": "Hello! As a quick note, Bucharest has a mandatory local city tax of 10 RON per adult per night. For your stay (2 adults × 2 nights), the total is 40 RON (approx. 8 EUR). You can pay via Bank transfer in EUR, Revolut, Wise, or PayPal — please let us know which option you prefer and we will send you the exact payment details right away. Thank you!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "22 Dec 2026 08:0",
-          "time": "08:03",
-          "is_today": false,
-          "guest": "Maria Popescu",
-          "guest_msg": "",
-          "text": "Dear Maria, on Tuesday 22 December 2026\n is your check-in date and we are looking forward to your stay with us at Campineanu22 B - UrbanNest Bucharest. Please take a minute to go through some simple instructions on how to get into the apartment:\n\n\n🧳 You can check-in at 15:00 (if we haven't agreed to something different before), so you are welcome to arrive at this time or any time after.\n\n\n🔑 To enter the building please use the blue tag attached to the keys.\n\n\n🏢 The apartment is on the 2nd floor and its number is 11. \n\n\n🔐  The key box access code is 2111 and it is located on the right side of the building entrance door, marked with B letter and \"UrbanNest\". There you will find the keys to en",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "21 Dec 2026 17:0",
-          "time": "17:07",
-          "is_today": false,
-          "guest": "Nilaksha saranga",
-          "guest_msg": "",
-          "text": "Hello! As a quick note, Bucharest has a mandatory local city tax of 10 RON per adult per night. For your stay (2 adults × 1 night), the total is 20 RON (approx. 4 EUR). You can pay via Bank transfer in EUR, Revolut, Wise, or PayPal — please let us know which option you prefer and we will send you the exact payment details right away. Thank you!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "21 Dec 2026 08:4",
-          "time": "08:42",
-          "is_today": false,
-          "guest": "Nilaksha saranga",
-          "guest_msg": "",
-          "text": "Dear Nilaksha,\n\n\n🤩 We hope you've been enjoying your stay at Campineanu22 B - UrbanNest Bucharest!  \nTomorrow is your departure day, I wanted to kindly ask about your check-out plans.\n\n\n🧳As our check-out time is at 11 a.m.*, could you please let me know what time you plan to leave the apartment?  This will help us ensure a smooth transition for our cleaning team and any incoming guests. 🛬\n\n\n😃 Thank you for your cooperation. We sincerely hope you've had a wonderful experience with us and would love to welcome you back in the future! \n\n\n😊 If you have a moment, we would greatly appreciate it if you could share your feedback with us, please tell us how you feel about staying in our apartment.\n\n\n",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "21 Dec 2026 08:2",
-          "time": "08:21",
-          "is_today": false,
-          "guest": "Nilaksha saranga",
-          "guest_msg": "",
-          "text": "Dear Nilaksha, on Monday 21 December 2026\n is your check-in date and we are looking forward to your stay with us at Campineanu22 B - UrbanNest Bucharest. Please take a minute to go through some simple instructions on how to get into the apartment:\n\n\n🧳 You can check-in at 15:00 (if we haven't agreed to something different before), so you are welcome to arrive at this time or any time after.\n\n\n🔑 To enter the building please use the blue tag attached to the keys.\n\n\n🏢 The apartment is on the 2nd floor and its number is 11. \n\n\n🔐  The key box access code is 2111 and it is located on the right side of the building entrance door, marked with B letter and \"UrbanNest\". There you will find the keys to ",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "2026-12-22 21:45",
-          "time": "21:45",
-          "is_today": false,
-          "guest": "Maria Popescu",
-          "guest_msg": "Done! Please let me know once you receive it.😊...",
-          "text": "Thank you so much, Maria! We've received your transfer. Have a wonderful stay with us at UrbanNest Bucharest! 😊",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-22 21:45",
-          "time": "21:45",
-          "is_today": false,
-          "guest": "Montoya Guillermo",
-          "guest_msg": "Hello, good afternoon!\n\nI have just made a reservation for December 24th. I would like to ask for in...",
-          "text": "Hello Montoya! 🌟 Thank you so much for your reservation! Regarding your access instructions, they will be sent to you automatically via a dedicated message 1 day before your arrival (on December 23rd).\n\nAs for dropping off your luggage at 07:00 AM, unfortunately, since our standard check-in starts at 3:00 PM (15:00) and the previous guests will only check out at 11:00 AM, we cannot accommodate an early drop-off at 7:00 AM as the apartment will still be occupied. However, you are very welcome to drop off your luggage inside the apartment on your check-in day after 11:00 AM, as long as you place the key back in the lockbox for our cleaning team!\n\nLet me know if you have any other questions. Ha",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-22 21:15",
-          "time": "21:15",
-          "is_today": false,
-          "guest": "Maria Popescu",
-          "guest_msg": "I’d prefer to pay via Revolut, if it ok...",
-          "text": "That's perfect, Maria! You can easily pay the city tax via Revolut using the following tag: @alexpricop. Thank you very much, and please let us know once you've completed the transfer. Have a wonderful evening! 😊",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-22 07:34",
-          "time": "07:34",
-          "is_today": false,
-          "guest": "Maria Popescu",
-          "guest_msg": "Thank you !...",
-          "text": "You're very welcome, Maria! If you need anything else before your arrival, please don't hesitate to ask. Have a wonderful day! 😊",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-21 17:14",
-          "time": "17:14",
-          "is_today": false,
-          "guest": "Nilaksha saranga",
-          "guest_msg": "bank transfer...",
-          "text": "Dear Nilaksha, thank you for letting us know! For your Booking.com reservation, you can pay the tourist tax via bank transfer using the EUR account details below:\n\n• Bank account (EUR IBAN): RO40REVO0000107967693391 (Account holder: Alexandru-Mihai Pricop)\n\nPlease let us know once you have completed the transfer. Thank you very much!",
-          "source": "Agent AI"
-        }
-      ],
-      "mesaje_trimise_azi": 3
     },
     {
       "name": "Magheru 29C 2BR",
@@ -2343,6 +2343,27 @@
   },
   "feed": [
     {
+      "time": "10:51",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-24 10:51:25,322 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "10:51",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-24 10:51:25,023 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> bahareh behnam (Old Town Ghica 1)]: \"Thank you so much f",
+      "type": "success"
+    },
+    {
+      "time": "10:51",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-24 10:51:19,150 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "10:41",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -2376,31 +2397,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-24 10:41:02,818 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 2",
       "type": "info"
-    },
-    {
-      "time": "10:30",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-24 10:30:57,577 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "10:20",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-24 10:20:52,807 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "10:10",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-24 10:10:47,920 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-24 10:00:35,630 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 10:00:38,739 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 10:00:39,172 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> christina maria (Old Town Victoriei 25)]: \"Good morning Christina! Thank you so much for letting us know and for leaving the apartment in such good order. We hope you had a wonderful stay with us at Old Town - Victoriei 25, and we would love to welcome you back anytime! Have a safe and pleasant journey back home! 🌟\"\n2026-12-24 10:00:39,363 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-24 10:10:44,013 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 10:10:44,218 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 2\n2026-12-24 10:10:44,252 [INFO] 🧠 Mesaj NOU #30382 (1 lipite) de la christina maria (Old Town Victoriei 25): \"we also left the keys in the box...\"\n2026-12-24 10:10:44,252 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 10:10:44,253 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 10:10:45,208 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 10:10:46,029 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> christina maria (Old Town Victoriei 25)]: \"Thank you for letting us know, Christina! We hope you had a fantastic stay at Old Town - Victoriei 25 and a safe journey back home. We'd love to welcome you back anytime! 🌟\"\n2026-12-24 10:10:46,031 [INFO] 🧠 Mesaj NOU #30381 (1 lipite) de la Virginia-Mihaela Bruma (Magheru 29A -2BR): \"Bună ziua! Vă mulțumim de informații! Mâine vom sosi de la 13 în București, este posibil pentru chec...\"\n2026-12-24 10:10:46,031 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 10:10:46,032 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 10:10:47,098 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 10:10:47,915 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Virginia-Mihaela Bruma (Magheru 29A -2BR)]: \"Hello Virginia-mihaela! 👋 Thank you for letting us know your travel plans. Standard check-in starts at 3:00 PM, and we cannot guarantee an early check-in right now as it depends on our cleaning team's schedule. However, we are checking with them and will do our best to have the apartment ready for you before 3:00 PM, and we will notify you as soon as it is ready! Also, if you arrive around 1:00 PM, you are welcome to drop off your luggage in the apartment after 11:00 AM once the previous guests leave, on the condition that you place the key back in the lockbox for our cleaning team. Safe travels and see you tomorrow! 🧳✨\"\n2026-12-24 10:10:47,920 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-24 10:20:52,589 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 10:20:52,807 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 0\n2026-12-24 10:30:57,360 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 10:30:57,577 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 0\n2026-12-24 10:41:02,605 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 10:41:02,818 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 2\n2026-12-24 10:41:02,855 [INFO] 🧠 Mesaj NOU #30387 (1 lipite) de la Maria Popescu (Campineanu22 B): \"Hello! We have checked out. Thank you so much for everything!\nI wanted to ask if I can pay via the ...\"\n2026-12-24 10:41:02,856 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 10:41:02,857 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 10:41:07,815 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 10:41:08,283 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Maria Popescu (Campineanu22 B)]: \"Hello Maria! Thank you so much for staying with us at UrbanNest Bucharest! We are so glad you enjoyed your stay. Yes, absolutely! You can use the same Revolut tag (@alexpricop) to cover the coffee. Thank you once again, and we hope to welcome you back soon! 😊\"\n2026-12-24 10:41:08,493 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-24 10:41:08,494 [INFO] 🧠 Mesaj NOU #30386 (1 lipite) de la bahareh behnam (Old Town Ghica 1): \"Should I leave the key in the box for checkout?...\"\n2026-12-24 10:41:08,495 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 10:41:08,495 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 10:41:13,721 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 10:41:14,232 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> bahareh behnam (Old Town Ghica 1)]: \"Yes, exactly! When you check out, please place the key back inside the lockbox and scramble the code. Thank you so much for staying with us, Bahareh, and we wish you a very Merry Christmas and a safe journey back home! 🎄🌟\"",
-  "last_cloud_sync": "2026-12-24 10:51:15",
+  "raw_logs": "2026-12-24 10:10:44,253 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 10:10:45,208 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 10:10:46,029 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> christina maria (Old Town Victoriei 25)]: \"Thank you for letting us know, Christina! We hope you had a fantastic stay at Old Town - Victoriei 25 and a safe journey back home. We'd love to welcome you back anytime! 🌟\"\n2026-12-24 10:10:46,031 [INFO] 🧠 Mesaj NOU #30381 (1 lipite) de la Virginia-Mihaela Bruma (Magheru 29A -2BR): \"Bună ziua! Vă mulțumim de informații! Mâine vom sosi de la 13 în București, este posibil pentru chec...\"\n2026-12-24 10:10:46,031 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 10:10:46,032 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 10:10:47,098 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 10:10:47,915 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Virginia-Mihaela Bruma (Magheru 29A -2BR)]: \"Hello Virginia-mihaela! 👋 Thank you for letting us know your travel plans. Standard check-in starts at 3:00 PM, and we cannot guarantee an early check-in right now as it depends on our cleaning team's schedule. However, we are checking with them and will do our best to have the apartment ready for you before 3:00 PM, and we will notify you as soon as it is ready! Also, if you arrive around 1:00 PM, you are welcome to drop off your luggage in the apartment after 11:00 AM once the previous guests leave, on the condition that you place the key back in the lockbox for our cleaning team. Safe travels and see you tomorrow! 🧳✨\"\n2026-12-24 10:10:47,920 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-24 10:20:52,589 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 10:20:52,807 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 0\n2026-12-24 10:30:57,360 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 10:30:57,577 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 0\n2026-12-24 10:41:02,605 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 10:41:02,818 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 2\n2026-12-24 10:41:02,855 [INFO] 🧠 Mesaj NOU #30387 (1 lipite) de la Maria Popescu (Campineanu22 B): \"Hello! We have checked out. Thank you so much for everything!\nI wanted to ask if I can pay via the ...\"\n2026-12-24 10:41:02,856 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 10:41:02,857 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 10:41:07,815 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 10:41:08,283 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Maria Popescu (Campineanu22 B)]: \"Hello Maria! Thank you so much for staying with us at UrbanNest Bucharest! We are so glad you enjoyed your stay. Yes, absolutely! You can use the same Revolut tag (@alexpricop) to cover the coffee. Thank you once again, and we hope to welcome you back soon! 😊\"\n2026-12-24 10:41:08,493 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-24 10:41:08,494 [INFO] 🧠 Mesaj NOU #30386 (1 lipite) de la bahareh behnam (Old Town Ghica 1): \"Should I leave the key in the box for checkout?...\"\n2026-12-24 10:41:08,495 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 10:41:08,495 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 10:41:13,721 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 10:41:14,232 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> bahareh behnam (Old Town Ghica 1)]: \"Yes, exactly! When you check out, please place the key back inside the lockbox and scramble the code. Thank you so much for staying with us, Bahareh, and we wish you a very Merry Christmas and a safe journey back home! 🎄🌟\"\n2026-12-24 10:51:18,931 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 10:51:19,150 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 1\n2026-12-24 10:51:19,184 [INFO] 🧠 Mesaj NOU #30390 (1 lipite) de la bahareh behnam (Old Town Ghica 1): \"I've just checked out and placed the key back inside the lockbox, as requested. Thank you so much fo...\"\n2026-12-24 10:51:19,185 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 10:51:19,186 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 10:51:24,479 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 10:51:25,023 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> bahareh behnam (Old Town Ghica 1)]: \"Thank you so much for your kind words, Bahareh! We are so glad you enjoyed your stay with us. Thank you for leaving the key back in the lockbox. We wish you a wonderful and Merry Christmas, and a safe journey back home! 🎄🌟\"\n2026-12-24 10:51:25,322 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+  "last_cloud_sync": "2026-12-24 11:01:26",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
