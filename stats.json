@@ -1,16 +1,16 @@
 {
-  "updated_at": "15:13:53",
+  "updated_at": "15:23:59",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 21,
-    "time_saved_str": "1h 24m",
-    "actions_today": 28,
+    "time_saved_str": "1h 27m",
+    "actions_today": 29,
     "city_tax_today": 0,
     "city_tax_ron_today": 0,
     "city_tax_month_ron": 2510,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 24,
-    "last_check": "15:13"
+    "last_check": "15:23"
   },
   "core_agents": [
     {
@@ -29,7 +29,7 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "24 răspunsuri azi",
+      "worked_today": "25 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
       "metric_value": "25 mesaje"
     },
@@ -228,11 +228,11 @@
     },
     {
       "name": "Campineanu22 B",
-      "tasks_today": 7,
-      "tasks_total": 7,
-      "manual_minutes": 21,
+      "tasks_today": 8,
+      "tasks_total": 8,
+      "manual_minutes": 24,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "15:02",
+      "last_time": "15:03",
       "status": "working",
       "guest": "Montoya Guillermo (Check-in azi)",
       "urgenta_azi": false,
@@ -2343,6 +2343,13 @@
   },
   "feed": [
     {
+      "time": "15:13",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-24 15:13:57,829 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
+    {
       "time": "15:03",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -2390,17 +2397,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2026-12-24 14:53:42,470 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Constantinos Kontoyiannis (Rigas29 -2BR)]: \"Thank you so",
       "type": "success"
-    },
-    {
-      "time": "14:53",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-24 14:53:38,119 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 2",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-24 14:33:24,654 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 14:33:24,655 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 14:33:25,738 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 14:33:26,439 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alexandru Buleandra (Tonitza 11 A with terrace)]: \"Hello Alexandru! Yes, that is completely fine! Self check-in is available anytime from 3:00 PM (15:00) onwards. Exact access instructions and keybox details will be sent to you automatically 1 day before your arrival. Have a safe trip!\"\n2026-12-24 14:33:26,676 [INFO] 📲 Alerta WhatsApp [SOSIRE_TARZIE] trimisa!\n2026-12-24 14:43:31,227 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 14:43:31,440 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 1\n2026-12-24 14:43:31,476 [INFO] 🧠 Mesaj NOU #30419 (1 lipite) de la Alexandru Buleandra (Tonitza 11 A with terrace): \"Perfect . Mulțumim frumos și sărbători Fericite!\nMesaj tradus: Perfect. Thank you very much, and Ha...\"\n2026-12-24 14:43:31,476 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 14:43:31,477 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 14:43:32,574 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 14:43:33,108 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alexandru Buleandra (Tonitza 11 A with terrace)]: \"Thank you very much, Alexandru! Wishing you wonderful and happy holidays as well! Enjoy your stay at Tonitza 11, and feel free to reach out if you need anything. Safe travels to Bucharest! 🎄✨\"\n2026-12-24 14:53:37,919 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 14:53:38,119 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 2\n2026-12-24 14:53:38,152 [INFO] 🧠 Mesaj NOU #30426 (1 lipite) de la Constantinos Kontoyiannis (Rigas29 -2BR): \"I have just made the payment via revolut...\"\n2026-12-24 14:53:38,152 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 14:53:38,153 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 14:53:41,538 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 14:53:42,470 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Constantinos Kontoyiannis (Rigas29 -2BR)]: \"Thank you so much for letting us know, Constantinos! We have received your payment confirmation. Have a wonderful stay with us at UrbanNest Bucharest, and please let us know if you need anything else!\"\n2026-12-24 14:53:42,695 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-24 14:53:42,695 [INFO] 🧠 Mesaj NOU #30424 (2 lipite) de la Giada Temis (Campineanu22 B): \"Hi, I’ve already paid for everything why do I have to pay 10 RON per night? | This wasn't stated in ...\"\n2026-12-24 14:53:42,696 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 14:53:42,696 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 14:53:44,692 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 14:53:45,240 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giada Temis (Campineanu22 B)]: \"Hello Giada! 😊 The city tax of 10 RON per person per night is a local mandatory tax required by Bucharest city regulations for all tourist accommodations. Since you booked via Booking.com, this tax is collected separately from the accommodation fare. We will send you a secure payment link shortly so you can settle it easily by card. Thank you for your understanding! Let us know if you need any assistance.\"\n2026-12-24 14:53:45,472 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-24 15:03:50,500 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 15:03:50,693 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 1\n2026-12-24 15:03:50,725 [INFO] 🧠 Mesaj NOU #30436 (2 lipite) de la Giada Temis (Campineanu22 B): \"10 ron a persona? | quindi il totale è 18,70€ ?...\"\n2026-12-24 15:03:50,726 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 15:03:50,726 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 15:03:52,077 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 15:03:52,607 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giada Temis (Campineanu22 B)]: \"Hello Giada! 😊 Yes, that is correct! The local city tax is 10 RON per person per night (which is approximately 2 EUR per person per night). For 2 guests staying 5 nights, the total amount comes to 100 RON, which equals about 20 EUR (or 18.70€ depending on the exact exchange rate). Since your reservation is via Booking.com, we will send you a secure payment link shortly so you can settle it easily by card. Thank you so much for your understanding! Let us know if you need anything else.\"\n2026-12-24 15:03:52,808 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
-  "last_cloud_sync": "2026-12-24 15:13:54",
+  "raw_logs": "2026-12-24 14:33:25,738 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 14:33:26,439 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alexandru Buleandra (Tonitza 11 A with terrace)]: \"Hello Alexandru! Yes, that is completely fine! Self check-in is available anytime from 3:00 PM (15:00) onwards. Exact access instructions and keybox details will be sent to you automatically 1 day before your arrival. Have a safe trip!\"\n2026-12-24 14:33:26,676 [INFO] 📲 Alerta WhatsApp [SOSIRE_TARZIE] trimisa!\n2026-12-24 14:43:31,227 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 14:43:31,440 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 1\n2026-12-24 14:43:31,476 [INFO] 🧠 Mesaj NOU #30419 (1 lipite) de la Alexandru Buleandra (Tonitza 11 A with terrace): \"Perfect . Mulțumim frumos și sărbători Fericite!\nMesaj tradus: Perfect. Thank you very much, and Ha...\"\n2026-12-24 14:43:31,476 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 14:43:31,477 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 14:43:32,574 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 14:43:33,108 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alexandru Buleandra (Tonitza 11 A with terrace)]: \"Thank you very much, Alexandru! Wishing you wonderful and happy holidays as well! Enjoy your stay at Tonitza 11, and feel free to reach out if you need anything. Safe travels to Bucharest! 🎄✨\"\n2026-12-24 14:53:37,919 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 14:53:38,119 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 2\n2026-12-24 14:53:38,152 [INFO] 🧠 Mesaj NOU #30426 (1 lipite) de la Constantinos Kontoyiannis (Rigas29 -2BR): \"I have just made the payment via revolut...\"\n2026-12-24 14:53:38,152 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 14:53:38,153 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 14:53:41,538 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 14:53:42,470 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Constantinos Kontoyiannis (Rigas29 -2BR)]: \"Thank you so much for letting us know, Constantinos! We have received your payment confirmation. Have a wonderful stay with us at UrbanNest Bucharest, and please let us know if you need anything else!\"\n2026-12-24 14:53:42,695 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-24 14:53:42,695 [INFO] 🧠 Mesaj NOU #30424 (2 lipite) de la Giada Temis (Campineanu22 B): \"Hi, I’ve already paid for everything why do I have to pay 10 RON per night? | This wasn't stated in ...\"\n2026-12-24 14:53:42,696 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 14:53:42,696 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 14:53:44,692 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 14:53:45,240 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giada Temis (Campineanu22 B)]: \"Hello Giada! 😊 The city tax of 10 RON per person per night is a local mandatory tax required by Bucharest city regulations for all tourist accommodations. Since you booked via Booking.com, this tax is collected separately from the accommodation fare. We will send you a secure payment link shortly so you can settle it easily by card. Thank you for your understanding! Let us know if you need any assistance.\"\n2026-12-24 14:53:45,472 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-24 15:03:50,500 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 15:03:50,693 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 1\n2026-12-24 15:03:50,725 [INFO] 🧠 Mesaj NOU #30436 (2 lipite) de la Giada Temis (Campineanu22 B): \"10 ron a persona? | quindi il totale è 18,70€ ?...\"\n2026-12-24 15:03:50,726 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 15:03:50,726 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 15:03:52,077 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 15:03:52,607 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giada Temis (Campineanu22 B)]: \"Hello Giada! 😊 Yes, that is correct! The local city tax is 10 RON per person per night (which is approximately 2 EUR per person per night). For 2 guests staying 5 nights, the total amount comes to 100 RON, which equals about 20 EUR (or 18.70€ depending on the exact exchange rate). Since your reservation is via Booking.com, we will send you a secure payment link shortly so you can settle it easily by card. Thank you so much for your understanding! Let us know if you need anything else.\"\n2026-12-24 15:03:52,808 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-24 15:13:57,635 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 15:13:57,829 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0",
+  "last_cloud_sync": "2026-12-24 15:23:59",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
