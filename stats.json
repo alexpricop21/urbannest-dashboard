@@ -1,16 +1,16 @@
 {
-  "updated_at": "14:23:14",
+  "updated_at": "14:33:20",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 21,
-    "time_saved_str": "1h 6m",
-    "actions_today": 22,
+    "time_saved_str": "1h 9m",
+    "actions_today": 23,
     "city_tax_today": 0,
     "city_tax_ron_today": 0,
     "city_tax_month_ron": 2510,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 24,
-    "last_check": "14:23"
+    "last_check": "14:33"
   },
   "core_agents": [
     {
@@ -31,7 +31,7 @@
       "state": "error",
       "worked_today": "19 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "17 mesaje"
+      "metric_value": "18 mesaje"
     },
     {
       "id": "clean",
@@ -39,7 +39,7 @@
       "role": "Actualizează Google Sheets și anunță echipa la check-out / bagaje",
       "status": "Activ (Sync 15m)",
       "state": "working",
-      "worked_today": "3 update-uri azi",
+      "worked_today": "4 update-uri azi",
       "metric_label": "Google Sheets",
       "metric_value": "Live Dark UI"
     },
@@ -78,11 +78,11 @@
   "apartments": [
     {
       "name": "Old Town Ghica 1",
-      "tasks_today": 7,
-      "tasks_total": 7,
-      "manual_minutes": 21,
-      "last_action": "Check-out înregistrat la ora 10:51 + Sync Tabel",
-      "last_time": "10:51",
+      "tasks_today": 8,
+      "tasks_total": 8,
+      "manual_minutes": 24,
+      "last_action": "Check-out înregistrat la ora 07:00 + Sync Tabel",
+      "last_time": "14:23",
       "status": "working",
       "guest": "Yoana Gonzalez Villaverde (Check-in azi)",
       "urgenta_azi": false,
@@ -114,6 +114,15 @@
           "guest_msg": "",
           "text": "Request approved",
           "source": "5StarDesk"
+        },
+        {
+          "date": "2026-12-24 14:23",
+          "time": "14:23",
+          "is_today": true,
+          "guest": "HUI JU LINLIN HUI JU",
+          "guest_msg": "我明天早上7點前會退房...",
+          "text": "Hello Hui! Thank you for letting us know. Safe travels! Please remember to leave the keys in the keybox upon your departure and scramble the code. We hope you enjoyed your stay with us at UrbanNest Bucharest!",
+          "source": "Agent AI"
         },
         {
           "date": "2026-12-24 10:51",
@@ -213,18 +222,9 @@
           "guest_msg": "",
           "text": "Dear Livia,\n\n\n🤩 We hope you've been enjoying your stay at Old Town Ghica 1 - UrbanNest Bucharest!\nTomorrow is your departure day, I wanted to kindly ask about your check-out plans.\n\n\n🧳As our check-out time is at 11 a.m.*, could you please let me know what time you plan to leave the apartment?  This will help us ensure a smooth transition for our cleaning team and any incoming guests. 🛬\n\n\n😃 Thank you for your cooperation. We sincerely hope you've had a wonderful experience with us and would love to welcome you back in the future! \n\n\n😊 If you have a moment, we would greatly appreciate it if you could share your feedback with us, please tell us how you feel about staying in our apartment.\n\n\n🔐 P",
           "source": "5StarDesk"
-        },
-        {
-          "date": "22 Dec 2026 08:0",
-          "time": "08:06",
-          "is_today": false,
-          "guest": "bahareh behnam",
-          "guest_msg": "",
-          "text": "Dear   Bahareh, on Wednesday 23 December 2026 is your check-in date and we are looking forward to your stay with us at Old Town Ghica 1 - UrbanNest Bucharest . Please take a minute to go through some simple instructions on how to get into the apartment:\n\n🧳 You can check in at 15:00 (if we haven't agreed to something different before), so you are welcome to arrive at this time or any time after.\n\n🔑 To enter the building please dial 11992 + 📞 green phone button\n\n🏢 The apartment is on the 8th floor and its number is 82. \n\n🔐  The key box access code is 2109 and it is located on the left side of the apartment door, marked with UrbanNest. There you will find the keys to enter the apartment.\n\n📍 The",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 6
+      "mesaje_trimise_azi": 7
     },
     {
       "name": "Campineanu22 B",
@@ -2343,6 +2343,27 @@
   },
   "feed": [
     {
+      "time": "14:23",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-24 14:23:19,919 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "14:23",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-24 14:23:19,908 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> HUI JU LINLIN HUI JU (Old Town Ghica 1)]: \"Hello Hui! Th",
+      "type": "success"
+    },
+    {
+      "time": "14:23",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-24 14:23:18,159 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "14:13",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2376,31 +2397,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-24 13:32:52,542 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "13:22",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-24 13:22:47,665 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "13:12",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-24 13:12:42,500 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "13:02",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-24 13:02:37,738 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-24 11:52:01,405 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Montoya Guillermo (Campineanu22 B)]: \"You're very welcome, Montoya! 🌟 If you need anything else during your stay or have any questions once you arrive, please don't hesitate to reach out. Have a fantastic trip to Bucharest! 🇷🇴\"\n2026-12-24 12:02:06,210 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 12:02:06,538 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 0\n2026-12-24 12:12:11,218 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 12:12:11,405 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 0\n2026-12-24 12:22:15,964 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 12:22:16,185 [INFO] 📊 Conversatii verificate: 103 | Rezervari cu mesaje NOI: 0\n2026-12-24 12:32:21,217 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 12:32:21,448 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 1\n2026-12-24 12:32:21,487 [INFO] 🧠 Mesaj NOU #30408 (2 lipite) de la Giada Temis (Campineanu22 B): \"I'd like to request check-in at 12:00 - 13:00. Is this ok? | Ciao, volevo sapere se nell’appartament...\"\n2026-12-24 12:32:21,488 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 12:32:21,490 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 12:32:22,664 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 12:32:23,344 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giada Temis (Campineanu22 B)]: \"Hello Giada! Standard check-in starts at 3:00 PM (15:00), and we cannot guarantee early check-in right now as it depends on our cleaning schedule. However, I am checking with our cleaning team and we will do our best to have the apartment ready before 3:00 PM and notify you as soon as it is ready. Please note that if you arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment as long as you place the key back in the lockbox for the cleaners. Regarding your question, fresh towels and a hairdryer are fully provided in the apartment for your stay! Let us know if you need anything else. 😊\"\n2026-12-24 12:32:23,348 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-24 12:42:28,025 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 12:42:28,245 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 12:52:32,860 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 12:52:33,085 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 13:02:37,562 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 13:02:37,738 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 13:12:42,269 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 13:12:42,500 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 13:22:47,448 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 13:22:47,665 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 13:32:52,343 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 13:32:52,542 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 13:42:57,469 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 13:42:57,692 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 13:53:03,085 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 13:53:03,306 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 14:03:07,947 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 14:03:08,142 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 14:13:12,934 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 14:13:13,155 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-24 14:23:14",
+  "raw_logs": "2026-12-24 12:32:21,448 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 1\n2026-12-24 12:32:21,487 [INFO] 🧠 Mesaj NOU #30408 (2 lipite) de la Giada Temis (Campineanu22 B): \"I'd like to request check-in at 12:00 - 13:00. Is this ok? | Ciao, volevo sapere se nell’appartament...\"\n2026-12-24 12:32:21,488 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 12:32:21,490 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 12:32:22,664 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 12:32:23,344 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giada Temis (Campineanu22 B)]: \"Hello Giada! Standard check-in starts at 3:00 PM (15:00), and we cannot guarantee early check-in right now as it depends on our cleaning schedule. However, I am checking with our cleaning team and we will do our best to have the apartment ready before 3:00 PM and notify you as soon as it is ready. Please note that if you arrive after 11:00 AM, you are welcome to drop off your luggage inside the apartment as long as you place the key back in the lockbox for the cleaners. Regarding your question, fresh towels and a hairdryer are fully provided in the apartment for your stay! Let us know if you need anything else. 😊\"\n2026-12-24 12:32:23,348 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-24 12:42:28,025 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 12:42:28,245 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 12:52:32,860 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 12:52:33,085 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 13:02:37,562 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 13:02:37,738 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 13:12:42,269 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 13:12:42,500 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 13:22:47,448 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 13:22:47,665 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 13:32:52,343 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 13:32:52,542 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 13:42:57,469 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 13:42:57,692 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 13:53:03,085 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 13:53:03,306 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 14:03:07,947 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 14:03:08,142 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 14:13:12,934 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 14:13:13,155 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 0\n2026-12-24 14:23:17,944 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-24 14:23:18,159 [INFO] 📊 Conversatii verificate: 104 | Rezervari cu mesaje NOI: 1\n2026-12-24 14:23:18,211 [INFO] 🧠 Mesaj NOU #30413 (1 lipite) de la HUI JU LINLIN HUI JU (Old Town Ghica 1): \"我明天早上7點前會退房...\"\n2026-12-24 14:23:18,212 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-24 14:23:18,214 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-24 14:23:19,308 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-24 14:23:19,908 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> HUI JU LINLIN HUI JU (Old Town Ghica 1)]: \"Hello Hui! Thank you for letting us know. Safe travels! Please remember to leave the keys in the keybox upon your departure and scramble the code. We hope you enjoyed your stay with us at UrbanNest Bucharest!\"\n2026-12-24 14:23:19,919 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+  "last_cloud_sync": "2026-12-24 14:33:20",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
