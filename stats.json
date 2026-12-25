@@ -1,8 +1,8 @@
 {
-  "updated_at": "11:14:55",
+  "updated_at": "11:25:03",
   "summary": {
     "apartments_count": 15,
-    "conversations_monitored": 7,
+    "conversations_monitored": 8,
     "time_saved_str": "24 min",
     "actions_today": 8,
     "city_tax_today": 0,
@@ -10,7 +10,7 @@
     "city_tax_month_ron": 2820,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 27,
-    "last_check": "11:14"
+    "last_check": "11:25"
   },
   "core_agents": [
     {
@@ -19,7 +19,7 @@
       "role": "Verifică rezervările și mesajele noi din Airbnb & Booking",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "7 discuții azi",
+      "worked_today": "8 discuții azi",
       "metric_label": "Rezervări active azi",
       "metric_value": "6 check-in/out"
     },
@@ -31,7 +31,7 @@
       "state": "error",
       "worked_today": "8 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "6 mesaje"
+      "metric_value": "7 mesaje"
     },
     {
       "id": "clean",
@@ -70,7 +70,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "6 alerte azi",
+      "worked_today": "7 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -831,13 +831,22 @@
       "tasks_today": 0,
       "tasks_total": 0,
       "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
+      "last_action": "A analizat mesajul oaspetelui",
+      "last_time": "11:05",
+      "status": "working",
       "guest": "Gildardo Mejia (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-25 11:15",
+          "time": "11:15",
+          "is_today": true,
+          "guest": "Gildardo Mejia",
+          "guest_msg": "Gracias, llegaremos alrededor de las 16h30\n Mesaj tradus: Thank you. We'll be arriving around 4:30 p...",
+          "text": "Thank you for letting us know, Gildardo! There is no problem at all with arriving at 4:30 PM. You can check in easily using our self check-in system whenever you arrive after 3:00 PM. Exact access instructions will be sent automatically 1 day before your arrival. Have a safe trip!",
+          "source": "Agent AI"
+        },
         {
           "date": "22 Dec 2026 10:5",
           "time": "10:56",
@@ -963,18 +972,9 @@
           "guest_msg": "",
           "text": "Thank you for letting us know, Angelos! We are finishing up the cleaning right now, and we will message you as soon as the apartment is fully ready for your check-in. ✨🧳",
           "source": "5StarDesk"
-        },
-        {
-          "date": "19 Dec 2026 11:4",
-          "time": "11:46",
-          "is_today": false,
-          "guest": "Angelos Bekris",
-          "guest_msg": "",
-          "text": "Hello Angelos! 👋 Yes, it is completely safe to leave your luggage inside once the cleaners finish or if the apartment is open, but since the key was not in the keybox, the cleaning team is most likely still inside finishing up! Thank you so much for understanding and coming back later. We will message you the moment the apartment is fully ready and waiting for you! ✨🧳",
-          "source": "5StarDesk"
         }
       ],
-      "mesaje_trimise_azi": 0
+      "mesaje_trimise_azi": 1
     },
     {
       "name": "Campineanu22 A",
@@ -1484,13 +1484,13 @@
           "source": "Agent AI"
         },
         {
-          "date": "2026-12-20 20:43",
+          "date": "20 Dec 2026 20:4",
           "time": "20:43",
           "is_today": false,
           "guest": "力君 賴",
           "guest_msg": "",
           "text": "You're very welcome, 力君! We're glad we could help. If you need anything else before your arrival, just let us know! 🌟",
-          "source": "Agent AI"
+          "source": "5StarDesk"
         },
         {
           "date": "20 Dec 2026 20:1",
@@ -2325,6 +2325,27 @@
   },
   "feed": [
     {
+      "time": "11:15",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-25 11:15:02,294 [INFO] 📲 Alerta WhatsApp [SOSIRE_TARZIE] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "11:15",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-25 11:15:02,114 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gildardo Mejia (Biserica Amzei 27)]: \"Thank you for lett",
+      "type": "success"
+    },
+    {
+      "time": "11:14",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-25 11:14:59,067 [INFO] 📊 Conversatii verificate: 107 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "11:04",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2358,31 +2379,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-25 10:54:46,172 [INFO] 📊 Conversatii verificate: 106 | Rezervari cu mesaje NOI: 2",
       "type": "info"
-    },
-    {
-      "time": "10:44",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-25 10:44:41,437 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "10:34",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-25 10:34:36,804 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "10:24",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-25 10:24:32,182 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-25 09:13:54,684 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-25 09:23:59,630 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 09:23:59,833 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-25 09:34:04,581 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 09:34:04,793 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-25 09:44:09,246 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 09:44:09,456 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-25 09:54:14,032 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 09:54:14,231 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-25 10:04:19,287 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 10:04:22,622 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-25 10:14:27,066 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 10:14:27,265 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-25 10:24:31,972 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 10:24:32,182 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-25 10:34:36,597 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 10:34:36,804 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-25 10:44:41,215 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 10:44:41,437 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-25 10:54:45,941 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 10:54:46,172 [INFO] 📊 Conversatii verificate: 106 | Rezervari cu mesaje NOI: 2\n2026-12-25 10:54:46,205 [INFO] 🧠 Mesaj NOU #30557 (1 lipite) de la Virginia-Mihaela Bruma (Magheru 29A -2BR): \"Bună ziua ! Noi ajungem de la 12 30 în București, deci putem veni direct , vă mulțumim!😊\nMesaj trad...\"\n2026-12-25 10:54:46,206 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-25 10:54:46,207 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-25 10:54:47,455 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-25 10:54:48,012 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Virginia-Mihaela Bruma (Magheru 29A -2BR)]: \"Hello Virginia-mihaela! 👋 Thank you for the update. Standard check-in starts at 3:00 PM, and we are currently checking with our cleaning team to see if we can have the apartment ready for you earlier than 3:00 PM. We will notify you as soon as it is ready! Also, since you will be arriving around 12:30 PM, you are welcome to drop off your luggage inside the apartment after 11:00 AM once the previous guests leave, on the condition that you place the key back in the lockbox for our cleaning team. Safe travels and see you soon! 🧳✨\"\n2026-12-25 10:54:48,242 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-25 10:54:48,242 [INFO] 🧠 Mesaj NOU #30556 (1 lipite) de la Daniel Tarnovschi (Magheru 29C -2BR): \"Thank you Alexandru...\"\n2026-12-25 10:54:48,243 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-25 10:54:48,243 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-25 10:54:49,322 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-25 10:54:49,846 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Daniel Tarnovschi (Magheru 29C -2BR)]: \"You are very welcome, Daniel! If you need anything else at all during your stay, just let me know. Have a wonderful time in Bucharest! 🌟\"\n2026-12-25 11:04:54,300 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 11:04:54,491 [INFO] 📊 Conversatii verificate: 106 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-25 11:14:55",
+  "raw_logs": "2026-12-25 10:04:19,287 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 10:04:22,622 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-25 10:14:27,066 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 10:14:27,265 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-25 10:24:31,972 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 10:24:32,182 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-25 10:34:36,597 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 10:34:36,804 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-25 10:44:41,215 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 10:44:41,437 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-25 10:54:45,941 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 10:54:46,172 [INFO] 📊 Conversatii verificate: 106 | Rezervari cu mesaje NOI: 2\n2026-12-25 10:54:46,205 [INFO] 🧠 Mesaj NOU #30557 (1 lipite) de la Virginia-Mihaela Bruma (Magheru 29A -2BR): \"Bună ziua ! Noi ajungem de la 12 30 în București, deci putem veni direct , vă mulțumim!😊\nMesaj trad...\"\n2026-12-25 10:54:46,206 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-25 10:54:46,207 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-25 10:54:47,455 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-25 10:54:48,012 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Virginia-Mihaela Bruma (Magheru 29A -2BR)]: \"Hello Virginia-mihaela! 👋 Thank you for the update. Standard check-in starts at 3:00 PM, and we are currently checking with our cleaning team to see if we can have the apartment ready for you earlier than 3:00 PM. We will notify you as soon as it is ready! Also, since you will be arriving around 12:30 PM, you are welcome to drop off your luggage inside the apartment after 11:00 AM once the previous guests leave, on the condition that you place the key back in the lockbox for our cleaning team. Safe travels and see you soon! 🧳✨\"\n2026-12-25 10:54:48,242 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-25 10:54:48,242 [INFO] 🧠 Mesaj NOU #30556 (1 lipite) de la Daniel Tarnovschi (Magheru 29C -2BR): \"Thank you Alexandru...\"\n2026-12-25 10:54:48,243 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-25 10:54:48,243 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-25 10:54:49,322 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-25 10:54:49,846 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Daniel Tarnovschi (Magheru 29C -2BR)]: \"You are very welcome, Daniel! If you need anything else at all during your stay, just let me know. Have a wonderful time in Bucharest! 🌟\"\n2026-12-25 11:04:54,300 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 11:04:54,491 [INFO] 📊 Conversatii verificate: 106 | Rezervari cu mesaje NOI: 0\n2026-12-25 11:14:58,842 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 11:14:59,067 [INFO] 📊 Conversatii verificate: 107 | Rezervari cu mesaje NOI: 1\n2026-12-25 11:14:59,098 [INFO] 🧠 Mesaj NOU #30583 (1 lipite) de la Gildardo Mejia (Biserica Amzei 27): \"Gracias, llegaremos alrededor de las 16h30\nMesaj tradus: Thank you. We'll be arriving around 4:30 p...\"\n2026-12-25 11:14:59,100 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-25 11:14:59,100 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-25 11:15:01,635 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-25 11:15:02,114 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Gildardo Mejia (Biserica Amzei 27)]: \"Thank you for letting us know, Gildardo! There is no problem at all with arriving at 4:30 PM. You can check in easily using our self check-in system whenever you arrive after 3:00 PM. Exact access instructions will be sent automatically 1 day before your arrival. Have a safe trip!\"\n2026-12-25 11:15:02,294 [INFO] 📲 Alerta WhatsApp [SOSIRE_TARZIE] trimisa!",
+  "last_cloud_sync": "2026-12-25 11:25:03",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
