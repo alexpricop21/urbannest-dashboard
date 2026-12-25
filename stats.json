@@ -1,16 +1,16 @@
 {
-  "updated_at": "20:09:45",
+  "updated_at": "20:19:52",
   "summary": {
     "apartments_count": 15,
-    "conversations_monitored": 14,
-    "time_saved_str": "1h 30m",
-    "actions_today": 28,
+    "conversations_monitored": 15,
+    "time_saved_str": "1h 36m",
+    "actions_today": 30,
     "city_tax_today": 3,
     "city_tax_ron_today": 80,
     "city_tax_month_ron": 2900,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 25,
-    "last_check": "20:09"
+    "last_check": "20:19"
   },
   "core_agents": [
     {
@@ -19,7 +19,7 @@
       "role": "Verifică rezervările și mesajele noi din Airbnb & Booking",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "14 discuții azi",
+      "worked_today": "15 discuții azi",
       "metric_label": "Rezervări active azi",
       "metric_value": "6 check-in/out"
     },
@@ -31,7 +31,7 @@
       "state": "error",
       "worked_today": "23 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "16 mesaje"
+      "metric_value": "17 mesaje"
     },
     {
       "id": "clean",
@@ -59,10 +59,10 @@
       "role": "Acordă automat 5 stele oaspeților fără probleme la ora 20:00",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "0 recenzii azi",
+      "worked_today": "2 recenzii azi",
       "metric_label": "Total auto-review",
-      "metric_value": "153 acordate",
-      "skipped_count": 3
+      "metric_value": "155 acordate",
+      "skipped_count": 2
     },
     {
       "id": "wa",
@@ -982,7 +982,7 @@
       "tasks_total": 1,
       "manual_minutes": 3,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "17:08",
+      "last_time": "20:01",
       "status": "working",
       "guest": "Magdalena Tihulca (Check-out azi)",
       "urgenta_azi": false,
@@ -2293,15 +2293,6 @@
   ],
   "reviews_skipped": [
     {
-      "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1847681775963932783",
-      "guest": "Angelos",
-      "apartment": "Biserica Amzei 27",
-      "keyword": "",
-      "reason": "Risc real detectat (Gemini) pentru Angelos: Lipsă apă caldă și probleme cu draperiile blocate..",
-      "date": "2026-12-24 20:10",
-      "url": "https://www.airbnb.com.ro/hosting/reviews/edit/1847681775963932783"
-    },
-    {
       "id": "https://www.airbnb.com.ro/hosting/reviews/edit/1846196621231164187",
       "guest": "Vlad și pentru Dana",
       "apartment": "",
@@ -2355,6 +2346,20 @@
       "type": "success"
     },
     {
+      "time": "20:09",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-25 20:09:51,169 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Azinicai (Kogalniceanu 9B)]: \"You're very welcome, ",
+      "type": "success"
+    },
+    {
+      "time": "20:09",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-25 20:09:49,650 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "19:59",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2374,24 +2379,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-25 19:39:34,815 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "19:29",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-25 19:29:30,210 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "19:19",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-25 19:19:25,509 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-25 17:58:37,580 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 18:08:42,682 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 18:08:42,884 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 1\n2026-12-25 18:08:42,927 [INFO] 🧠 Mesaj NOU #30646 (1 lipite) de la Alexandru Buleandra (Tonitza 11 A with terrace): \"Maine vom pleca la ora 11 totul a fost perfect mulțumesc frumos . Plata taxei am efectuat-o aseară.\n...\"\n2026-12-25 18:08:42,928 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-25 18:08:42,929 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-25 18:08:47,561 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 503 Service Unavailable\"\n2026-12-25 18:08:47,566 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 3s (încercarea 2/3)...\n2026-12-25 18:08:50,567 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-25 18:08:51,674 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-25 18:08:52,192 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alexandru Buleandra (Tonitza 11 A with terrace)]: \"Hello Alexandru! Thank you so much for your kind words; we are thrilled to hear that everything was perfect! We have noted your check-out time for 11:00 AM tomorrow. When leaving, please remember to place the keys back inside the lockbox and scramble the code. Wishing you a safe journey ahead, and we hope to welcome you back to UrbanNest Bucharest soon! 🌟\"\n2026-12-25 18:08:52,209 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-25 18:18:56,716 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 18:18:56,930 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 18:29:01,311 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 18:29:01,529 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 18:39:06,099 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 18:39:06,304 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 18:49:10,804 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 18:49:11,011 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 18:59:15,431 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 18:59:15,665 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 19:09:20,519 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 19:09:20,739 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 19:19:25,273 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 19:19:25,509 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 19:29:29,977 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 19:29:30,210 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 19:39:34,642 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 19:39:34,815 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 19:49:39,345 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 19:49:39,527 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 19:59:44,186 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 19:59:44,410 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-25 20:09:46",
+  "raw_logs": "2026-12-25 18:08:47,566 [INFO] ⏳ Eroare temporară Google (gemini-3.5-flash-lite), reîncerc în 3s (încercarea 2/3)...\n2026-12-25 18:08:50,567 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-25 18:08:51,674 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-25 18:08:52,192 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alexandru Buleandra (Tonitza 11 A with terrace)]: \"Hello Alexandru! Thank you so much for your kind words; we are thrilled to hear that everything was perfect! We have noted your check-out time for 11:00 AM tomorrow. When leaving, please remember to place the keys back inside the lockbox and scramble the code. Wishing you a safe journey ahead, and we hope to welcome you back to UrbanNest Bucharest soon! 🌟\"\n2026-12-25 18:08:52,209 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-25 18:18:56,716 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 18:18:56,930 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 18:29:01,311 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 18:29:01,529 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 18:39:06,099 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 18:39:06,304 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 18:49:10,804 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 18:49:11,011 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 18:59:15,431 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 18:59:15,665 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 19:09:20,519 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 19:09:20,739 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 19:19:25,273 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 19:19:25,509 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 19:29:29,977 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 19:29:30,210 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 19:39:34,642 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 19:39:34,815 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 19:49:39,345 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 19:49:39,527 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 19:59:44,186 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 19:59:44,410 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 0\n2026-12-25 20:09:49,469 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-25 20:09:49,650 [INFO] 📊 Conversatii verificate: 109 | Rezervari cu mesaje NOI: 1\n2026-12-25 20:09:49,685 [INFO] 🧠 Mesaj NOU #30651 (1 lipite) de la Alex Azinicai (Kogalniceanu 9B): \"Thanks !...\"\n2026-12-25 20:09:49,686 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-25 20:09:49,687 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-25 20:09:50,584 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-25 20:09:51,169 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Azinicai (Kogalniceanu 9B)]: \"You're very welcome, Alex! 😊 Have a wonderful time, and please let us know if you need anything else before your arrival tomorrow. Safe travels!\"\n2026-12-25 20:09:51,174 [INFO] ⭐ [AUTO-REVIEWS] Pornesc sesiunea zilnică de acordare recenzii Airbnb 5★...",
+  "last_cloud_sync": "2026-12-25 20:19:52",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
