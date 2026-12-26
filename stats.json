@@ -1,16 +1,16 @@
 {
-  "updated_at": "20:23:11",
+  "updated_at": "20:33:15",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 17,
-    "time_saved_str": "3h 16m",
-    "actions_today": 60,
+    "time_saved_str": "3h 19m",
+    "actions_today": 61,
     "city_tax_today": 8,
     "city_tax_ron_today": 320,
     "city_tax_month_ron": 3220,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 29,
-    "last_check": "20:23"
+    "last_check": "20:33"
   },
   "core_agents": [
     {
@@ -29,7 +29,7 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "47 răspunsuri azi",
+      "worked_today": "48 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
       "metric_value": "38 mesaje"
     },
@@ -70,7 +70,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "13 alerte azi",
+      "worked_today": "12 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -678,11 +678,11 @@
     },
     {
       "name": "Old Town Victoriei 25",
-      "tasks_today": 4,
-      "tasks_total": 4,
-      "manual_minutes": 12,
+      "tasks_today": 5,
+      "tasks_total": 5,
+      "manual_minutes": 15,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "20:10",
+      "last_time": "20:14",
       "status": "working",
       "guest": "Metaxia Kirpitzi (Check-in azi)",
       "urgenta_azi": false,
@@ -695,6 +695,15 @@
           "guest": "rosa casacchia",
           "guest_msg": "",
           "text": "Dear Rosa, on Sunday 27 December 2026 is your check-in date and we are looking forward to your stay with us at Old Town - Victoriei 25 - UrbanNest Bucharest. Please take a minute to go through some simple instructions on how to get into the apartment:\n\n🧳 You can check in at  15:00Check-in time  (if we haven't agreed to something different before), so you are welcome to arrive at this time or any time after.\n\n🔑 To enter the building after 11pm, you have to ring the doorbell. \n\n🏢 The apartament is at the 5th floor and it's number is 21. \n\n🔐 The key box access code is 2109 and it is located on the left side of the door, marked with UrbanNest. \n\n📍 The most convenient way to reach our apartment i",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "26 Dec 2026 20:1",
+          "time": "20:14",
+          "is_today": true,
+          "guest": "rosa casacchia",
+          "guest_msg": "",
+          "text": "🔖 Dear Rosa, we're glad that you chose to stay with us!  \n\n\n📑 Prior to your arrival we will provide you with a more detailed Welcome Guide, where you can find more information about the apartment and the city. \n\n🔐 We have self check-in at the apartment, so you can arrive at any time after 15:00\n\n🗽 As the new city regulation requires, you have to pay 10 RON/ person/ night. The total amount for your stay has to be left in cash into the apartment before your check-out or we can ask for the amount and you pay by card.",
           "source": "5StarDesk"
         },
         {
@@ -813,18 +822,9 @@
           "guest_msg": "My friend send money okay | By angelica allainza her name...",
           "text": "Thank you so much for letting us know, Siya! We will check our account to confirm the transfer. Have a wonderful evening ahead! 🌟",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-24 18:05",
-          "time": "18:05",
-          "is_today": false,
-          "guest": "Siya Magar",
-          "guest_msg": "Can U send me the revolut bank account number...",
-          "text": "Hello Siya! Here is our Revolut tag for the city tax payment: @alexpricop. Please let us know once you have completed the transfer. Thank you! 🌟",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 4
+      "mesaje_trimise_azi": 5
     },
     {
       "name": "Kogalniceanu 9C",
@@ -2389,6 +2389,13 @@
       "type": "success"
     },
     {
+      "time": "20:23",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-26 20:23:14,968 [INFO] 📊 Conversatii verificate: 111 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
+    {
       "time": "20:13",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2408,17 +2415,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-26 19:53:00,116 [INFO] 📊 Conversatii verificate: 110 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "19:42",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-26 19:42:55,160 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Azinicai (Kogalniceanu 9B)]: \"You're very welcome, ",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-26 19:02:24,131 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-26 19:02:24,968 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Virginia-Mihaela Bruma (Magheru 29A -2BR)]: \"Good evening, Virginia-Mihaela! Thank you for letting us know. We confirm your check-out time for tomorrow at 11:00 AM. When leaving, please don't forget to place the keys back inside the lockbox and scramble the code. Have a wonderful rest of your evening! 🌟\"\n2026-12-26 19:02:25,023 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-26 19:12:29,392 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 19:12:29,623 [INFO] 📊 Conversatii verificate: 110 | Rezervari cu mesaje NOI: 0\n2026-12-26 19:22:34,039 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 19:22:34,250 [INFO] 📊 Conversatii verificate: 110 | Rezervari cu mesaje NOI: 0\n2026-12-26 19:32:38,974 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 19:32:39,192 [INFO] 📊 Conversatii verificate: 110 | Rezervari cu mesaje NOI: 2\n2026-12-26 19:32:39,227 [INFO] 🧠 Mesaj NOU #30862 (4 lipite) de la Alex Azinicai (Kogalniceanu 9B): \"okay , but there is one thing , i won’t be able to arrive at the location , i decided to stay couple...\"\n2026-12-26 19:32:39,228 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-26 19:32:39,228 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-26 19:32:42,794 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-26 19:32:43,397 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Azinicai (Kogalniceanu 9B)]: \"Thank you for letting us know, Alex! 😊 We completely understand. We hope you have a wonderful time in your hometown, and Merry Christmas to you as well! If your plans change and you do decide to visit Bucharest later on, please feel free to reach out. Have a fantastic New Year!\"\n2026-12-26 19:32:43,400 [INFO] 🧠 Mesaj NOU #30858 (1 lipite) de la Radu Andrei Matei (Old Town Ghica 1): \"Payment of city tax\nHi! We'd prefer to pay the city tax through Booking.com. Is that OK?...\"\n2026-12-26 19:32:43,402 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-26 19:32:43,402 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-26 19:32:47,173 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-26 19:32:48,050 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Radu Andrei Matei (Old Town Ghica 1)]: \"Hello Radu! For Booking.com reservations, the city tax is paid directly to us. Since you prefer an online payment, you can easily pay via Revolut, Wise, PayPal, or Bank transfer. Please let us know which of these options you prefer and we will send you the exact payment details right away. Thank you!\"\n2026-12-26 19:32:48,225 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-26 19:42:53,214 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 19:42:53,457 [INFO] 📊 Conversatii verificate: 110 | Rezervari cu mesaje NOI: 1\n2026-12-26 19:42:53,489 [INFO] 🧠 Mesaj NOU #30865 (1 lipite) de la Alex Azinicai (Kogalniceanu 9B): \"Thank you , i will if needed...\"\n2026-12-26 19:42:53,490 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-26 19:42:53,490 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-26 19:42:54,635 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-26 19:42:55,160 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Azinicai (Kogalniceanu 9B)]: \"You're very welcome, Alex! Have a wonderful time and a Happy New Year! Feel free to reach out anytime if your plans change. Take care! 😊\"\n2026-12-26 19:52:59,898 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 19:53:00,116 [INFO] 📊 Conversatii verificate: 110 | Rezervari cu mesaje NOI: 0\n2026-12-26 20:03:04,563 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 20:03:04,776 [INFO] 📊 Conversatii verificate: 110 | Rezervari cu mesaje NOI: 0\n2026-12-26 20:03:04,778 [INFO] ⭐ [AUTO-REVIEWS] Pornesc sesiunea zilnică de acordare recenzii Airbnb 5★...\n2026-12-26 20:13:09,417 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 20:13:09,639 [INFO] 📊 Conversatii verificate: 111 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-26 20:23:11",
+  "raw_logs": "2026-12-26 19:02:25,023 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-26 19:12:29,392 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 19:12:29,623 [INFO] 📊 Conversatii verificate: 110 | Rezervari cu mesaje NOI: 0\n2026-12-26 19:22:34,039 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 19:22:34,250 [INFO] 📊 Conversatii verificate: 110 | Rezervari cu mesaje NOI: 0\n2026-12-26 19:32:38,974 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 19:32:39,192 [INFO] 📊 Conversatii verificate: 110 | Rezervari cu mesaje NOI: 2\n2026-12-26 19:32:39,227 [INFO] 🧠 Mesaj NOU #30862 (4 lipite) de la Alex Azinicai (Kogalniceanu 9B): \"okay , but there is one thing , i won’t be able to arrive at the location , i decided to stay couple...\"\n2026-12-26 19:32:39,228 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-26 19:32:39,228 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-26 19:32:42,794 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-26 19:32:43,397 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Azinicai (Kogalniceanu 9B)]: \"Thank you for letting us know, Alex! 😊 We completely understand. We hope you have a wonderful time in your hometown, and Merry Christmas to you as well! If your plans change and you do decide to visit Bucharest later on, please feel free to reach out. Have a fantastic New Year!\"\n2026-12-26 19:32:43,400 [INFO] 🧠 Mesaj NOU #30858 (1 lipite) de la Radu Andrei Matei (Old Town Ghica 1): \"Payment of city tax\nHi! We'd prefer to pay the city tax through Booking.com. Is that OK?...\"\n2026-12-26 19:32:43,402 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-26 19:32:43,402 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-26 19:32:47,173 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-26 19:32:48,050 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Radu Andrei Matei (Old Town Ghica 1)]: \"Hello Radu! For Booking.com reservations, the city tax is paid directly to us. Since you prefer an online payment, you can easily pay via Revolut, Wise, PayPal, or Bank transfer. Please let us know which of these options you prefer and we will send you the exact payment details right away. Thank you!\"\n2026-12-26 19:32:48,225 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2026-12-26 19:42:53,214 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 19:42:53,457 [INFO] 📊 Conversatii verificate: 110 | Rezervari cu mesaje NOI: 1\n2026-12-26 19:42:53,489 [INFO] 🧠 Mesaj NOU #30865 (1 lipite) de la Alex Azinicai (Kogalniceanu 9B): \"Thank you , i will if needed...\"\n2026-12-26 19:42:53,490 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-26 19:42:53,490 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-26 19:42:54,635 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-26 19:42:55,160 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alex Azinicai (Kogalniceanu 9B)]: \"You're very welcome, Alex! Have a wonderful time and a Happy New Year! Feel free to reach out anytime if your plans change. Take care! 😊\"\n2026-12-26 19:52:59,898 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 19:53:00,116 [INFO] 📊 Conversatii verificate: 110 | Rezervari cu mesaje NOI: 0\n2026-12-26 20:03:04,563 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 20:03:04,776 [INFO] 📊 Conversatii verificate: 110 | Rezervari cu mesaje NOI: 0\n2026-12-26 20:03:04,778 [INFO] ⭐ [AUTO-REVIEWS] Pornesc sesiunea zilnică de acordare recenzii Airbnb 5★...\n2026-12-26 20:13:09,417 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 20:13:09,639 [INFO] 📊 Conversatii verificate: 111 | Rezervari cu mesaje NOI: 0\n2026-12-26 20:23:14,748 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 20:23:14,968 [INFO] 📊 Conversatii verificate: 111 | Rezervari cu mesaje NOI: 0",
+  "last_cloud_sync": "2026-12-26 20:33:16",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
