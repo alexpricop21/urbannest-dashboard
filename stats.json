@@ -1,16 +1,16 @@
 {
-  "updated_at": "10:37:15",
+  "updated_at": "10:47:20",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 17,
-    "time_saved_str": "12 min",
-    "actions_today": 4,
+    "time_saved_str": "15 min",
+    "actions_today": 5,
     "city_tax_today": 0,
     "city_tax_ron_today": 0,
     "city_tax_month_ron": 2900,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 25,
-    "last_check": "10:37"
+    "last_check": "10:47"
   },
   "core_agents": [
     {
@@ -29,7 +29,7 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "4 răspunsuri azi",
+      "worked_today": "5 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
       "metric_value": "3 mesaje"
     },
@@ -228,11 +228,11 @@
     },
     {
       "name": "Old Town Tonitza 11 B",
-      "tasks_today": 1,
-      "tasks_total": 1,
-      "manual_minutes": 3,
+      "tasks_today": 2,
+      "tasks_total": 2,
+      "manual_minutes": 6,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "10:17",
+      "last_time": "10:27",
       "status": "working",
       "guest": "Alina Sarb",
       "urgenta_azi": false,
@@ -1916,6 +1916,15 @@
           "source": "5StarDesk"
         },
         {
+          "date": "21 Dec 2026 17:1",
+          "time": "17:14",
+          "is_today": false,
+          "guest": "christina maria",
+          "guest_msg": "",
+          "text": "Here is our Revolut tag for the city tax payment: @alexpricop. Thank you very much! Please let us know once you've completed it.",
+          "source": "5StarDesk"
+        },
+        {
           "date": "21 Dec 2026 17:0",
           "time": "17:07",
           "is_today": false,
@@ -1985,15 +1994,6 @@
           "guest": "Metaxia Kirpitzi",
           "guest_msg": "From Booking.com: This guest wants to modify their booking. Because of the way this request was sent...",
           "text": "Hello Metaxia! We are so sorry to hear that you are unwell and unable to travel. I have immediately informed the manager about your situation, and he will check the booking details and get back to you as soon as possible. Wishing you a very speedy recovery!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-23 09:55",
-          "time": "09:55",
-          "is_today": false,
-          "guest": "christina maria",
-          "guest_msg": "Hello ! We are going to leave the apartment at 10:30...",
-          "text": "Hello Christina! Thank you for letting us know. Have a safe and pleasant journey back home! Please remember to place the keys back into the lockbox and scramble the code when you leave. We would love to welcome you back again in the future! 🌟",
           "source": "Agent AI"
         }
       ],
@@ -2334,6 +2334,13 @@
   },
   "feed": [
     {
+      "time": "10:37",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-26 10:37:20,024 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
+    {
       "time": "10:27",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -2381,17 +2388,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-26 09:46:52,028 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "09:36",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-26 09:36:47,382 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-26 08:56:25,594 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 08:56:25,810 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-26 09:06:30,761 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 09:06:30,962 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-26 09:16:35,581 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 09:16:35,824 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 1\n2026-12-26 09:16:35,919 [INFO] 🧠 Mesaj NOU #30693 (1 lipite) de la Ghibutiu Sarah (Campineanu22 B): \"Good morning! We plan on leaving the apartment right before 11 am tomorrow!...\"\n2026-12-26 09:16:35,922 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-26 09:16:35,928 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-26 09:16:37,231 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-26 09:16:38,065 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Ghibutiu Sarah (Campineanu22 B)]: \"Good morning Ghibutiu! 🌟 Thank you for letting us know your check-out plan. We wish you a wonderful departure tomorrow and a safe journey home! Please remember to place the keys back into the keybox upon leaving. We hope to welcome you back again soon! 😊\"\n2026-12-26 09:26:42,491 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 09:26:42,724 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-26 09:36:47,180 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 09:36:47,382 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-26 09:46:51,826 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 09:46:52,028 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-26 09:56:56,459 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 09:56:56,719 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-26 10:07:01,233 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 10:07:01,446 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-26 10:17:06,883 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 10:17:07,072 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 1\n2026-12-26 10:17:07,106 [INFO] 🧠 Mesaj NOU #30698 (1 lipite) de la Alina Sarb (Old Town Tonitza 11 B): \"Thank youu! Can't wait :)...\"\n2026-12-26 10:17:07,107 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-26 10:17:07,107 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-26 10:17:08,002 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-26 10:17:08,456 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alina Sarb (Old Town Tonitza 11 B)]: \"You're very welcome, Alina! We are excited to host you too. Have a wonderful trip to Bucharest, and see you tomorrow! ✨\"\n2026-12-26 10:27:13,266 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 10:27:13,469 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 1\n2026-12-26 10:27:13,504 [INFO] 🧠 Mesaj NOU #30700 (1 lipite) de la Alina Sarb (Old Town Tonitza 11 B): \"Thanks, see you ✨️...\"\n2026-12-26 10:27:13,504 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-26 10:27:13,505 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-26 10:27:14,562 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-26 10:27:15,114 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alina Sarb (Old Town Tonitza 11 B)]: \"You're very welcome, Alina! Have a safe and pleasant trip to Bucharest, and see you tomorrow! ✨\"",
-  "last_cloud_sync": "2026-12-26 10:37:16",
+  "raw_logs": "2026-12-26 09:06:30,761 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 09:06:30,962 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-26 09:16:35,581 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 09:16:35,824 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 1\n2026-12-26 09:16:35,919 [INFO] 🧠 Mesaj NOU #30693 (1 lipite) de la Ghibutiu Sarah (Campineanu22 B): \"Good morning! We plan on leaving the apartment right before 11 am tomorrow!...\"\n2026-12-26 09:16:35,922 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-26 09:16:35,928 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-26 09:16:37,231 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-26 09:16:38,065 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Ghibutiu Sarah (Campineanu22 B)]: \"Good morning Ghibutiu! 🌟 Thank you for letting us know your check-out plan. We wish you a wonderful departure tomorrow and a safe journey home! Please remember to place the keys back into the keybox upon leaving. We hope to welcome you back again soon! 😊\"\n2026-12-26 09:26:42,491 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 09:26:42,724 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-26 09:36:47,180 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 09:36:47,382 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-26 09:46:51,826 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 09:46:52,028 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-26 09:56:56,459 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 09:56:56,719 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-26 10:07:01,233 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 10:07:01,446 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0\n2026-12-26 10:17:06,883 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 10:17:07,072 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 1\n2026-12-26 10:17:07,106 [INFO] 🧠 Mesaj NOU #30698 (1 lipite) de la Alina Sarb (Old Town Tonitza 11 B): \"Thank youu! Can't wait :)...\"\n2026-12-26 10:17:07,107 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-26 10:17:07,107 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-26 10:17:08,002 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-26 10:17:08,456 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alina Sarb (Old Town Tonitza 11 B)]: \"You're very welcome, Alina! We are excited to host you too. Have a wonderful trip to Bucharest, and see you tomorrow! ✨\"\n2026-12-26 10:27:13,266 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 10:27:13,469 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 1\n2026-12-26 10:27:13,504 [INFO] 🧠 Mesaj NOU #30700 (1 lipite) de la Alina Sarb (Old Town Tonitza 11 B): \"Thanks, see you ✨️...\"\n2026-12-26 10:27:13,504 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-26 10:27:13,505 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-26 10:27:14,562 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-26 10:27:15,114 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Alina Sarb (Old Town Tonitza 11 B)]: \"You're very welcome, Alina! Have a safe and pleasant trip to Bucharest, and see you tomorrow! ✨\"\n2026-12-26 10:37:19,816 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-26 10:37:20,024 [INFO] 📊 Conversatii verificate: 105 | Rezervari cu mesaje NOI: 0",
+  "last_cloud_sync": "2026-12-26 10:47:21",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
