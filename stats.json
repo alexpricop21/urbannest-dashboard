@@ -1,5 +1,5 @@
 {
-  "updated_at": "12:41:25",
+  "updated_at": "12:51:32",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 18,
@@ -10,7 +10,7 @@
     "city_tax_month_ron": 3220,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 29,
-    "last_check": "12:41"
+    "last_check": "12:51"
   },
   "core_agents": [
     {
@@ -31,7 +31,7 @@
       "state": "error",
       "worked_today": "16 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "12 mesaje"
+      "metric_value": "13 mesaje"
     },
     {
       "id": "clean",
@@ -70,7 +70,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "10 alerte azi",
+      "worked_today": "11 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -1491,13 +1491,22 @@
       "tasks_today": 0,
       "tasks_total": 0,
       "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
+      "last_action": "A analizat mesajul oaspetelui",
+      "last_time": "12:32",
+      "status": "working",
       "guest": "Madalina Cazacu (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-27 12:41",
+          "time": "12:41",
+          "is_today": true,
+          "guest": "Madalina Cazacu",
+          "guest_msg": "Buna ziua !  se poate ajunge la cazare la ora 14:00?\n Mesaj tradus: Hello! Can we check in at 2:00 ...",
+          "text": "Hello Madalina! Standard check-in starts at 3:00 PM (15:00). We cannot guarantee early check-in right now because our cleaning team is preparing the apartment, but we are checking with them and will do our best to have it ready for you before 3:00 PM and notify you as soon as it is ready! ✨",
+          "source": "Agent AI"
+        },
         {
           "date": "26 Dec 2026 17:0",
           "time": "17:04",
@@ -1623,18 +1632,9 @@
           "guest_msg": "okay , but there is one thing , i won’t be able to arrive at the location , i decided to stay couple...",
           "text": "Thank you for letting us know, Alex! 😊 We completely understand. We hope you have a wonderful time in your hometown, and Merry Christmas to you as well! If your plans change and you do decide to visit Bucharest later on, please feel free to reach out. Have a fantastic New Year!",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-26 13:29",
-          "time": "13:29",
-          "is_today": false,
-          "guest": "Alex Azinicai",
-          "guest_msg": "Thanks...",
-          "text": "You're very welcome, Alex! 😊 Have a fantastic stay in Bucharest, and let us know if you need anything else. Safe travels!",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 0
+      "mesaje_trimise_azi": 1
     },
     {
       "name": "Magheru 29B 2BR",
@@ -1949,6 +1949,15 @@
           "source": "5StarDesk"
         },
         {
+          "date": "22 Dec 2026 17:1",
+          "time": "17:11",
+          "is_today": false,
+          "guest": "Mihail Grosu",
+          "guest_msg": "",
+          "text": "Hi Mihail! Thank you for reaching out and sharing your schedule with us. Standard check-in starts at 3:00 PM (15:00). While we cannot guarantee early check-in right now as it depends on cleaning, we will do our best to have the apartment ready for you by 2:00 PM (14:00) so you can get ready for your sound check. We will notify you immediately as soon as the cleaning team finishes! If you arrive before 2:00 PM (anytime after 11:00 AM), you are also welcome to drop off your luggage inside the apartment, as long as you leave the key back in the lockbox for our cleaners. Best of luck with your concert!",
+          "source": "5StarDesk"
+        },
+        {
           "date": "22 Dec 2026 04:0",
           "time": "04:02",
           "is_today": false,
@@ -2045,15 +2054,6 @@
           "guest": "Konstantinos Konstantinou",
           "guest_msg": "",
           "text": "You are very welcome, Konstantinos! 😊 Thank you once again for staying with us. We wish you a safe journey home and hope to welcome you back to UrbanNest Bucharest in the future! Have a wonderful day! 🌟",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "21 Dec 2026 11:2",
-          "time": "11:21",
-          "is_today": false,
-          "guest": "Konstantinos Konstantinou",
-          "guest_msg": "",
-          "text": "Thank you so much for letting us know, Konstantinos, and especially for putting the towels in the washing machine! 😊 We hope you had a wonderful stay with us at UrbanNest Bucharest and a safe journey home. We would love to welcome you back anytime!",
           "source": "5StarDesk"
         }
       ],
@@ -2244,6 +2244,27 @@
   },
   "feed": [
     {
+      "time": "12:41",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-27 12:41:31,999 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "12:41",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-27 12:41:31,686 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Madalina Cazacu (Kogalniceanu 9B)]: \"Hello Madalina! Sta",
+      "type": "success"
+    },
+    {
+      "time": "12:41",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-27 12:41:28,905 [INFO] 📊 Conversatii verificate: 100 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "12:31",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2277,31 +2298,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-27 11:51:04,844 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "11:41",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-27 11:41:00,043 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "11:30",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-27 11:30:55,118 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
-      "type": "success"
-    },
-    {
-      "time": "11:30",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2026-12-27 11:30:54,948 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Veselin Bakardzhiev (Campineanu22 A)]: \"Hello Veselin! 😊",
-      "type": "success"
     }
   ],
-  "raw_logs": "2026-12-27 11:10:41,035 [INFO] 📊 Conversatii verificate: 98 | Rezervari cu mesaje NOI: 0\n2026-12-27 11:20:45,448 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 11:20:45,641 [INFO] 📊 Conversatii verificate: 98 | Rezervari cu mesaje NOI: 0\n2026-12-27 11:30:50,160 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 11:30:50,359 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 3\n2026-12-27 11:30:50,396 [INFO] 🧠 Mesaj NOU #30954 (1 lipite) de la Virginia-Mihaela Bruma (Magheru 29A -2BR): \"Noi am părăsit apartamentul, vă las poza , am amestecat codul\nMesaj tradus: We have left the apart...\"\n2026-12-27 11:30:50,397 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-27 11:30:50,398 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-27 11:30:51,366 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-27 11:30:51,962 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Virginia-Mihaela Bruma (Magheru 29A -2BR)]: \"Thank you so much, Virginia-Mihaela! We confirm that your check-out is complete and we note that the keys are safely back in the lockbox. Thank you for staying with us, and we hope to welcome you back again to Bucharest! Have a wonderful trip home! 🌟\"\n2026-12-27 11:30:52,237 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-27 11:30:52,237 [INFO] 🧠 Mesaj NOU #30959 (1 lipite) de la Mario Abbamondi (Campineanu22 B): \"Good morning, we’ve dropped off our luggage at the place; we’ll come by later for check-in—please le...\"\n2026-12-27 11:30:52,238 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-27 11:30:52,239 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-27 11:30:53,098 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-27 11:30:53,554 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mario Abbamondi (Campineanu22 B)]: \"Good morning Mario! Thank you for letting us know, your luggage is safe inside. We are taking care of the cleaning right now and we will message you as soon as the apartment is sparkling clean and ready for your check-in! 🧳✨\"\n2026-12-27 11:30:53,556 [INFO] 🧠 Mesaj NOU #30957 (1 lipite) de la Veselin Bakardzhiev (Campineanu22 A): \"Hi, can we check in a little earlier? Around 14:30...\"\n2026-12-27 11:30:53,557 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-27 11:30:53,558 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-27 11:30:54,447 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-27 11:30:54,948 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Veselin Bakardzhiev (Campineanu22 A)]: \"Hello Veselin! 😊 Standard check-in starts at 3:00 PM (15:00). We cannot guarantee early check-in right now since it depends on our cleaning team's schedule, but we are checking with them and will do our best to have the apartment ready before 3:00 PM and notify you as soon as it is ready. If you arrive after 11:00 AM, you are also welcome to drop off your luggage in the apartment as long as you leave the key back in the lockbox for the cleaners. Let us know if you need anything else!\"\n2026-12-27 11:30:55,118 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-27 11:40:59,857 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 11:41:00,043 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 0\n2026-12-27 11:51:04,634 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 11:51:04,844 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 0\n2026-12-27 12:01:09,420 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 12:01:09,640 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 0\n2026-12-27 12:11:14,114 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 12:11:14,316 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 0\n2026-12-27 12:21:18,839 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 12:21:19,019 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 0\n2026-12-27 12:31:24,089 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 12:31:24,299 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-27 12:41:25",
+  "raw_logs": "2026-12-27 11:30:51,366 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-27 11:30:51,962 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Virginia-Mihaela Bruma (Magheru 29A -2BR)]: \"Thank you so much, Virginia-Mihaela! We confirm that your check-out is complete and we note that the keys are safely back in the lockbox. Thank you for staying with us, and we hope to welcome you back again to Bucharest! Have a wonderful trip home! 🌟\"\n2026-12-27 11:30:52,237 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2026-12-27 11:30:52,237 [INFO] 🧠 Mesaj NOU #30959 (1 lipite) de la Mario Abbamondi (Campineanu22 B): \"Good morning, we’ve dropped off our luggage at the place; we’ll come by later for check-in—please le...\"\n2026-12-27 11:30:52,238 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-27 11:30:52,239 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-27 11:30:53,098 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-27 11:30:53,554 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Mario Abbamondi (Campineanu22 B)]: \"Good morning Mario! Thank you for letting us know, your luggage is safe inside. We are taking care of the cleaning right now and we will message you as soon as the apartment is sparkling clean and ready for your check-in! 🧳✨\"\n2026-12-27 11:30:53,556 [INFO] 🧠 Mesaj NOU #30957 (1 lipite) de la Veselin Bakardzhiev (Campineanu22 A): \"Hi, can we check in a little earlier? Around 14:30...\"\n2026-12-27 11:30:53,557 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-27 11:30:53,558 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-27 11:30:54,447 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-27 11:30:54,948 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Veselin Bakardzhiev (Campineanu22 A)]: \"Hello Veselin! 😊 Standard check-in starts at 3:00 PM (15:00). We cannot guarantee early check-in right now since it depends on our cleaning team's schedule, but we are checking with them and will do our best to have the apartment ready before 3:00 PM and notify you as soon as it is ready. If you arrive after 11:00 AM, you are also welcome to drop off your luggage in the apartment as long as you leave the key back in the lockbox for the cleaners. Let us know if you need anything else!\"\n2026-12-27 11:30:55,118 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2026-12-27 11:40:59,857 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 11:41:00,043 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 0\n2026-12-27 11:51:04,634 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 11:51:04,844 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 0\n2026-12-27 12:01:09,420 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 12:01:09,640 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 0\n2026-12-27 12:11:14,114 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 12:11:14,316 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 0\n2026-12-27 12:21:18,839 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 12:21:19,019 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 0\n2026-12-27 12:31:24,089 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 12:31:24,299 [INFO] 📊 Conversatii verificate: 99 | Rezervari cu mesaje NOI: 0\n2026-12-27 12:41:28,704 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 12:41:28,905 [INFO] 📊 Conversatii verificate: 100 | Rezervari cu mesaje NOI: 1\n2026-12-27 12:41:28,943 [INFO] 🧠 Mesaj NOU #30973 (1 lipite) de la Madalina Cazacu (Kogalniceanu 9B): \"Buna ziua !  se poate ajunge la cazare la ora 14:00?\nMesaj tradus: Hello! Can we check in at 2:00 ...\"\n2026-12-27 12:41:28,944 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-27 12:41:28,945 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-27 12:41:31,168 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-27 12:41:31,686 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Madalina Cazacu (Kogalniceanu 9B)]: \"Hello Madalina! Standard check-in starts at 3:00 PM (15:00). We cannot guarantee early check-in right now because our cleaning team is preparing the apartment, but we are checking with them and will do our best to have it ready for you before 3:00 PM and notify you as soon as it is ready! ✨\"\n2026-12-27 12:41:31,999 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
+  "last_cloud_sync": "2026-12-27 12:51:33",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
