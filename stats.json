@@ -1,16 +1,16 @@
 {
-  "updated_at": "06:58:27",
+  "updated_at": "07:08:34",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 18,
-    "time_saved_str": "9 min",
-    "actions_today": 3,
+    "time_saved_str": "12 min",
+    "actions_today": 4,
     "city_tax_today": 0,
     "city_tax_ron_today": 0,
     "city_tax_month_ron": 3220,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 29,
-    "last_check": "06:58"
+    "last_check": "07:08"
   },
   "core_agents": [
     {
@@ -31,7 +31,7 @@
       "state": "error",
       "worked_today": "3 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "5 mesaje"
+      "metric_value": "6 mesaje"
     },
     {
       "id": "clean",
@@ -39,7 +39,7 @@
       "role": "Actualizează Google Sheets și anunță echipa la check-out / bagaje",
       "status": "Activ (Sync 15m)",
       "state": "working",
-      "worked_today": "0 update-uri azi",
+      "worked_today": "1 update-uri azi",
       "metric_label": "Google Sheets",
       "metric_value": "Live Dark UI"
     },
@@ -70,7 +70,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "10 alerte azi",
+      "worked_today": "11 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -227,86 +227,26 @@
       "mesaje_trimise_azi": 3
     },
     {
-      "name": "Biserica Amzei 27",
-      "tasks_today": 0,
-      "tasks_total": 0,
-      "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
-      "guest": "Fără urgențe",
-      "urgenta_azi": false,
-      "urgente_mesaje": [],
-      "mesaje_trimise": [
-        {
-          "date": "26 Dec 2026 17:0",
-          "time": "17:01",
-          "is_today": false,
-          "guest": "JULia Vela",
-          "guest_msg": "",
-          "text": "Hello, I asked for the payment of city tax now, via AirBNB, you should have the request on your email. Thank you!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "25 Dec 2026 17:1",
-          "time": "17:10",
-          "is_today": false,
-          "guest": "Gildardo Mejia",
-          "guest_msg": "",
-          "text": "Hello, I asked for the payment of city tax now, via AirBNB, you should have the request on your email. Thank you!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "22 Dec 2026 10:5",
-          "time": "10:56",
-          "is_today": false,
-          "guest": "Stefan Stefanov",
-          "guest_msg": "",
-          "text": "Thank you so much for letting us know! We have received your confirmation. Have a wonderful stay with us! 🌟",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "21 Dec 2026 17:0",
-          "time": "17:04",
-          "is_today": false,
-          "guest": "Irina Purice",
-          "guest_msg": "",
-          "text": "Hello! Just a gentle reminder regarding the Bucharest city tax payment request sent via Airbnb (you should also have it in your email). Thank you very much!",
-          "source": "5StarDesk"
-        },
-        {
-          "date": "2026-12-25 11:15",
-          "time": "11:15",
-          "is_today": false,
-          "guest": "Gildardo Mejia",
-          "guest_msg": "Gracias, llegaremos alrededor de las 16h30\n Mesaj tradus: Thank you. We'll be arriving around 4:30 p...",
-          "text": "Thank you for letting us know, Gildardo! There is no problem at all with arriving at 4:30 PM. You can check in easily using our self check-in system whenever you arrive after 3:00 PM. Exact access instructions will be sent automatically 1 day before your arrival. Have a safe trip!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-23 21:03",
-          "time": "21:03",
-          "is_today": false,
-          "guest": "Angelos Bekris",
-          "guest_msg": "Hello!We are planning to leave at 11:00 a.m. We will put the key back to the locker. City tax alread...",
-          "text": "Hello Angelos! Thank you for letting us know, and thank you for confirming that the city tax has been paid. Safe travels, and we hope to host you again in the future! 🌟",
-          "source": "Agent AI"
-        }
-      ],
-      "mesaje_trimise_azi": 0
-    },
-    {
       "name": "Campineanu22 A",
-      "tasks_today": 0,
-      "tasks_total": 0,
-      "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
+      "tasks_today": 1,
+      "tasks_total": 1,
+      "manual_minutes": 3,
+      "last_action": "Check-out înregistrat la ora 06:58 + Sync Tabel",
+      "last_time": "06:58",
+      "status": "working",
       "guest": "Veselin Bakardzhiev (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-27 06:58",
+          "time": "06:58",
+          "is_today": true,
+          "guest": "Giovanni Gargano",
+          "guest_msg": "Buongiorno, abbiamo appena lasciato l'appartamento. Le chiavi sono state riposte nell'apposita custo...",
+          "text": "Hello Giovanni! Thank you so much for letting us know, and thank you for leaving the keys safely back in the lockbox. I have noted your checkout and will forward your message regarding the cleaning fee to the manager so he can review it. We hope you had a safe trip home, and we look forward to hosting you again!",
+          "source": "Agent AI"
+        },
         {
           "date": "22 Dec 2026 17:0",
           "time": "17:01",
@@ -432,15 +372,75 @@
           "guest_msg": "Siamo a ion campineau 22, come mi avevi indicato, ma vedo che l'indirizzo è strada campineau 22. Mi ...",
           "text": "Hello Giovanni! Yes, I can fully confirm that our apartment is located right at Str. Ion Câmpineanu 22, etaj 5, ap. 33, Bucharest — which is right in the center of Bucharest (near Universitate metro station)! You are at the correct address. If you need any help with the entry or finding the keybox, please let me know!",
           "source": "Agent AI"
+        }
+      ],
+      "mesaje_trimise_azi": 1
+    },
+    {
+      "name": "Biserica Amzei 27",
+      "tasks_today": 0,
+      "tasks_total": 0,
+      "manual_minutes": 0,
+      "last_action": "Monitorizează rezervările și mesajele noi",
+      "last_time": "Azi",
+      "status": "standby",
+      "guest": "Fără urgențe",
+      "urgenta_azi": false,
+      "urgente_mesaje": [],
+      "mesaje_trimise": [
+        {
+          "date": "26 Dec 2026 17:0",
+          "time": "17:01",
+          "is_today": false,
+          "guest": "JULia Vela",
+          "guest_msg": "",
+          "text": "Hello, I asked for the payment of city tax now, via AirBNB, you should have the request on your email. Thank you!",
+          "source": "5StarDesk"
         },
         {
-          "date": "20 Dec 2026 19:5",
-          "time": "19:52",
+          "date": "25 Dec 2026 17:1",
+          "time": "17:10",
           "is_today": false,
-          "guest": "Ivo Miguel Tavora",
+          "guest": "Gildardo Mejia",
           "guest_msg": "",
-          "text": "You are very welcome, Ivo! If you need anything else before your departure tomorrow, please don't hesitate to reach out. Have a wonderful evening!",
+          "text": "Hello, I asked for the payment of city tax now, via AirBNB, you should have the request on your email. Thank you!",
           "source": "5StarDesk"
+        },
+        {
+          "date": "22 Dec 2026 10:5",
+          "time": "10:56",
+          "is_today": false,
+          "guest": "Stefan Stefanov",
+          "guest_msg": "",
+          "text": "Thank you so much for letting us know! We have received your confirmation. Have a wonderful stay with us! 🌟",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "21 Dec 2026 17:0",
+          "time": "17:04",
+          "is_today": false,
+          "guest": "Irina Purice",
+          "guest_msg": "",
+          "text": "Hello! Just a gentle reminder regarding the Bucharest city tax payment request sent via Airbnb (you should also have it in your email). Thank you very much!",
+          "source": "5StarDesk"
+        },
+        {
+          "date": "2026-12-25 11:15",
+          "time": "11:15",
+          "is_today": false,
+          "guest": "Gildardo Mejia",
+          "guest_msg": "Gracias, llegaremos alrededor de las 16h30\n Mesaj tradus: Thank you. We'll be arriving around 4:30 p...",
+          "text": "Thank you for letting us know, Gildardo! There is no problem at all with arriving at 4:30 PM. You can check in easily using our self check-in system whenever you arrive after 3:00 PM. Exact access instructions will be sent automatically 1 day before your arrival. Have a safe trip!",
+          "source": "Agent AI"
+        },
+        {
+          "date": "2026-12-23 21:03",
+          "time": "21:03",
+          "is_today": false,
+          "guest": "Angelos Bekris",
+          "guest_msg": "Hello!We are planning to leave at 11:00 a.m. We will put the key back to the locker. City tax alread...",
+          "text": "Hello Angelos! Thank you for letting us know, and thank you for confirming that the city tax has been paid. Safe travels, and we hope to host you again in the future! 🌟",
+          "source": "Agent AI"
         }
       ],
       "mesaje_trimise_azi": 0
@@ -944,6 +944,15 @@
           "source": "5StarDesk"
         },
         {
+          "date": "22 Dec 2026 10:5",
+          "time": "10:56",
+          "is_today": false,
+          "guest": "Joseph Lewis Rooney",
+          "guest_msg": "",
+          "text": "Hello Joseph,\n\nI am so sorry to hear that you had complications at the airport and won't be able to make it. Regarding refunds and cancellations, as your reservation is booked through Airbnb, refund requests are governed by the cancellation policy of your booking and must be handled directly through the Airbnb platform.\n\nWe truly hope everything gets sorted out for you, and we wish you a safe and easy journey home! 🌟",
+          "source": "5StarDesk"
+        },
+        {
           "date": "2026-12-26 18:42",
           "time": "18:42",
           "is_today": false,
@@ -1013,15 +1022,6 @@
           "guest": "力君 賴",
           "guest_msg": "Ok\n Mesaj tradus: OK...",
           "text": "Thank you, 力君! Let us know if you need anything else before your arrival. Have a wonderful day! 🌟",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-23 18:11",
-          "time": "18:11",
-          "is_today": false,
-          "guest": "Kadir Can Karamustafa",
-          "guest_msg": "Hello Denisa and Alex,\nI will be checking out at 10:00 am....",
-          "text": "Hello Kadir! Thank you for letting us know. We wish you a safe and pleasant journey back! When you leave, please don't forget to place the keys back inside the lockbox and scramble the code. We hope to host you again soon!",
           "source": "Agent AI"
         }
       ],
@@ -2235,6 +2235,27 @@
   },
   "feed": [
     {
+      "time": "06:58",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-27 06:58:33,832 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "06:58",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-27 06:58:33,554 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Gargano (Campineanu22 A)]: \"Hello Giovanni! Tha",
+      "type": "success"
+    },
+    {
+      "time": "06:58",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-27 06:58:31,246 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "06:48",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2268,31 +2289,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-27 06:08:06,952 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "05:58",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-27 05:58:01,844 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "05:47",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-27 05:47:57,242 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "05:37",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-27 05:37:52,431 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-27 03:57:04,711 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 04:07:09,212 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 04:07:09,453 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 04:17:14,106 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 04:17:14,322 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 04:27:19,304 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 04:27:19,509 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 04:37:24,074 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 04:37:24,289 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 04:47:28,844 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 04:47:29,039 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 04:57:33,669 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 04:57:33,886 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 05:07:38,255 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 05:07:38,480 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 05:17:42,940 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 05:17:43,181 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 05:27:47,618 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 05:27:47,838 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 05:37:52,262 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 05:37:52,431 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 05:47:57,046 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 05:47:57,242 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 05:58:01,606 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 05:58:01,844 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 06:08:06,738 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 06:08:06,952 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 06:18:11,544 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 06:18:11,740 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 06:28:16,859 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 06:28:17,063 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 06:38:21,338 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 06:38:21,540 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 06:48:26,025 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 06:48:26,235 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-27 06:58:27",
+  "raw_logs": "2026-12-27 04:37:24,289 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 04:47:28,844 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 04:47:29,039 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 04:57:33,669 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 04:57:33,886 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 05:07:38,255 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 05:07:38,480 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 05:17:42,940 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 05:17:43,181 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 05:27:47,618 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 05:27:47,838 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 05:37:52,262 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 05:37:52,431 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 05:47:57,046 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 05:47:57,242 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 05:58:01,606 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 05:58:01,844 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 06:08:06,738 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 06:08:06,952 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 06:18:11,544 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 06:18:11,740 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 06:28:16,859 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 06:28:17,063 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 06:38:21,338 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 06:38:21,540 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 06:48:26,025 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 06:48:26,235 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 0\n2026-12-27 06:58:31,032 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-27 06:58:31,246 [INFO] 📊 Conversatii verificate: 97 | Rezervari cu mesaje NOI: 1\n2026-12-27 06:58:31,281 [INFO] 🧠 Mesaj NOU #30905 (1 lipite) de la Giovanni Gargano (Campineanu22 A): \"Buongiorno, abbiamo appena lasciato l'appartamento. Le chiavi sono state riposte nell'apposita custo...\"\n2026-12-27 06:58:31,282 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-27 06:58:31,283 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-27 06:58:33,057 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-27 06:58:33,554 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Giovanni Gargano (Campineanu22 A)]: \"Hello Giovanni! Thank you so much for letting us know, and thank you for leaving the keys safely back in the lockbox. I have noted your checkout and will forward your message regarding the cleaning fee to the manager so he can review it. We hope you had a safe trip home, and we look forward to hosting you again!\"\n2026-12-27 06:58:33,832 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+  "last_cloud_sync": "2026-12-27 07:08:34",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
