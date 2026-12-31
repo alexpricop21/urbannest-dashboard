@@ -1,16 +1,16 @@
 {
-  "updated_at": "17:03:20",
+  "updated_at": "17:13:25",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 16,
-    "time_saved_str": "42 min",
-    "actions_today": 14,
-    "city_tax_today": 0,
-    "city_tax_ron_today": 0,
-    "city_tax_month_ron": 4350,
+    "time_saved_str": "1h 12m",
+    "actions_today": 20,
+    "city_tax_today": 6,
+    "city_tax_ron_today": 360,
+    "city_tax_month_ron": 4710,
     "city_tax_month_paid_ron": 60,
-    "city_tax_pending_count": 32,
-    "last_check": "17:03"
+    "city_tax_pending_count": 34,
+    "last_check": "17:13"
   },
   "core_agents": [
     {
@@ -49,9 +49,9 @@
       "role": "Solicită automat taxa de oraș (10 RON/adult/noapte) la 17:00 + follow-up 48h",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "0 cereri azi",
+      "worked_today": "6 cereri azi (360 RON)",
       "metric_label": "Luna 12/2026 (Plătit / Total)",
-      "metric_value": "60 / 4350 RON (98)"
+      "metric_value": "60 / 4710 RON (104)"
     },
     {
       "id": "reviews",
@@ -1304,6 +1304,15 @@
           "source": "5StarDesk"
         },
         {
+          "date": "26 Dec 2026 16:4",
+          "time": "16:40",
+          "is_today": false,
+          "guest": "Zujiang Wang",
+          "guest_msg": "",
+          "text": "Hello Zujiang! Thank you for letting us know. There is no problem at all to check in tomorrow after 5:00 PM via self check-in. All exact access instructions and keybox details will be sent to you automatically 1 day before your arrival. Have a safe trip to Bucharest, and we look forward to hosting you!",
+          "source": "5StarDesk"
+        },
+        {
           "date": "25 Dec 2026 20:1",
           "time": "20:19",
           "is_today": false,
@@ -1400,15 +1409,6 @@
           "guest": "Adam Arnan",
           "guest_msg": "I'm ok now thanks, sorry for stain please wash it first if it didn't come off let me know am happy t...",
           "text": "I am so glad to hear you are okay, Adam! Please don't worry about the stain, I have notified our manager, and our cleaning team will take care of it. Thank you for letting us know, and have a safe trip back home! 😊",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-27 19:10",
-          "time": "19:10",
-          "is_today": false,
-          "guest": "Zujiang Wang",
-          "guest_msg": "I am back now. This time I can access to the wifi now.\n\nWhat happened? Did you guys just turn n the...",
-          "text": "Hello Zujiang! I am so glad to hear that you are finally connected and that the Wi-Fi is working for you now! Thank you for letting us know, and I am so sorry for the initial frustration with getting connected. Enjoy your stay, and please let us know if you need anything else! 😊",
           "source": "Agent AI"
         }
       ],
@@ -2213,18 +2213,53 @@
     }
   ],
   "city_tax_summary": {
-    "today_count": 0,
-    "today_ron": 0,
-    "month_count": 98,
-    "month_ron": 4350,
+    "today_count": 6,
+    "today_ron": 360,
+    "month_count": 104,
+    "month_ron": 4710,
     "month_paid_count": 1,
     "month_paid_ron": 60,
-    "month_pending_count": 32,
-    "month_pending_ron": 1280,
-    "total_count": 98,
-    "total_ron": 4350
+    "month_pending_count": 34,
+    "month_pending_ron": 1420,
+    "total_count": 104,
+    "total_ron": 4710
   },
   "feed": [
+    {
+      "time": "17:07",
+      "icon": "💰",
+      "title": "Taxă de oraș (Booking · 40 RON)",
+      "desc": "Joseph Grech • Rigas29 -2BR (2 adulți × 2 nopți)",
+      "type": "success"
+    },
+    {
+      "time": "17:07",
+      "icon": "💰",
+      "title": "Taxă de oraș (Airbnb · 80 RON)",
+      "desc": "Ally McLean • Biserica Amzei 27 (2 adulți × 4 nopți)",
+      "type": "success"
+    },
+    {
+      "time": "17:06",
+      "icon": "💰",
+      "title": "Taxă de oraș (Airbnb · 60 RON)",
+      "desc": "Rares Bucovineanu • Magheru 29B -2BR (2 adulți × 3 nopți)",
+      "type": "success"
+    },
+    {
+      "time": "17:05",
+      "icon": "💰",
+      "title": "Taxă de oraș (Airbnb · 80 RON)",
+      "desc": "Kimber Nealy • Old Town Carada 5 (2 adulți × 4 nopți)",
+      "type": "success"
+    },
+    {
+      "time": "17:03",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-31 17:03:24,047 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
     {
       "time": "16:53",
       "icon": "🔄",
@@ -2245,45 +2280,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-31 16:33:09,390 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "16:23",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-31 16:23:04,398 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "16:12",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-31 16:12:59,764 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "16:02",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-31 16:02:54,661 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "15:52",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-31 15:52:49,884 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "15:42",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-31 15:42:45,143 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-31 14:01:55,718 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 14:12:00,213 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 14:12:00,447 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 14:22:05,254 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 14:22:05,477 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 14:32:10,456 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 14:32:10,671 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 14:42:15,206 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 14:42:15,393 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 14:52:20,766 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 14:52:20,977 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 15:02:25,506 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 15:02:25,719 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 15:12:30,271 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 15:12:30,507 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 15:22:35,083 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 15:22:35,307 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 15:32:40,327 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 15:32:40,545 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 15:42:44,952 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 15:42:45,143 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 15:52:49,671 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 15:52:49,884 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 16:02:54,448 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 16:02:54,661 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 16:12:59,556 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 16:12:59,764 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 16:23:04,198 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 16:23:04,398 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 16:33:09,161 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 16:33:09,390 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 16:43:14,309 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 16:43:14,507 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 16:53:19,014 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 16:53:19,231 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-31 17:03:20",
+  "raw_logs": "2026-12-31 14:22:05,254 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 14:22:05,477 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 14:32:10,456 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 14:32:10,671 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 14:42:15,206 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 14:42:15,393 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 14:52:20,766 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 14:52:20,977 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 15:02:25,506 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 15:02:25,719 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 15:12:30,271 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 15:12:30,507 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 15:22:35,083 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 15:22:35,307 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 15:32:40,327 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 15:32:40,545 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 15:42:44,952 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 15:42:45,143 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 15:52:49,671 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 15:52:49,884 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 16:02:54,448 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 16:02:54,661 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 16:12:59,556 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 16:12:59,764 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 16:23:04,198 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 16:23:04,398 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 16:33:09,161 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 16:33:09,390 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 16:43:14,309 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 16:43:14,507 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 16:53:19,014 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 16:53:19,231 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 17:03:23,847 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 17:03:24,047 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2026-12-31 17:03:24,048 [INFO] 💰 [AUTO-CITY-TAX] Pornesc sesiunea zilnică de solicitare taxă de oraș pe Airbnb (17:00)...",
+  "last_cloud_sync": "2026-12-31 17:13:25",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
