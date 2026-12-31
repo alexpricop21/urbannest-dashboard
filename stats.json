@@ -1,5 +1,5 @@
 {
-  "updated_at": "10:49:42",
+  "updated_at": "10:59:49",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 16,
@@ -10,7 +10,7 @@
     "city_tax_month_ron": 4350,
     "city_tax_month_paid_ron": 60,
     "city_tax_pending_count": 32,
-    "last_check": "10:49"
+    "last_check": "10:59"
   },
   "core_agents": [
     {
@@ -31,7 +31,7 @@
       "state": "error",
       "worked_today": "4 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "3 mesaje"
+      "metric_value": "5 mesaje"
     },
     {
       "id": "clean",
@@ -223,12 +223,21 @@
       "tasks_total": 1,
       "manual_minutes": 3,
       "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "10:19",
+      "last_time": "10:46",
       "status": "working",
       "guest": "Cagil Batuhan Keles",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2026-12-31 10:49",
+          "time": "10:49",
+          "is_today": true,
+          "guest": "Sude Deniz Tutuncu",
+          "guest_msg": "Hi Mr. Alexandru we arrived home yesterday at almost 03.00 because our flight got delayed but we lov...",
+          "text": "Hello Sude! 😊 I'm so glad to hear you arrived safely despite your delayed flight, but I'm very sorry about the trouble with the Wi-Fi! I have just notified our property manager right now, and he is checking the connection immediately to get it sorted out for you as quickly as possible. Thank you for letting us know!",
+          "source": "Agent AI"
+        },
         {
           "date": "2026-12-31 10:19",
           "time": "10:19",
@@ -354,18 +363,9 @@
           "guest_msg": "Hi | I couldn’t find the email that you sent about tax | Where should I pay it ? | Also I thought it...",
           "text": "Hello Sude! 😊 No worries at all! For Airbnb reservations, we send the payment request for the city tax directly through the Airbnb platform (Resolution Center), so you should receive the notification/request through Airbnb. Regarding the amount, the local tourist tax is calculated as 10 RON (approximately 2 EUR) per person, per night. Please let us know if you need any assistance finding it in the app! ✨",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-29 22:59",
-          "time": "22:59",
-          "is_today": false,
-          "guest": "Madalina Cazacu",
-          "guest_msg": "asta imi apare\n Mesaj tradus: imi apare auction...",
-          "text": "Hello Madalina! No worries at all. For Airbnb reservations, the payment request must be completed directly inside the Airbnb app through the Resolution Center. Let me cancel and resend the request right now so you can easily see it and pay inside the app. Please let me know if it appears for you now!",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 1
+      "mesaje_trimise_azi": 2
     },
     {
       "name": "Rigas29 2BR",
@@ -1103,6 +1103,15 @@
           "source": "5StarDesk"
         },
         {
+          "date": "26 Dec 2026 10:5",
+          "time": "10:57",
+          "is_today": false,
+          "guest": "力君 賴",
+          "guest_msg": "",
+          "text": "You are very welcome, 力君! We hope you have a safe and pleasant journey home. It was a pleasure hosting you, and we look forward to welcoming you back to UrbanNest Bucharest in the future! 🌟",
+          "source": "5StarDesk"
+        },
+        {
           "date": "26 Dec 2026 10:4",
           "time": "10:47",
           "is_today": false,
@@ -1190,15 +1199,6 @@
           "guest": "Gema Martin",
           "guest_msg": "No me ha llegado nada !\n Mesaj tradus: I haven't received anything!...",
           "text": "Hi Gema! I am sorry for the trouble. Please check your spam or junk folder just in case, but don't worry—I will resend the city tax payment request right now through the Airbnb platform so you can find it easily. Thank you! 💳",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-27 10:50",
-          "time": "10:50",
-          "is_today": false,
-          "guest": "Samer Shahbree",
-          "guest_msg": "Thank you for the pleasant stay! The apartment is beautiful, clean, and well-organized. Just a few s...",
-          "text": "Thank you so much, Samer, for your wonderful feedback and kind wishes! Merry Christmas and a Happy New Year to you too! 🎄✨ I have immediately informed our manager about the maintenance notes regarding the bathroom door handle, toilet seat, and AC remote so our maintenance team can take care of them right away. Regarding the coffee machine, it uses Nespresso capsules—you simply lift the top lever, insert a capsule, close it, and press the brew button! Thank you once again for staying with us, and we hope to welcome you back soon!",
           "source": "Agent AI"
         }
       ],
@@ -2199,6 +2199,27 @@
   },
   "feed": [
     {
+      "time": "10:49",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-31 10:49:48,858 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "10:49",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2026-12-31 10:49:48,663 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sude Deniz Tutuncu (Kogalniceanu 9B)]: \"Hello Sude! 😊 I'",
+      "type": "success"
+    },
+    {
+      "time": "10:49",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2026-12-31 10:49:46,378 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "10:39",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2232,31 +2253,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2026-12-31 10:09:26,059 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "09:59",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-31 09:59:21,419 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "09:49",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-31 09:49:16,804 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "09:39",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2026-12-31 09:39:11,967 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2026-12-31 08:28:37,739 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 08:28:37,954 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 08:38:42,637 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 08:38:42,890 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 08:38:42,892 [INFO] ☀️ [RAPORT MATINAL 08:30] Trimit rezumatul zilnic către Admin pe WhatsApp...\n2026-12-31 08:48:47,327 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 08:48:47,515 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 08:58:51,934 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 08:58:52,129 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 09:08:56,835 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 09:08:57,022 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 09:19:01,712 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 09:19:01,914 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 09:29:07,041 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 09:29:07,229 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 09:39:11,709 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 09:39:11,967 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 09:49:16,601 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 09:49:16,804 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 09:59:21,228 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 09:59:21,419 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 10:09:25,846 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 10:09:26,059 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 10:19:30,746 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 10:19:30,950 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 1\n2026-12-31 10:19:30,985 [INFO] 🧠 Mesaj NOU #31850 (1 lipite) de la Cagil Batuhan Keles (Kogalniceanu 9B): \"Teşekkür ederim\nMesaj tradus: Thank you...\"\n2026-12-31 10:19:30,986 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-31 10:19:30,987 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-31 10:19:31,697 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-31 10:19:32,260 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Cagil Batuhan Keles (Kogalniceanu 9B)]: \"You are very welcome, Cagil! 😊 If you need anything else before your arrival tomorrow, please feel free to ask. Have a great day!\"\n2026-12-31 10:29:36,905 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 10:29:37,127 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-31 10:39:41,549 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 10:39:41,747 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2026-12-31 10:49:42",
+  "raw_logs": "2026-12-31 08:58:52,129 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 09:08:56,835 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 09:08:57,022 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 09:19:01,712 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 09:19:01,914 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 09:29:07,041 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 09:29:07,229 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 09:39:11,709 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 09:39:11,967 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 09:49:16,601 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 09:49:16,804 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 09:59:21,228 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 09:59:21,419 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 10:09:25,846 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 10:09:26,059 [INFO] 📊 Conversatii verificate: 67 | Rezervari cu mesaje NOI: 0\n2026-12-31 10:19:30,746 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 10:19:30,950 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 1\n2026-12-31 10:19:30,985 [INFO] 🧠 Mesaj NOU #31850 (1 lipite) de la Cagil Batuhan Keles (Kogalniceanu 9B): \"Teşekkür ederim\nMesaj tradus: Thank you...\"\n2026-12-31 10:19:30,986 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-31 10:19:30,987 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-31 10:19:31,697 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-31 10:19:32,260 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Cagil Batuhan Keles (Kogalniceanu 9B)]: \"You are very welcome, Cagil! 😊 If you need anything else before your arrival tomorrow, please feel free to ask. Have a great day!\"\n2026-12-31 10:29:36,905 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 10:29:37,127 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-31 10:39:41,549 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 10:39:41,747 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2026-12-31 10:49:46,190 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2026-12-31 10:49:46,378 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 1\n2026-12-31 10:49:46,413 [INFO] 🧠 Mesaj NOU #31855 (2 lipite) de la Sude Deniz Tutuncu (Kogalniceanu 9B): \"Hi Mr. Alexandru we arrived home yesterday at almost 03.00 because our flight got delayed but we lov...\"\n2026-12-31 10:49:46,413 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2026-12-31 10:49:46,414 [INFO] AFC is enabled with max remote calls: 10.\n2026-12-31 10:49:48,144 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2026-12-31 10:49:48,663 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Sude Deniz Tutuncu (Kogalniceanu 9B)]: \"Hello Sude! 😊 I'm so glad to hear you arrived safely despite your delayed flight, but I'm very sorry about the trouble with the Wi-Fi! I have just notified our property manager right now, and he is checking the connection immediately to get it sorted out for you as quickly as possible. Thank you for letting us know!\"\n2026-12-31 10:49:48,858 [INFO] 📲 Alerta WhatsApp [INCIDENT_URGENT] trimisa!",
+  "last_cloud_sync": "2026-12-31 10:59:50",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
