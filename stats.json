@@ -1,16 +1,16 @@
 {
-  "updated_at": "10:06:07",
+  "updated_at": "10:16:14",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 22,
-    "time_saved_str": "33 min",
-    "actions_today": 11,
+    "time_saved_str": "36 min",
+    "actions_today": 12,
     "city_tax_today": 0,
     "city_tax_ron_today": 0,
     "city_tax_month_ron": 0,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 0,
-    "last_check": "10:06"
+    "last_check": "10:16"
   },
   "core_agents": [
     {
@@ -31,7 +31,7 @@
       "state": "error",
       "worked_today": "10 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "6 mesaje"
+      "metric_value": "7 mesaje"
     },
     {
       "id": "clean",
@@ -39,7 +39,7 @@
       "role": "Actualizează Google Sheets și anunță echipa la check-out / bagaje",
       "status": "Activ (Sync 15m)",
       "state": "working",
-      "worked_today": "1 update-uri azi",
+      "worked_today": "2 update-uri azi",
       "metric_label": "Google Sheets",
       "metric_value": "Live Dark UI"
     },
@@ -70,7 +70,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "7 alerte azi",
+      "worked_today": "8 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -378,16 +378,25 @@
     },
     {
       "name": "Old Town Ghica 1",
-      "tasks_today": 2,
-      "tasks_total": 2,
-      "manual_minutes": 6,
-      "last_action": "A trimis răspuns automat oaspetelui",
-      "last_time": "08:17",
+      "tasks_today": 3,
+      "tasks_total": 3,
+      "manual_minutes": 9,
+      "last_action": "Check-out înregistrat la ora 08:00 + Sync Tabel",
+      "last_time": "10:06",
       "status": "working",
       "guest": "Federica Lo Muzio (Check-out azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2027-01-01 10:06",
+          "time": "10:06",
+          "is_today": true,
+          "guest": "Anastasia Sardi",
+          "guest_msg": "Good morning and happy new year!as I understand this message is automated cause as you know we have ...",
+          "text": "Good morning Anastasia! Happy New Year! 🎉 Thank you so much for letting us know your departure time—checking out at 8:00 AM works perfectly. Also, thank you for your kind words about the apartment and your understanding regarding New Year's Eve. We are sincerely sorry for the disturbance caused by the neighbors last night; we truly appreciate you letting us know, and we will address it with the building administration. Have a safe and pleasant journey back home, and we would be thrilled to welcome you again in the future! 🌟",
+          "source": "Agent AI"
+        },
         {
           "date": "01 Jan 2027 08:1",
           "time": "08:17",
@@ -513,18 +522,9 @@
           "guest_msg": "Good morning!we have made the transfer through my husband's account.also,he sent you a message from ...",
           "text": "Good morning Anastasia! Thank you so much for letting us know and for completing the transfer. We have received it. Have a wonderful stay in Bucharest! 🌟",
           "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-29 19:07",
-          "time": "19:07",
-          "is_today": false,
-          "guest": "Anastasia Sardi",
-          "guest_msg": "Hi!Please send me the details to transfer the amount with revolut....",
-          "text": "Hello Anastasia! Here are the Revolut details for the city tax payment:\n\nRevolut tag: @alexpricop\n\nPlease let us know once you have completed the transfer. Thank you! 🌟",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 2
+      "mesaje_trimise_azi": 3
     },
     {
       "name": "Biserica Amzei 27",
@@ -2289,6 +2289,27 @@
   },
   "feed": [
     {
+      "time": "10:06",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2027-01-01 10:06:13,709 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "10:06",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2027-01-01 10:06:13,656 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Anastasia Sardi (Old Town Ghica 1)]: \"Good morning Anast",
+      "type": "success"
+    },
+    {
+      "time": "10:06",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2027-01-01 10:06:11,553 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "09:56",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2322,31 +2343,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2027-01-01 09:35:55,080 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
       "type": "success"
-    },
-    {
-      "time": "09:35",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2027-01-01 09:35:54,903 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Joseph Grech (Rigas29 -2BR)]: \"Hello Joseph! Perfect, yo",
-      "type": "success"
-    },
-    {
-      "time": "09:35",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2027-01-01 09:35:53,149 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 1",
-      "type": "info"
-    },
-    {
-      "time": "09:25",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2027-01-01 09:25:48,007 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!",
-      "type": "success"
     }
   ],
-  "raw_logs": "2027-01-01 09:05:36,548 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 09:05:36,781 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 09:15:41,412 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 09:15:41,609 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 09:25:46,072 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 09:25:46,264 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 1\n2027-01-01 09:25:46,297 [INFO] 🧠 Mesaj NOU #32088 (1 lipite) de la Joseph Grech (Rigas29 -2BR): \"Hi, good morning and happy new year. Can we send the 40 ron by card ?...\"\n2027-01-01 09:25:46,298 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 09:25:46,299 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 09:25:47,288 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 09:25:47,810 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Joseph Grech (Rigas29 -2BR)]: \"Hello Joseph! Happy New Year to you too! 🥂 Since your reservation is through Booking.com, you can easily pay the city tax using one of the following methods. Please let us know which one you prefer, and we will send you the exact payment details right away:\n• PayPal: https://www.paypal.me/pricopalexandrumihai\n• Revolut tag: @alexpricop\n• Wise tag: @alexandrup80 | Payment link: https://wise.com/pay/me/alexandrup80\n• Bank account (EUR IBAN): RO40REVO0000107967693391 (Account holder: Alexandru-Mihai Pricop)\nThank you!\"\n2027-01-01 09:25:48,007 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2027-01-01 09:35:52,909 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 09:35:53,149 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 1\n2027-01-01 09:35:53,182 [INFO] 🧠 Mesaj NOU #32090 (1 lipite) de la Joseph Grech (Rigas29 -2BR): \"Hi, i will pay by revolut...\"\n2027-01-01 09:35:53,183 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 09:35:53,183 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 09:35:54,036 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 09:35:54,903 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Joseph Grech (Rigas29 -2BR)]: \"Hello Joseph! Perfect, you can send the 40 RON via Revolut using the tag @alexpricop. Thank you very much, and let us know once it's done! Have a wonderful day! 🥂\"\n2027-01-01 09:35:55,080 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2027-01-01 09:46:00,231 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 09:46:00,448 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 1\n2027-01-01 09:46:00,485 [INFO] 🧠 Mesaj NOU #32092 (1 lipite) de la Joseph Grech (Rigas29 -2BR): \"Hi, just sent....\"\n2027-01-01 09:46:00,486 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 09:46:00,486 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 09:46:01,299 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 09:46:02,177 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Joseph Grech (Rigas29 -2BR)]: \"Hello Joseph! Thank you very much for letting us know and for sending the payment. We hope you've had a wonderful stay with us in Bucharest and a Happy New Year! Safe travels back home, and we'd love to welcome you again in the future! 🥂\"\n2027-01-01 09:46:02,355 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2027-01-01 09:56:06,837 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 09:56:07,038 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2027-01-01 10:06:08",
+  "raw_logs": "2027-01-01 09:25:46,299 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 09:25:47,288 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 09:25:47,810 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Joseph Grech (Rigas29 -2BR)]: \"Hello Joseph! Happy New Year to you too! 🥂 Since your reservation is through Booking.com, you can easily pay the city tax using one of the following methods. Please let us know which one you prefer, and we will send you the exact payment details right away:\n• PayPal: https://www.paypal.me/pricopalexandrumihai\n• Revolut tag: @alexpricop\n• Wise tag: @alexandrup80 | Payment link: https://wise.com/pay/me/alexandrup80\n• Bank account (EUR IBAN): RO40REVO0000107967693391 (Account holder: Alexandru-Mihai Pricop)\nThank you!\"\n2027-01-01 09:25:48,007 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2027-01-01 09:35:52,909 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 09:35:53,149 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 1\n2027-01-01 09:35:53,182 [INFO] 🧠 Mesaj NOU #32090 (1 lipite) de la Joseph Grech (Rigas29 -2BR): \"Hi, i will pay by revolut...\"\n2027-01-01 09:35:53,183 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 09:35:53,183 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 09:35:54,036 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 09:35:54,903 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Joseph Grech (Rigas29 -2BR)]: \"Hello Joseph! Perfect, you can send the 40 RON via Revolut using the tag @alexpricop. Thank you very much, and let us know once it's done! Have a wonderful day! 🥂\"\n2027-01-01 09:35:55,080 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2027-01-01 09:46:00,231 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 09:46:00,448 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 1\n2027-01-01 09:46:00,485 [INFO] 🧠 Mesaj NOU #32092 (1 lipite) de la Joseph Grech (Rigas29 -2BR): \"Hi, just sent....\"\n2027-01-01 09:46:00,486 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 09:46:00,486 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 09:46:01,299 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 09:46:02,177 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Joseph Grech (Rigas29 -2BR)]: \"Hello Joseph! Thank you very much for letting us know and for sending the payment. We hope you've had a wonderful stay with us in Bucharest and a Happy New Year! Safe travels back home, and we'd love to welcome you again in the future! 🥂\"\n2027-01-01 09:46:02,355 [INFO] 📲 Alerta WhatsApp [PLATA_DIRECTA] trimisa!\n2027-01-01 09:56:06,837 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 09:56:07,038 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 10:06:11,346 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 10:06:11,553 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 1\n2027-01-01 10:06:11,585 [INFO] 🧠 Mesaj NOU #32094 (1 lipite) de la Anastasia Sardi (Old Town Ghica 1): \"Good morning and happy new year!as I understand this message is automated cause as you know we have ...\"\n2027-01-01 10:06:11,585 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 10:06:11,586 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 10:06:12,712 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 10:06:13,656 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Anastasia Sardi (Old Town Ghica 1)]: \"Good morning Anastasia! Happy New Year! 🎉 Thank you so much for letting us know your departure time—checking out at 8:00 AM works perfectly. Also, thank you for your kind words about the apartment and your understanding regarding New Year's Eve. We are sincerely sorry for the disturbance caused by the neighbors last night; we truly appreciate you letting us know, and we will address it with the building administration. Have a safe and pleasant journey back home, and we would be thrilled to welcome you again in the future! 🌟\"\n2027-01-01 10:06:13,709 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+  "last_cloud_sync": "2027-01-01 10:16:14",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
