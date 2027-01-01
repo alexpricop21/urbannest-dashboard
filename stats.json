@@ -1,16 +1,16 @@
 {
-  "updated_at": "08:55:28",
+  "updated_at": "09:05:33",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 22,
-    "time_saved_str": "21 min",
-    "actions_today": 7,
+    "time_saved_str": "24 min",
+    "actions_today": 8,
     "city_tax_today": 0,
     "city_tax_ron_today": 0,
     "city_tax_month_ron": 0,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 0,
-    "last_check": "08:55"
+    "last_check": "09:05"
   },
   "core_agents": [
     {
@@ -29,7 +29,7 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "6 răspunsuri azi",
+      "worked_today": "7 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
       "metric_value": "3 mesaje"
     },
@@ -78,9 +78,9 @@
   "apartments": [
     {
       "name": "Magheru 29C 2BR",
-      "tasks_today": 3,
-      "tasks_total": 3,
-      "manual_minutes": 9,
+      "tasks_today": 4,
+      "tasks_total": 4,
+      "manual_minutes": 12,
       "last_action": "Check-out înregistrat la ora 08:05 + Sync Tabel",
       "last_time": "08:05",
       "status": "working",
@@ -2289,6 +2289,13 @@
   },
   "feed": [
     {
+      "time": "08:55",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2027-01-01 08:55:32,198 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0",
+      "type": "info"
+    },
+    {
       "time": "08:45",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -2336,17 +2343,10 @@
       "title": "Răspuns automat trimis oaspetelui",
       "desc": "2027-01-01 08:05:06,880 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
       "type": "success"
-    },
-    {
-      "time": "08:05",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2027-01-01 08:05:06,660 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Patricia Tomutia (Magheru 29C -2BR)]: \"Good morning Patr",
-      "type": "success"
     }
   ],
-  "raw_logs": "2027-01-01 07:04:36,433 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:04:36,638 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:14:41,168 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:14:41,365 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:24:45,864 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:24:46,062 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:34:50,426 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:34:50,651 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:44:55,631 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:44:55,882 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:55:00,330 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:55:00,511 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 08:05:05,031 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 08:05:05,206 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 1\n2027-01-01 08:05:05,248 [INFO] 🧠 Mesaj NOU #32078 (1 lipite) de la Patricia Tomutia (Magheru 29C -2BR): \"Neața bună, cheia este în cutia de la intrare, în același loc ca și la sosirea noastră!\nMesaj tradu...\"\n2027-01-01 08:05:05,249 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 08:05:05,250 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 08:05:06,130 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 08:05:06,660 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Patricia Tomutia (Magheru 29C -2BR)]: \"Good morning Patricia! ☀️ Thank you very much for letting us know and for staying with us! We wish you and Virgil a Happy New Year as well! 🎉 Have a safe journey back home and we hope to host you again! Best regards!\"\n2027-01-01 08:05:06,880 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2027-01-01 08:15:11,482 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 08:15:11,671 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 08:25:16,060 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 08:25:16,285 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 08:35:20,860 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 08:35:21,043 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 08:35:21,045 [INFO] ☀️ [RAPORT MATINAL 08:30] Trimit rezumatul zilnic către Admin pe WhatsApp...\n2027-01-01 08:45:25,644 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 08:45:25,847 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 1\n2027-01-01 08:45:25,881 [INFO] 🧠 Mesaj NOU #32085 (1 lipite) de la Patricia Tomutia (Magheru 29C -2BR): \"⭐️⭐️⭐️⭐️⭐️...\"\n2027-01-01 08:45:25,882 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 08:45:25,883 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 08:45:26,626 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 08:45:27,219 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Patricia Tomutia (Magheru 29C -2BR)]: \"Thank you so much for the 5-star rating, Patricia! ⭐ We are thrilled you enjoyed your stay with us and wish you and Virgil a wonderful New Year! We hope to host you again soon! 🌟\"",
-  "last_cloud_sync": "2027-01-01 08:55:28",
+  "raw_logs": "2027-01-01 07:14:41,168 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:14:41,365 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:24:45,864 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:24:46,062 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:34:50,426 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:34:50,651 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:44:55,631 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:44:55,882 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:55:00,330 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:55:00,511 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 08:05:05,031 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 08:05:05,206 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 1\n2027-01-01 08:05:05,248 [INFO] 🧠 Mesaj NOU #32078 (1 lipite) de la Patricia Tomutia (Magheru 29C -2BR): \"Neața bună, cheia este în cutia de la intrare, în același loc ca și la sosirea noastră!\nMesaj tradu...\"\n2027-01-01 08:05:05,249 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 08:05:05,250 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 08:05:06,130 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 08:05:06,660 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Patricia Tomutia (Magheru 29C -2BR)]: \"Good morning Patricia! ☀️ Thank you very much for letting us know and for staying with us! We wish you and Virgil a Happy New Year as well! 🎉 Have a safe journey back home and we hope to host you again! Best regards!\"\n2027-01-01 08:05:06,880 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2027-01-01 08:15:11,482 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 08:15:11,671 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 08:25:16,060 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 08:25:16,285 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 08:35:20,860 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 08:35:21,043 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 08:35:21,045 [INFO] ☀️ [RAPORT MATINAL 08:30] Trimit rezumatul zilnic către Admin pe WhatsApp...\n2027-01-01 08:45:25,644 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 08:45:25,847 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 1\n2027-01-01 08:45:25,881 [INFO] 🧠 Mesaj NOU #32085 (1 lipite) de la Patricia Tomutia (Magheru 29C -2BR): \"⭐️⭐️⭐️⭐️⭐️...\"\n2027-01-01 08:45:25,882 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 08:45:25,883 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 08:45:26,626 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 08:45:27,219 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Patricia Tomutia (Magheru 29C -2BR)]: \"Thank you so much for the 5-star rating, Patricia! ⭐ We are thrilled you enjoyed your stay with us and wish you and Virgil a wonderful New Year! We hope to host you again soon! 🌟\"\n2027-01-01 08:55:31,985 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 08:55:32,198 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0",
+  "last_cloud_sync": "2027-01-01 09:05:33",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
