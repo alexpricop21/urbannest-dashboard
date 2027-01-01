@@ -1,16 +1,16 @@
 {
-  "updated_at": "12:37:27",
+  "updated_at": "12:47:34",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 22,
-    "time_saved_str": "48 min",
-    "actions_today": 16,
+    "time_saved_str": "51 min",
+    "actions_today": 17,
     "city_tax_today": 0,
     "city_tax_ron_today": 0,
     "city_tax_month_ron": 0,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 0,
-    "last_check": "12:37"
+    "last_check": "12:47"
   },
   "core_agents": [
     {
@@ -29,9 +29,9 @@
       "role": "Cunoaște ghidul fiecărui apartament și răspunde în engleză oaspeților",
       "status": "Atenție (Eroare Watchdog)",
       "state": "error",
-      "worked_today": "13 răspunsuri azi",
+      "worked_today": "14 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "10 mesaje"
+      "metric_value": "11 mesaje"
     },
     {
       "id": "clean",
@@ -70,7 +70,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "10 alerte azi",
+      "worked_today": "11 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -528,9 +528,9 @@
     },
     {
       "name": "Old Town Tonitza 11 B",
-      "tasks_today": 2,
-      "tasks_total": 2,
-      "manual_minutes": 6,
+      "tasks_today": 3,
+      "tasks_total": 3,
+      "manual_minutes": 9,
       "last_action": "Check-out înregistrat la ora 10:56 + Sync Tabel",
       "last_time": "10:56",
       "status": "working",
@@ -538,6 +538,15 @@
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2027-01-01 12:37",
+          "time": "12:37",
+          "is_today": true,
+          "guest": "Panagiotis Gryparis",
+          "guest_msg": "We'll leave on the same day, 2nd January, at night, so you can come to clean even earlier on the 3rd...",
+          "text": "Hello Panagiotis! 🌟 Thank you so much for letting us know and for being so thoughtful! That is really helpful for our team. Since your check-out date is January 3rd, please remember that standard check-out is by 11:00 AM on that day, and don't forget to place the keys back inside the lockbox and scramble the code when you leave. Have a wonderful stay in Bucharest! ✈️",
+          "source": "Agent AI"
+        },
         {
           "date": "2027-01-01 12:27",
           "time": "12:27",
@@ -665,7 +674,7 @@
           "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 2
+      "mesaje_trimise_azi": 3
     },
     {
       "name": "Biserica Amzei 27",
@@ -1148,6 +1157,15 @@
           "source": "5StarDesk"
         },
         {
+          "date": "27 Dec 2026 12:4",
+          "time": "12:41",
+          "is_today": false,
+          "guest": "Madalina Cazacu",
+          "guest_msg": "",
+          "text": "Hello Madalina! Standard check-in starts at 3:00 PM (15:00). We cannot guarantee early check-in right now because our cleaning team is preparing the apartment, but we are checking with them and will do our best to have it ready for you before 3:00 PM and notify you as soon as it is ready! ✨",
+          "source": "5StarDesk"
+        },
+        {
           "date": "26 Dec 2026 19:4",
           "time": "19:42",
           "is_today": false,
@@ -1244,15 +1262,6 @@
           "guest": "Sude Deniz Tutuncu",
           "guest_msg": "Hi Mr. Alexandru we arrived home yesterday at almost 03.00 because our flight got delayed but we lov...",
           "text": "Hello Sude! 😊 I'm so glad to hear you arrived safely despite your delayed flight, but I'm very sorry about the trouble with the Wi-Fi! I have just notified our property manager right now, and he is checking the connection immediately to get it sorted out for you as quickly as possible. Thank you for letting us know!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-31 10:19",
-          "time": "10:19",
-          "is_today": false,
-          "guest": "Cagil Batuhan Keles",
-          "guest_msg": "Teşekkür ederim\n Mesaj tradus: Thank you...",
-          "text": "You are very welcome, Cagil! 😊 If you need anything else before your arrival tomorrow, please feel free to ask. Have a great day!",
           "source": "Agent AI"
         }
       ],
@@ -2307,6 +2316,27 @@
   },
   "feed": [
     {
+      "time": "12:37",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2027-01-01 12:37:34,020 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "12:37",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2027-01-01 12:37:34,015 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Panagiotis Gryparis (Old Town Tonitza 11 B)]: \"Hello Pan",
+      "type": "success"
+    },
+    {
+      "time": "12:37",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2027-01-01 12:37:32,596 [INFO] 📊 Conversatii verificate: 63 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "12:27",
       "icon": "💬",
       "title": "Răspuns automat trimis oaspetelui",
@@ -2340,31 +2370,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2027-01-01 12:07:15,438 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "11:57",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2027-01-01 11:57:10,620 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "11:47",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2027-01-01 11:47:05,705 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "11:37",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2027-01-01 11:37:00,145 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2027-01-01 10:56:37,383 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 10:56:37,383 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 10:56:38,867 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 10:56:39,449 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Andreas Sonneck (Old Town Tonitza 11 B)]: \"Hello Andreas! 🌟 Thank you so much for letting us know and for placing the key back in the lockbox. We hope you had a fantastic stay in Bucharest and a wonderful New Year's Eve! Safe travels home, and we'd love to host you again!\"\n2027-01-01 10:56:39,685 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2027-01-01 11:06:44,322 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 11:06:44,524 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 1\n2027-01-01 11:06:44,557 [INFO] 🧠 Mesaj NOU #32116 (1 lipite) de la Ally McLean (Biserica Amzei 27): \"We have checked out now...\"\n2027-01-01 11:06:44,557 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 11:06:44,558 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 11:06:45,440 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 11:06:45,943 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Ally McLean (Biserica Amzei 27)]: \"Thank you so much for staying with us, Ally! ❤️ We hope you had a wonderful time in Bucharest. Have a safe and smooth trip home, and we look forward to welcoming you back in the future! 😊\"\n2027-01-01 11:06:45,946 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2027-01-01 11:16:50,434 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 11:16:50,592 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 11:26:54,968 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 11:26:55,162 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 11:36:59,928 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 11:37:00,145 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 11:47:05,528 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 11:47:05,705 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 11:57:10,421 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 11:57:10,620 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 12:07:15,217 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 12:07:15,438 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 12:17:19,956 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 12:17:20,143 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 12:27:24,707 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 12:27:24,922 [INFO] 📊 Conversatii verificate: 63 | Rezervari cu mesaje NOI: 1\n2027-01-01 12:27:24,954 [INFO] 🧠 Mesaj NOU #32127 (1 lipite) de la Panagiotis Gryparis (Old Town Tonitza 11 B): \"Thank you! We arrive tomorrow at 6 in the morning, we'll also leave the Airbnb sooner than the estim...\"\n2027-01-01 12:27:24,955 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 12:27:24,956 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 12:27:26,076 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 12:27:26,690 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Panagiotis Gryparis (Old Town Tonitza 11 B)]: \"Hello Panagiotis! 🌟 Thank you for letting us know. Standard check-in starts at 3:00 PM (15:00) via self-check-in, and exact access instructions will be sent to you automatically one day before arrival. Since you are arriving early tomorrow morning at 6:00 AM, please note that you are welcome to drop off your luggage inside the apartment after 11:00 AM once the previous guests check out, provided you place the key back in the lockbox for our cleaning team. We will notify you as soon as the apartment is clean and ready! Have a safe trip to Bucharest! ✈️\"\n2027-01-01 12:27:26,890 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!",
-  "last_cloud_sync": "2027-01-01 12:37:28",
+  "raw_logs": "2027-01-01 11:06:44,557 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 11:06:44,558 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 11:06:45,440 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 11:06:45,943 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Ally McLean (Biserica Amzei 27)]: \"Thank you so much for staying with us, Ally! ❤️ We hope you had a wonderful time in Bucharest. Have a safe and smooth trip home, and we look forward to welcoming you back in the future! 😊\"\n2027-01-01 11:06:45,946 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2027-01-01 11:16:50,434 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 11:16:50,592 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 11:26:54,968 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 11:26:55,162 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 11:36:59,928 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 11:37:00,145 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 11:47:05,528 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 11:47:05,705 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 11:57:10,421 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 11:57:10,620 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 12:07:15,217 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 12:07:15,438 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 12:17:19,956 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 12:17:20,143 [INFO] 📊 Conversatii verificate: 62 | Rezervari cu mesaje NOI: 0\n2027-01-01 12:27:24,707 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 12:27:24,922 [INFO] 📊 Conversatii verificate: 63 | Rezervari cu mesaje NOI: 1\n2027-01-01 12:27:24,954 [INFO] 🧠 Mesaj NOU #32127 (1 lipite) de la Panagiotis Gryparis (Old Town Tonitza 11 B): \"Thank you! We arrive tomorrow at 6 in the morning, we'll also leave the Airbnb sooner than the estim...\"\n2027-01-01 12:27:24,955 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 12:27:24,956 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 12:27:26,076 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 12:27:26,690 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Panagiotis Gryparis (Old Town Tonitza 11 B)]: \"Hello Panagiotis! 🌟 Thank you for letting us know. Standard check-in starts at 3:00 PM (15:00) via self-check-in, and exact access instructions will be sent to you automatically one day before arrival. Since you are arriving early tomorrow morning at 6:00 AM, please note that you are welcome to drop off your luggage inside the apartment after 11:00 AM once the previous guests check out, provided you place the key back in the lockbox for our cleaning team. We will notify you as soon as the apartment is clean and ready! Have a safe trip to Bucharest! ✈️\"\n2027-01-01 12:27:26,890 [INFO] 📲 Alerta WhatsApp [CURATENIE] trimisa!\n2027-01-01 12:37:31,448 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 12:37:32,596 [INFO] 📊 Conversatii verificate: 63 | Rezervari cu mesaje NOI: 1\n2027-01-01 12:37:32,629 [INFO] 🧠 Mesaj NOU #32129 (1 lipite) de la Panagiotis Gryparis (Old Town Tonitza 11 B): \"We'll leave on the same day, 2nd January, at night, so you can come to clean even earlier on the 3rd...\"\n2027-01-01 12:37:32,629 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 12:37:32,630 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 12:37:33,539 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 12:37:34,015 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Panagiotis Gryparis (Old Town Tonitza 11 B)]: \"Hello Panagiotis! 🌟 Thank you so much for letting us know and for being so thoughtful! That is really helpful for our team. Since your check-out date is January 3rd, please remember that standard check-out is by 11:00 AM on that day, and don't forget to place the keys back inside the lockbox and scramble the code when you leave. Have a wonderful stay in Bucharest! ✈️\"\n2027-01-01 12:37:34,020 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+  "last_cloud_sync": "2027-01-01 12:47:35",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
