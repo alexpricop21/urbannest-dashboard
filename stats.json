@@ -1,5 +1,5 @@
 {
-  "updated_at": "00:44:02",
+  "updated_at": "00:54:08",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 21,
@@ -10,7 +10,7 @@
     "city_tax_month_ron": 170,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 5,
-    "last_check": "00:44"
+    "last_check": "00:54"
   },
   "core_agents": [
     {
@@ -31,7 +31,7 @@
       "state": "error",
       "worked_today": "0 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "0 mesaje"
+      "metric_value": "1 mesaje"
     },
     {
       "id": "clean",
@@ -522,13 +522,22 @@
       "tasks_today": 0,
       "tasks_total": 0,
       "manual_minutes": 0,
-      "last_action": "Monitorizează rezervările și mesajele noi",
-      "last_time": "Azi",
-      "status": "standby",
+      "last_action": "A analizat mesajul oaspetelui",
+      "last_time": "00:41",
+      "status": "working",
       "guest": "Alessandra Persico (Check-in azi)",
       "urgenta_azi": false,
       "urgente_mesaje": [],
       "mesaje_trimise": [
+        {
+          "date": "2027-01-02 00:44",
+          "time": "00:44",
+          "is_today": true,
+          "guest": "Aiden Ho",
+          "guest_msg": "May I know whether is tap water safe to drink in Bucharest?...",
+          "text": "Hello Aiden! 🌊 While the tap water in Bucharest is treated and technically considered safe, most locals and visitors prefer to drink bottled or filtered water for taste and preference. Enjoy your stay! 😊",
+          "source": "Agent AI"
+        },
         {
           "date": "30 Dec 2026 17:0",
           "time": "17:03",
@@ -654,18 +663,9 @@
           "guest_msg": "",
           "text": "That sounds great, Alex! 😊 There's no problem at all arriving around 17:00–18:00. Since you can check in anytime after 15:00 using our self check-in system, you can take your time. Exact access details are ready for you. Have a safe trip, and let us know if you need anything else! 🔑✨",
           "source": "5StarDesk"
-        },
-        {
-          "date": "2027-01-01 17:40",
-          "time": "17:40",
-          "is_today": false,
-          "guest": "Cagil Batuhan Keles",
-          "guest_msg": "Ödemeyi şimdi yaptım, kontrol edebilir misin ?\n Mesaj tradus: I just made the payment. Can you check...",
-          "text": "Thank you for confirming, Cagil! 😊 I will check our system shortly. Have a wonderful evening ahead!",
-          "source": "Agent AI"
         }
       ],
-      "mesaje_trimise_azi": 0
+      "mesaje_trimise_azi": 1
     },
     {
       "name": "Kogalniceanu 9C",
@@ -2316,6 +2316,20 @@
   },
   "feed": [
     {
+      "time": "00:44",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2027-01-02 00:44:07,311 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Aiden Ho (Kogalniceanu 9B)]: \"Hello Aiden! 🌊 While the t",
+      "type": "success"
+    },
+    {
+      "time": "00:44",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2027-01-02 00:44:05,900 [INFO] 📊 Conversatii verificate: 64 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "00:34",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2356,24 +2370,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2027-01-01 23:43:35,698 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "23:33",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2027-01-01 23:33:31,008 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "23:23",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2027-01-01 23:23:26,200 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
     }
   ],
-  "raw_logs": "2027-01-01 21:52:40,752 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 21:52:40,974 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2027-01-01 22:02:45,643 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 22:02:45,875 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2027-01-01 22:12:50,703 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 22:12:50,907 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2027-01-01 22:22:55,426 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 22:22:55,616 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2027-01-01 22:33:01,810 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 22:33:02,155 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2027-01-01 22:43:06,823 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 22:43:07,033 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2027-01-01 22:53:11,480 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 22:53:11,700 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2027-01-01 23:03:16,564 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 23:03:16,749 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2027-01-01 23:13:21,224 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 23:13:21,422 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2027-01-01 23:23:25,971 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 23:23:26,200 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2027-01-01 23:33:30,770 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 23:33:31,008 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2027-01-01 23:43:35,492 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 23:43:35,698 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2027-01-01 23:53:40,835 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 23:53:41,024 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2027-01-02 00:03:45,609 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-02 00:03:45,831 [INFO] 📊 Conversatii verificate: 63 | Rezervari cu mesaje NOI: 0\n2027-01-02 00:03:45,832 [INFO] 💾 [BACKUP ZIP] Pornesc backup-ul rotativ săptămânal al ghidurilor și stărilor...\n2027-01-02 00:13:50,694 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-02 00:13:50,883 [INFO] 📊 Conversatii verificate: 63 | Rezervari cu mesaje NOI: 0\n2027-01-02 00:23:55,819 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-02 00:23:56,041 [INFO] 📊 Conversatii verificate: 63 | Rezervari cu mesaje NOI: 0\n2027-01-02 00:34:00,665 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-02 00:34:00,917 [INFO] 📊 Conversatii verificate: 63 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2027-01-02 00:44:02",
+  "raw_logs": "2027-01-01 22:22:55,616 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2027-01-01 22:33:01,810 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 22:33:02,155 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2027-01-01 22:43:06,823 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 22:43:07,033 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2027-01-01 22:53:11,480 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 22:53:11,700 [INFO] 📊 Conversatii verificate: 68 | Rezervari cu mesaje NOI: 0\n2027-01-01 23:03:16,564 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 23:03:16,749 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2027-01-01 23:13:21,224 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 23:13:21,422 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2027-01-01 23:23:25,971 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 23:23:26,200 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2027-01-01 23:33:30,770 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 23:33:31,008 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2027-01-01 23:43:35,492 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 23:43:35,698 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2027-01-01 23:53:40,835 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 23:53:41,024 [INFO] 📊 Conversatii verificate: 69 | Rezervari cu mesaje NOI: 0\n2027-01-02 00:03:45,609 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-02 00:03:45,831 [INFO] 📊 Conversatii verificate: 63 | Rezervari cu mesaje NOI: 0\n2027-01-02 00:03:45,832 [INFO] 💾 [BACKUP ZIP] Pornesc backup-ul rotativ săptămânal al ghidurilor și stărilor...\n2027-01-02 00:13:50,694 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-02 00:13:50,883 [INFO] 📊 Conversatii verificate: 63 | Rezervari cu mesaje NOI: 0\n2027-01-02 00:23:55,819 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-02 00:23:56,041 [INFO] 📊 Conversatii verificate: 63 | Rezervari cu mesaje NOI: 0\n2027-01-02 00:34:00,665 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-02 00:34:00,917 [INFO] 📊 Conversatii verificate: 63 | Rezervari cu mesaje NOI: 0\n2027-01-02 00:44:05,709 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-02 00:44:05,900 [INFO] 📊 Conversatii verificate: 64 | Rezervari cu mesaje NOI: 1\n2027-01-02 00:44:05,974 [INFO] 🧠 Mesaj NOU #32225 (1 lipite) de la Aiden Ho (Kogalniceanu 9B): \"May I know whether is tap water safe to drink in Bucharest?...\"\n2027-01-02 00:44:05,978 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-02 00:44:05,985 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-02 00:44:06,821 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-02 00:44:07,311 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Aiden Ho (Kogalniceanu 9B)]: \"Hello Aiden! 🌊 While the tap water in Bucharest is treated and technically considered safe, most locals and visitors prefer to drink bottled or filtered water for taste and preference. Enjoy your stay! 😊\"",
+  "last_cloud_sync": "2027-01-02 00:54:08",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
