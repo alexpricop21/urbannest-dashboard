@@ -1,5 +1,5 @@
 {
-  "updated_at": "08:05:01",
+  "updated_at": "08:15:07",
   "summary": {
     "apartments_count": 15,
     "conversations_monitored": 22,
@@ -10,7 +10,7 @@
     "city_tax_month_ron": 0,
     "city_tax_month_paid_ron": 0,
     "city_tax_pending_count": 0,
-    "last_check": "08:05"
+    "last_check": "08:15"
   },
   "core_agents": [
     {
@@ -31,7 +31,7 @@
       "state": "error",
       "worked_today": "2 răspunsuri azi",
       "metric_label": "Mesaje primite azi",
-      "metric_value": "1 mesaje"
+      "metric_value": "2 mesaje"
     },
     {
       "id": "clean",
@@ -70,7 +70,7 @@
       "role": "Trimite alertele direct pe telefon și pe grupul de curățenie",
       "status": "Conectat 24/7",
       "state": "working",
-      "worked_today": "7 alerte azi",
+      "worked_today": "8 alerte azi",
       "metric_label": "Auto-vindecare",
       "metric_value": "Scut Activ"
     }
@@ -81,8 +81,8 @@
       "tasks_today": 2,
       "tasks_total": 2,
       "manual_minutes": 6,
-      "last_action": "Check-out înregistrat la ora 07:00 + Sync Tabel",
-      "last_time": "06:44",
+      "last_action": "Check-out înregistrat la ora 08:05 + Sync Tabel",
+      "last_time": "08:05",
       "status": "working",
       "guest": "Sujan Subba (Check-in azi)",
       "urgenta_azi": false,
@@ -557,6 +557,15 @@
           "source": "5StarDesk"
         },
         {
+          "date": "27 Dec 2026 06:5",
+          "time": "06:58",
+          "is_today": false,
+          "guest": "Giovanni Gargano",
+          "guest_msg": "",
+          "text": "Hello Giovanni! Thank you so much for letting us know, and thank you for leaving the keys safely back in the lockbox. I have noted your checkout and will forward your message regarding the cleaning fee to the manager so he can review it. We hope you had a safe trip home, and we look forward to hosting you again!",
+          "source": "5StarDesk"
+        },
+        {
           "date": "2026-12-31 22:30",
           "time": "22:30",
           "is_today": false,
@@ -653,15 +662,6 @@
           "guest": "Veselin Bakardzhiev",
           "guest_msg": "Hi, can we check in a little earlier? Around 14:30...",
           "text": "Hello Veselin! 😊 Standard check-in starts at 3:00 PM (15:00). We cannot guarantee early check-in right now since it depends on our cleaning team's schedule, but we are checking with them and will do our best to have the apartment ready before 3:00 PM and notify you as soon as it is ready. If you arrive after 11:00 AM, you are also welcome to drop off your luggage in the apartment as long as you leave the key back in the lockbox for the cleaners. Let us know if you need anything else!",
-          "source": "Agent AI"
-        },
-        {
-          "date": "2026-12-27 06:58",
-          "time": "06:58",
-          "is_today": false,
-          "guest": "Giovanni Gargano",
-          "guest_msg": "Buongiorno, abbiamo appena lasciato l'appartamento. Le chiavi sono state riposte nell'apposita custo...",
-          "text": "Hello Giovanni! Thank you so much for letting us know, and thank you for leaving the keys safely back in the lockbox. I have noted your checkout and will forward your message regarding the cleaning fee to the manager so he can review it. We hope you had a safe trip home, and we look forward to hosting you again!",
           "source": "Agent AI"
         }
       ],
@@ -2289,6 +2289,27 @@
   },
   "feed": [
     {
+      "time": "08:05",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2027-01-01 08:05:06,880 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+      "type": "success"
+    },
+    {
+      "time": "08:05",
+      "icon": "💬",
+      "title": "Răspuns automat trimis oaspetelui",
+      "desc": "2027-01-01 08:05:06,660 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Patricia Tomutia (Magheru 29C -2BR)]: \"Good morning Patr",
+      "type": "success"
+    },
+    {
+      "time": "08:05",
+      "icon": "🔄",
+      "title": "Verificare 5StarDesk completă",
+      "desc": "2027-01-01 08:05:05,206 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 1",
+      "type": "info"
+    },
+    {
       "time": "07:55",
       "icon": "🔄",
       "title": "Verificare 5StarDesk completă",
@@ -2322,31 +2343,10 @@
       "title": "Verificare 5StarDesk completă",
       "desc": "2027-01-01 07:14:41,365 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0",
       "type": "info"
-    },
-    {
-      "time": "07:04",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2027-01-01 07:04:36,638 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "06:54",
-      "icon": "🔄",
-      "title": "Verificare 5StarDesk completă",
-      "desc": "2027-01-01 06:54:31,943 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0",
-      "type": "info"
-    },
-    {
-      "time": "06:44",
-      "icon": "💬",
-      "title": "Răspuns automat trimis oaspetelui",
-      "desc": "2027-01-01 06:44:27,054 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
-      "type": "success"
     }
   ],
-  "raw_logs": "2027-01-01 05:54:01,410 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 05:54:01,626 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 06:04:06,105 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 06:04:06,300 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 06:14:10,837 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 06:14:11,031 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 06:24:15,420 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 06:24:15,603 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 06:34:20,087 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 06:34:20,294 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 06:44:25,119 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 06:44:25,320 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 1\n2027-01-01 06:44:25,379 [INFO] 🧠 Mesaj NOU #32068 (1 lipite) de la Patricia Tomutia (Magheru 29C -2BR): \"Guten Morgen, Wir sind ab 7:00 Uhr weg! Vielen Dank\nGruß Patricia und Virgil\nUn an nou fericit!\nM...\"\n2027-01-01 06:44:25,380 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 06:44:25,381 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 06:44:26,279 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 06:44:26,783 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Patricia Tomutia (Magheru 29C -2BR)]: \"Good morning Patricia! ☀️ Thank you very much for letting us know and for staying with us! We wish you and Virgil a Happy New Year as well! 🎉 Please don't forget to leave the keys inside the lockbox and scramble the code when you leave. Have a safe journey back home! Best regards!\"\n2027-01-01 06:44:27,054 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2027-01-01 06:54:31,746 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 06:54:31,943 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:04:36,433 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:04:36,638 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:14:41,168 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:14:41,365 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:24:45,864 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:24:46,062 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:34:50,426 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:34:50,651 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:44:55,631 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:44:55,882 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:55:00,330 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:55:00,511 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0",
-  "last_cloud_sync": "2027-01-01 08:05:01",
+  "raw_logs": "2027-01-01 06:34:20,294 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 06:44:25,119 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 06:44:25,320 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 1\n2027-01-01 06:44:25,379 [INFO] 🧠 Mesaj NOU #32068 (1 lipite) de la Patricia Tomutia (Magheru 29C -2BR): \"Guten Morgen, Wir sind ab 7:00 Uhr weg! Vielen Dank\nGruß Patricia und Virgil\nUn an nou fericit!\nM...\"\n2027-01-01 06:44:25,380 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 06:44:25,381 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 06:44:26,279 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 06:44:26,783 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Patricia Tomutia (Magheru 29C -2BR)]: \"Good morning Patricia! ☀️ Thank you very much for letting us know and for staying with us! We wish you and Virgil a Happy New Year as well! 🎉 Please don't forget to leave the keys inside the lockbox and scramble the code when you leave. Have a safe journey back home! Best regards!\"\n2027-01-01 06:44:27,054 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!\n2027-01-01 06:54:31,746 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 06:54:31,943 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:04:36,433 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:04:36,638 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:14:41,168 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:14:41,365 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:24:45,864 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:24:46,062 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:34:50,426 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:34:50,651 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:44:55,631 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:44:55,882 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 07:55:00,330 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 07:55:00,511 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 0\n2027-01-01 08:05:05,031 [INFO] 📥 Verific mesajele noi de la oaspeti (MOD 100% LIVE ACTIV - GEMINI AI + KEY GUARD ON)...\n2027-01-01 08:05:05,206 [INFO] 📊 Conversatii verificate: 61 | Rezervari cu mesaje NOI: 1\n2027-01-01 08:05:05,248 [INFO] 🧠 Mesaj NOU #32078 (1 lipite) de la Patricia Tomutia (Magheru 29C -2BR): \"Neața bună, cheia este în cutia de la intrare, în același loc ca și la sosirea noastră!\nMesaj tradu...\"\n2027-01-01 08:05:05,249 [INFO] 🤖 Analizez mesajul cu gemini-3.5-flash-lite...\n2027-01-01 08:05:05,250 [INFO] AFC is enabled with max remote calls: 10.\n2027-01-01 08:05:06,130 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent \"HTTP/1.1 200 OK\"\n2027-01-01 08:05:06,660 [INFO] ✅ [TRIMIS LIVE 5STARDESK -> Patricia Tomutia (Magheru 29C -2BR)]: \"Good morning Patricia! ☀️ Thank you very much for letting us know and for staying with us! We wish you and Virgil a Happy New Year as well! 🎉 Have a safe journey back home and we hope to host you again! Best regards!\"\n2027-01-01 08:05:06,880 [INFO] 📲 Alerta WhatsApp [CHECKOUT_ANTICIPAT] trimisa!",
+  "last_cloud_sync": "2027-01-01 08:15:07",
   "watchdog_status": {
     "healthy": false,
     "alerts": [
